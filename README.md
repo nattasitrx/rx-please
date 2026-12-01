@@ -7,6 +7,7 @@
 <p align="center">
   <a href="https://nattasitrx.github.io/rx-please/"><b>▶ Play in your browser</b></a>
   &nbsp;·&nbsp; Free &nbsp;·&nbsp; Thai &nbsp;·&nbsp; Phone, tablet and computer
+  <br><a href="https://nattasitrx.github.io/">More of my pharmacy games and tools →</a>
 </p>
 
 A cute pharmacy game in the style of cooking games. Customers walk into a small Thai pharmacy and ask for medicines. You count tablets, mix dry syrups, crush tablets for patients who cannot swallow and keep cold-chain medicines cold, before each customer runs out of patience. Short medicine facts appear between levels, so players learn a little about everyday medicines while they play.
@@ -38,7 +39,7 @@ One self-contained `index.html` (HTML, CSS and JavaScript, no framework), hosted
 
 ## Credits
 
-- Game design and development: **Nattasit Rattanaphanit** (ณัฐสิทธิ์ รัตนพาณิชย์), hospital pharmacist
+- Game design and development: **[Nattasit Rattanaphanit](https://nattasitrx.github.io/)** (ณัฐสิทธิ์ รัตนพาณิชย์), hospital pharmacist
 - Sound effects: [Kenney](https://kenney.nl) (CC0), see [`sfx/CREDITS.txt`](sfx/CREDITS.txt)
 - Fonts: Google Fonts
 
