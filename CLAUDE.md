@@ -3,7 +3,7 @@
 ## Who and how
 - The owner is a Thai pharmacist building this game. **Always reply in Thai**, concise and friendly.
 - Live game: https://nattasitrx.github.io/rx-please/ (GitHub Pages, branch `main`, root). Pushing to `main` updates the site in 1–2 minutes.
-- **Deliver changes as a branch + pull request, not a direct push to `main`.** The owner opens the PR and merges it himself (he collects GitHub achievements such as Pull Shark). After pushing a branch, give him the compare link `https://github.com/nattasitrx/<repo>/compare/main...<branch>?expand=1`. This applies to all his repos (rx-please, pharma_detective, heart-of-care, nattasitrx.github.io, nattasitrx).
+- **Deliver changes as a branch + pull request, not a direct push to `main`.** The owner opens the PR and merges it himself (he collects GitHub achievements such as Pull Shark). After pushing a branch, give him the compare link `https://github.com/nattasitrx/<repo>/compare/main...<branch>?expand=1`. This applies to all his repos (rx-please, pharma_detective, heart-of-care, nattasitrx.github.io, nattasitrx). Keep using PRs until he has the Pull Shark badges he wants, then direct pushes to `main` are fine; push directly any time he says so ("ดันตรง").
 - **Only update GitHub.** Do not publish Claude artifacts for this game anymore; the old artifact link is intentionally frozen.
 - **Do not do mobile / App Store work** (Capacitor, store builds, font bundling for apps) until the owner says they are ready.
 - Content about medicines must stay accurate; ask the owner to double-check new drug facts.
