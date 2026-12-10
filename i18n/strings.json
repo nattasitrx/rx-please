@@ -1,0 +1,3797 @@
+{
+ "เล่นต่อ!": {
+  "en": "Play!",
+  "zh": "繼續玩！",
+  "ja": "つづきへ！"
+ },
+ "ใหม่": {
+  "en": "NEW",
+  "zh": "新",
+  "ja": "NEW"
+ },
+ "ร้านยาทันใจ": {
+  "en": "Rx, Please!",
+  "zh": "神速藥局",
+  "ja": "おまたせ薬局"
+ },
+ "ยาแก้ปวด ลดไข้": {
+  "en": "Pain & fever relief",
+  "zh": "止痛退燒藥",
+  "ja": "痛み止め・解熱剤"
+ },
+ "ยาแก้แพ้": {
+  "en": "Allergy medicine",
+  "zh": "抗過敏藥",
+  "ja": "アレルギーの薬"
+ },
+ "ผงเกลือแร่": {
+  "en": "Rehydration salts",
+  "zh": "口服電解質粉",
+  "ja": "経口補水塩"
+ },
+ "ยาน้ำแก้ไอ": {
+  "en": "Cough syrup",
+  "zh": "止咳糖漿",
+  "ja": "せき止めシロップ"
+ },
+ "ครีมทาผื่น": {
+  "en": "Rash cream",
+  "zh": "皮膚藥膏",
+  "ja": "かゆみ止めクリーム"
+ },
+ "ยาหยอดตา": {
+  "en": "Eye drops",
+  "zh": "眼藥水",
+  "ja": "目薬"
+ },
+ "ยาปฏิชีวนะ": {
+  "en": "Antibiotic",
+  "zh": "抗生素",
+  "ja": "抗生物質"
+ },
+ "วิตามินซี": {
+  "en": "Vitamin C",
+  "zh": "維他命C",
+  "ja": "ビタミンC"
+ },
+ "ยาน้ำเด็กชนิดผง": {
+  "en": "Kids' dry syrup",
+  "zh": "兒童乾糖漿",
+  "ja": "子ども用ドライシロップ"
+ },
+ "ยาพ่นขยายหลอดลม": {
+  "en": "Bronchodilator inhaler",
+  "zh": "支氣管擴張吸入劑",
+  "ja": "気管支拡張の吸入薬"
+ },
+ "ยาลดไข้": {
+  "en": "Fever reducer",
+  "zh": "退燒藥",
+  "ja": "解熱剤"
+ },
+ "ยาความดัน": {
+  "en": "Blood pressure pill",
+  "zh": "降血壓藥",
+  "ja": "降圧薬"
+ },
+ "Vitamin C · กันแสง": {
+  "en": "Vitamin C · keep from light",
+  "zh": "Vitamin C · 避光",
+  "ja": "Vitamin C · 遮光"
+ },
+ "ยาแก้อักเสบ": {
+  "en": "Anti-inflammatory",
+  "zh": "消炎止痛藥",
+  "ja": "消炎鎮痛薬"
+ },
+ "ยาความดันบดผง": {
+  "en": "Crushed BP powder",
+  "zh": "磨粉降血壓藥",
+  "ja": "粉砕した降圧薬"
+ },
+ "Crushed · แบ่งห่อ": {
+  "en": "Crushed · packets",
+  "zh": "Crushed · 分包",
+  "ja": "Crushed · 分包"
+ },
+ "ไซริงค์ป้อนยา": {
+  "en": "Oral syringe",
+  "zh": "餵藥針筒",
+  "ja": "投薬用シリンジ"
+ },
+ "ยาน้ำปฏิชีวนะเด็ก": {
+  "en": "Kids' antibiotic syrup",
+  "zh": "兒童抗生素藥水",
+  "ja": "子ども用抗生物質シロップ"
+ },
+ "Amoxicillin · ผงผสมน้ำ": {
+  "en": "Amoxicillin · mix with water",
+  "zh": "Amoxicillin · 加水調配",
+  "ja": "Amoxicillin · 水で溶かす"
+ },
+ "อินซูลินปากกา": {
+  "en": "Insulin pen",
+  "zh": "胰島素筆",
+  "ja": "インスリンペン"
+ },
+ "ยาหยอดตาแช่เย็น": {
+  "en": "Chilled eye drops",
+  "zh": "冷藏眼藥水",
+  "ja": "冷蔵の目薬"
+ },
+ "ยาลดไข้พาราเซตามอลควรกินห่างกันอย่างน้อย 4–6 ชั่วโมง และไม่กินเกินขนาดต่อวันที่ฉลากกำหนด": {
+  "en": "Take paracetamol at least 4–6 hours apart, and never go over the daily dose on the label.",
+  "zh": "乙醯胺酚（普拿疼）每次至少間隔 4–6 小時，每天總量不可超過標示的劑量。",
+  "ja": "アセトアミノフェンは4〜6時間以上あけて飲み、ラベルの1日量を超えないようにしましょう。"
+ },
+ "ยาแก้แพ้บางชนิดทำให้ง่วง ควรระวังถ้าต้องขับรถหรือทำงานกับเครื่องจักร": {
+  "en": "Some allergy medicines cause drowsiness — take care if you drive or operate machinery.",
+  "zh": "部分抗過敏藥會讓人嗜睡，開車或操作機械時要小心。",
+  "ja": "アレルギーの薬には眠くなるものがあります。車の運転や機械の操作には注意しましょう。"
+ },
+ "ยาความดันควรกินต่อเนื่องทุกวันตามที่แพทย์สั่ง แม้ไม่มีอาการก็ไม่ควรหยุดยาเอง": {
+  "en": "Take blood pressure medicine every day as prescribed. Don't stop on your own, even if you feel fine.",
+  "zh": "降血壓藥要依醫師指示每天持續服用，即使沒有症狀也不要自行停藥。",
+  "ja": "降圧薬は医師の指示どおり毎日続けて飲みます。症状がなくても自己判断でやめないでください。"
+ },
+ "วิตามินซีเสื่อมได้เมื่อโดนแสงและความชื้น จึงจ่ายในซองสีชาที่ช่วยกันแสง และควรปิดซองให้สนิท": {
+  "en": "Vitamin C breaks down with light and moisture, so it goes in a light-blocking amber bag — keep the bag sealed.",
+  "zh": "維他命C遇光和濕氣會變質，所以裝在遮光的褐色藥袋裡，袋口要封好。",
+  "ja": "ビタミンCは光と湿気で劣化するので、遮光の茶色い袋に入れて渡します。袋はしっかり閉じましょう。"
+ },
+ "ยาแก้อักเสบ (NSAIDs) ไม่ใช่ยาปฏิชีวนะ ใช้ลดปวด ลดบวม ควรกินหลังอาหารทันทีเพราะระคายเคืองกระเพาะ": {
+  "en": "Anti-inflammatories (NSAIDs) are not antibiotics. They ease pain and swelling; take them right after a meal because they can upset the stomach.",
+  "zh": "消炎止痛藥（NSAIDs）不是抗生素，用來止痛消腫；會刺激胃，要飯後立即服用。",
+  "ja": "消炎鎮痛薬（NSAIDs）は抗生物質ではありません。痛みや腫れを和らげる薬で、胃を荒らしやすいので食後すぐに飲みます。"
+ },
+ "ผู้ป่วยที่กลืนยาเม็ดลำบากอาจบดยาได้ แต่ต้องเช็กก่อนทุกครั้งว่ายาตัวนั้นบดได้หรือไม่": {
+  "en": "Patients who struggle to swallow tablets may have them crushed — but always check first that the medicine can be crushed.",
+  "zh": "吞嚥困難的病人可以把藥磨粉，但每次都要先確認這種藥能不能磨。",
+  "ja": "錠剤を飲み込みにくい人は粉砕することもありますが、その薬が粉砕できるか必ず先に確認しましょう。"
+ },
+ "ยาน้ำควรตวงด้วยช้อนหรือถ้วยตวงที่ให้มา เพราะช้อนกินข้าวแต่ละคันขนาดไม่เท่ากัน": {
+  "en": "Measure liquid medicine with the cup or spoon provided — kitchen spoons come in all sizes.",
+  "zh": "藥水要用附的量杯或量匙量，一般湯匙大小都不一樣。",
+  "ja": "水薬は付属の計量カップやスプーンで量りましょう。食事用のスプーンは大きさがまちまちです。"
+ },
+ "ไซริงค์ป้อนยาช่วยตวงยาน้ำให้เด็กได้แม่นยำกว่าช้อน": {
+  "en": "An oral syringe measures kids' liquid medicine more accurately than a spoon.",
+  "zh": "餵藥針筒幫小朋友量藥水，比湯匙更準確。",
+  "ja": "投薬用シリンジなら、子どもの水薬をスプーンより正確に量れます。"
+ },
+ "ยาปฏิชีวนะต้องกินให้ครบโดส ครบคอร์สตามที่แพทย์สั่ง แม้อาการดีขึ้นก็ไม่ควรหยุดเอง กินไม่ครบเสี่ยงเชื้อดื้อยา": {
+  "en": "Finish the whole course of antibiotics as prescribed, even if you feel better. Stopping early risks drug-resistant bacteria.",
+  "zh": "抗生素要依醫師指示吃完整個療程，症狀好轉也不要自行停藥，沒吃完容易產生抗藥性。",
+  "ja": "抗生物質は良くなっても、指示どおり最後まで飲み切りましょう。途中でやめると耐性菌の原因になります。"
+ },
+ "อินซูลินที่ยังไม่เปิดใช้ต้องเก็บในตู้เย็น 2–8°C ห้ามแช่ช่องแช่แข็ง และไม่วางไว้ในที่ร้อน": {
+  "en": "Unopened insulin goes in the fridge at 2–8°C — never in the freezer, and never somewhere hot.",
+  "zh": "未開封的胰島素要冷藏在 2–8°C，不可冷凍，也不要放在高溫處。",
+  "ja": "未開封のインスリンは冷蔵庫（2〜8°C）で保管。冷凍庫に入れたり、暑い場所に置いたりしないでください。"
+ },
+ "ยาหยอดตาบางชนิดต้องเก็บในตู้เย็นก่อนเปิดใช้ ดูวิธีเก็บบนฉลากทุกครั้ง": {
+  "en": "Some eye drops must be kept in the fridge before opening — always check the label for storage.",
+  "zh": "有些眼藥水開封前要冷藏，每次都要看標籤上的保存方式。",
+  "ja": "開封前に冷蔵保存が必要な目薬もあります。保管方法は必ずラベルで確認しましょう。"
+ },
+ "ผงบด": {
+  "en": "Powder",
+  "zh": "藥粉",
+  "ja": "粉"
+ },
+ "ผง": {
+  "en": "Dry",
+  "zh": "粉",
+  "ja": "粉"
+ },
+ "จบเนื้อหาเวอร์ชันนี้แล้ว": {
+  "en": "You've reached the end of this version!",
+  "zh": "這個版本的內容已經全部完成！",
+  "ja": "このバージョンはここまで！"
+ },
+ "บทต่อไปกำลังพัฒนา": {
+  "en": "The next chapter is on its way",
+  "zh": "下一章正在開發中",
+  "ja": "次の章は開発中"
+ },
+ "ขอบคุณที่เล่นมาถึงด่าน": {
+  "en": "Thanks for playing all the way to level",
+  "zh": "感謝你一路玩到關卡",
+  "ja": "ここまで遊んでくれてありがとう！ステージ"
+ },
+ "ร้านยาสาขาใหม่และยาชนิดใหม่กำลังจะมา ติดตามเวอร์ชันใหม่เร็ว ๆ นี้": {
+  "en": "New branches and new medicines are coming — watch for the next version!",
+  "zh": "新分店和新藥品即將登場，敬請期待新版本！",
+  "ja": "新しいお店と新しい薬が登場予定。次のバージョンをお楽しみに！"
+ },
+ "ระหว่างรอ": {
+  "en": "Meanwhile",
+  "zh": "在等待的同時",
+  "ja": "待っている間に"
+ },
+ "ดาวรวม": {
+  "en": "Total stars",
+  "zh": "總星數",
+  "ja": "合計の星"
+ },
+ "· ยังไม่ได้ 3 ดาวอีก {0} ด่าน": {
+  "en": "· 3★ still missing on {0} levels",
+  "zh": "· 還有 {0} 關沒拿到 3 星",
+  "ja": "· まだ3つ星でないステージが {0} 個"
+ },
+ " · ได้ 3 ดาวครบทุกด่านแล้ว สุดยอด!": {
+  "en": " · 3★ on every level. Amazing!",
+  "zh": " · 每一關都 3 星了，太厲害了！",
+  "ja": " · 全ステージ3つ星！すごい！"
+ },
+ "☕ เป็นกำลังใจให้ผู้พัฒนา": {
+  "en": "☕ Cheer on the developer",
+  "zh": "☕ 為開發者加油",
+  "ja": "☕ 開発者を応援する"
+ },
+ "ปิด": {
+  "en": "Close",
+  "zh": "關閉",
+  "ja": "閉じる"
+ },
+ "ไปเก็บ 3 ดาวด่าน": {
+  "en": "Go for 3★ on level",
+  "zh": "去拿 3 星：關卡",
+  "ja": "3つ星をねらう：ステージ"
+ },
+ "แตะขวดยา → รอนับเสร็จ → แตะซองยา ระบบส่งให้ลูกค้าเอง": {
+  "en": "Tap the jar → wait for counting → tap the packet. It goes to the customer automatically.",
+  "zh": "點藥罐 → 等數完 → 點藥包，系統會自動交給客人。",
+  "ja": "薬のびんをタップ → 数え終わるのを待つ → 薬袋をタップ。自動でお客さんに渡ります。"
+ },
+ "เตรียมยาเม็ดไว้ล่วงหน้าได้ วางรอนานแค่ไหนก็ไม่เสีย": {
+  "en": "You can prepare tablets ahead — they never go bad while waiting.",
+  "zh": "藥錠可以先準備好，放多久都不會壞。",
+  "ja": "錠剤は前もって準備OK。いくら置いても傷みません。"
+ },
+ "ยาน้ำแก้ไอพร้อมจ่าย แตะครั้งเดียวส่งถึงลูกค้า": {
+  "en": "Cough syrup is ready to go — one tap sends it to the customer.",
+  "zh": "止咳糖漿已經備好，點一下就交給客人。",
+  "ja": "せき止めシロップはそのまま渡せます。タップ1回でお客さんへ。"
+ },
+ "ยาน้ำแห้งต้องเติมน้ำ → แตะเขย่า → ติดฉลากวันหมดอายุ": {
+  "en": "Dry syrup needs water → tap to shake → add the expiry label.",
+  "zh": "乾糖漿要加水 → 點擊搖勻 → 貼上效期標籤。",
+  "ja": "ドライシロップは水を入れる → タップして振る → 使用期限ラベルを貼る。"
+ },
+ "ยาแก้อักเสบ (NSAIDs) ลดปวด ลดบวม คนละกลุ่มกับยาปฏิชีวนะที่ใช้ฆ่าเชื้อ": {
+  "en": "Anti-inflammatories (NSAIDs) ease pain and swelling — a different group from antibiotics, which fight bacteria.",
+  "zh": "消炎止痛藥（NSAIDs）止痛消腫，和殺菌的抗生素是不同類的藥。",
+  "ja": "消炎鎮痛薬（NSAIDs）は痛みや腫れを和らげる薬。細菌をやっつける抗生物質とは別のグループです。"
+ },
+ "ลูกค้าเด็กอาจขอไซริงค์ป้อนยาด้วย": {
+  "en": "Young customers may also ask for an oral syringe.",
+  "zh": "小朋友客人可能也會要餵藥針筒。",
+  "ja": "子どものお客さんは投薬用シリンジもほしがるかも。"
+ },
+ "ร้านค้าอัปเกรดเปิดแล้ว! ใช้เงินที่สะสมทำให้ร้านเร็วขึ้น": {
+  "en": "The upgrade shop is open! Spend your savings to make the pharmacy faster.",
+  "zh": "升級商店開張了！用存下的錢讓藥局更快。",
+  "ja": "アップグレードショップがオープン！貯めたお金でお店をもっと速く。"
+ },
+ "ยาน้ำที่ผสมแล้ววางนานจะตกตะกอน ต้องแตะเขย่าก่อนส่ง": {
+  "en": "Mixed syrup left standing settles — tap to shake it before handing it over.",
+  "zh": "調好的藥水放久會沉澱，交出前要點擊搖勻。",
+  "ja": "溶かしたシロップは置いておくと沈殿します。渡す前にタップして振りましょう。"
+ },
+ "วิตามินซีไม่ทนแสง ต้องใส่ซองสีชาก่อนส่ง": {
+  "en": "Vitamin C can't take light — put it in an amber bag before handing it over.",
+  "zh": "維他命C怕光，交出前要裝進褐色藥袋。",
+  "ja": "ビタミンCは光に弱いので、茶色い袋に入れてから渡します。"
+ },
+ "ยาเย็นต้องแพ็กกับไอซ์แพ็ก แล้วรีบส่งก่อนความเย็นหมด ไม่งั้นยาเสื่อม!": {
+  "en": "Cold medicines need an ice pack — hurry before the cold runs out, or the medicine spoils!",
+  "zh": "冷藏藥要搭配冰寶，冷度用完前趕快交出，不然藥會壞掉！",
+  "ja": "冷蔵の薬は保冷剤と一緒に。冷たさがなくなる前に急いで渡さないと薬がダメに！"
+ },
+ "ผู้สูงอายุกลืนยาเม็ดลำบาก นับยา → ส่งเข้าโกร่ง → แตะรัว ๆ บดผง": {
+  "en": "Elderly customers struggle to swallow tablets: count → send to the mortar → tap fast to crush.",
+  "zh": "長輩吞藥錠有困難：數藥 → 送進研缽 → 連點磨成粉。",
+  "ja": "お年寄りは錠剤を飲み込むのが大変：数える → 乳鉢へ → 連打してすりつぶす。"
+ },
+ "ยาหยอดตาบางชนิดต้องเก็บในตู้เย็นก่อนเปิดใช้": {
+  "en": "Some eye drops must be kept in the fridge before opening.",
+  "zh": "有些眼藥水開封前要冷藏。",
+  "ja": "開封前に冷蔵が必要な目薬もあります。"
+ },
+ "คุณนาย VIP มาแล้ว! หมวกใหญ่ แว่นหัวใจ สายสะพาย VIP จ่าย 1.5 เท่า แต่รอได้น้อยกว่า": {
+  "en": "A VIP madam is here! Big hat, heart glasses, VIP sash. Pays 1.5× but waits less.",
+  "zh": "VIP 貴婦來了！大帽子、愛心墨鏡、VIP 綬帶。付 1.5 倍，但等待時間較短。",
+  "ja": "VIPマダム登場！大きな帽子にハートのサングラス、VIPたすき。1.5倍払うけど待てる時間は短め。"
+ },
+ "ลูกค้าช่างคุยมาแล้ว 💬 แตะที่ตัวลูกค้าซ้ำ ๆ เพื่อคุย คุยจบอาจซื้อยาเพิ่มพร้อมทิป หรือแค่ขอบใจแล้วกลับไป จะไม่คุยก็ได้ เดี๋ยวเขากลับเอง": {
+  "en": "Chatty customers are here 💬 Tap them again and again to chat. Afterwards they may buy more with a tip, or just say thanks and leave. You can skip them — they'll go on their own.",
+  "zh": "愛聊天的客人來了 💬 連續點客人就能聊天。聊完可能會多買藥還給小費，也可能只道謝就走。不聊也沒關係，他們會自己離開。",
+  "ja": "おしゃべりなお客さん登場 💬 お客さんを何度もタップして話そう。話し終わると薬を追加で買ってチップをくれることも、お礼だけで帰ることも。話さなくても自分で帰ります。"
+ },
+ "ลูกค้าบางคนสั่งยาถึง 4 อย่างแล้ว! ดูกรอบคำพูดให้ครบ แล้วเตรียมยาหลายโซนไปพร้อมกัน": {
+  "en": "Some customers now order up to 4 items! Read the whole bubble and prepare across zones at once.",
+  "zh": "有些客人一次要 4 種藥了！看清楚對話框，同時在不同區準備。",
+  "ja": "4つも注文するお客さんが登場！吹き出しをよく見て、いくつものコーナーで同時に準備しよう。"
+ },
+ "บทใหม่ ร้านยาในห้าง! ⏱️ ชั่วโมงเร่งด่วน ลูกค้าเดินเข้ามาถี่ขึ้น ใช้หลายนิ้วช่วยกันจัดยาได้เลย": {
+  "en": "New chapter: mall pharmacy! ⏱️ Rush hour — customers come faster. Use several fingers at once!",
+  "zh": "新章節：百貨公司藥局！⏱️ 尖峰時段，客人來得更快，可以用好幾根手指一起配藥！",
+  "ja": "新しい章：ショッピングモールの薬局！⏱️ ラッシュアワーでお客さんが次々来ます。何本もの指で同時に準備しよう！"
+ },
+ "คุณนายช่างคุย 👒💬 คุยนานกว่าคนอื่น แต่คุยจบซื้อยาแน่นอน ทิปจัดเต็ม": {
+  "en": "Chatty madam 👒💬 Talks longer than anyone, but always buys after chatting — with a big tip.",
+  "zh": "愛聊天的貴婦 👒💬 聊得比別人久，但聊完一定會買，小費超多。",
+  "ja": "おしゃべりマダム 👒💬 話は長いけど、話し終われば必ず買ってくれて、チップもたっぷり。"
+ },
+ "บทใหม่ ร้านยาริมทะเล! ☀️ วันอากาศร้อนจัด ไอซ์แพ็กละลายไว ยาเย็นต้องรีบส่ง": {
+  "en": "New chapter: seaside pharmacy! ☀️ Scorching days — ice packs melt fast, so hurry with cold medicines.",
+  "zh": "新章節：海邊藥局！☀️ 大熱天冰寶融得快，冷藏藥要快點交出。",
+  "ja": "新しい章：海辺の薬局！☀️ 猛暑日は保冷剤がすぐ溶けるので、冷蔵の薬は急いで渡そう。"
+ },
+ "ร้านยาหน้าปากซอย": {
+  "en": "Pharmacy at the Alley",
+  "zh": "巷口藥局",
+  "ja": "路地の薬局"
+ },
+ "ร้านยาข้างโรงเรียน": {
+  "en": "Pharmacy by the School",
+  "zh": "學校旁藥局",
+  "ja": "学校のとなりの薬局"
+ },
+ "ร้านยาในตลาดนัด": {
+  "en": "Night Market Pharmacy",
+  "zh": "夜市藥局",
+  "ja": "ナイトマーケットの薬局"
+ },
+ "ร้านยาในห้าง": {
+  "en": "Mall Pharmacy",
+  "zh": "百貨公司藥局",
+  "ja": "モールの薬局"
+ },
+ "ร้านยาริมทะเล": {
+  "en": "Seaside Pharmacy",
+  "zh": "海邊藥局",
+  "ja": "海辺の薬局"
+ },
+ "ร้านยากลางเมือง": {
+  "en": "Downtown Pharmacy",
+  "zh": "市中心藥局",
+  "ja": "街なかの薬局"
+ },
+ "ถาดนับยาเพิ่ม": {
+  "en": "Extra counting trays",
+  "zh": "加購數藥盤",
+  "ja": "数え皿を追加"
+ },
+ "นับยาเม็ดได้พร้อมกันมากขึ้น": {
+  "en": "Count more tablets at once",
+  "zh": "可以同時數更多藥錠",
+  "ja": "一度にたくさんの錠剤を数えられる"
+ },
+ "ไม้พายนับยาสปีด": {
+  "en": "Speedy counting spatula",
+  "zh": "快速數藥刀",
+  "ja": "スピード数え用ヘラ"
+ },
+ "นับยาเม็ดเร็วขึ้น": {
+  "en": "Count tablets faster",
+  "zh": "數藥錠更快",
+  "ja": "錠剤を早く数えられる"
+ },
+ "โต๊ะผสมยาเพิ่ม": {
+  "en": "Extra mixing table",
+  "zh": "加購調劑桌",
+  "ja": "調剤台を追加"
+ },
+ "ผสมยาน้ำได้พร้อมกันมากขึ้น": {
+  "en": "Mix more syrups at once",
+  "zh": "可以同時調配更多藥水",
+  "ja": "一度にたくさんのシロップを溶かせる"
+ },
+ "โซฟานุ่มนิ่ม": {
+  "en": "Squishy sofa",
+  "zh": "軟綿綿沙發",
+  "ja": "ふかふかソファ"
+ },
+ "ลูกค้ารอได้นานขึ้น": {
+  "en": "Customers wait longer",
+  "zh": "客人可以等更久",
+  "ja": "お客さんが長く待てる"
+ },
+ "กระดิ่งคอมโบ": {
+  "en": "Combo bell",
+  "zh": "連擊鈴",
+  "ja": "コンボベル"
+ },
+ "วงคอมโบหมดช้าลง ต่อคอมโบได้ง่ายขึ้น": {
+  "en": "The combo ring drains slower, so combos are easier",
+  "zh": "連擊圈消失得更慢，更容易接連擊",
+  "ja": "コンボの輪がゆっくり減り、コンボがつながりやすい"
+ },
+ "กระปุกทิปแมวเหมียว": {
+  "en": "Lucky-cat tip jar",
+  "zh": "招財貓小費罐",
+  "ja": "招き猫のチップ箱"
+ },
+ "ได้ทิปมากขึ้น": {
+  "en": "More tips",
+  "zh": "小費更多",
+  "ja": "チップが増える"
+ },
+ "ไอซ์แพ็กเจลเย็นจัด": {
+  "en": "Extra-cold gel ice packs",
+  "zh": "超冰凝膠冰寶",
+  "ja": "よく冷えるジェル保冷剤"
+ },
+ "ยาเย็นอยู่ได้นานขึ้นก่อนเสื่อม": {
+  "en": "Cold medicines last longer before spoiling",
+  "zh": "冷藏藥能撐更久才變質",
+  "ja": "冷蔵の薬が傷むまでの時間がのびる"
+ },
+ "กล่องแพ็กยาเย็นเพิ่ม": {
+  "en": "Extra cold-pack box",
+  "zh": "加購冷藏包裝盒",
+  "ja": "保冷パック用の箱を追加"
+ },
+ "แพ็กยาเย็นได้พร้อมกัน 2 ชิ้น": {
+  "en": "Pack 2 cold items at once",
+  "zh": "可以同時包裝 2 件冷藏藥",
+  "ja": "冷蔵の薬を2つ同時にパックできる"
+ },
+ "สากหินแกรนิตหนัก": {
+  "en": "Heavy granite pestle",
+  "zh": "厚重花崗岩研杵",
+  "ja": "重い御影石の乳棒"
+ },
+ "สากหนักขึ้น แตะบดน้อยลง": {
+  "en": "Heavier pestle, fewer taps to crush",
+  "zh": "研杵更重，少點幾下就磨好",
+  "ja": "乳棒が重くなり、少ないタップですりつぶせる"
+ },
+ "ชั่วโมงเร่งด่วน": {
+  "en": "Rush hour",
+  "zh": "尖峰時段",
+  "ja": "ラッシュアワー"
+ },
+ "ลูกค้ามาถี่ขึ้น": {
+  "en": "Customers arrive more often",
+  "zh": "客人來得更頻繁",
+  "ja": "お客さんが次々来る"
+ },
+ "วันรวมพลคนช่างคุย": {
+  "en": "Chatterbox day",
+  "zh": "愛聊天日",
+  "ja": "おしゃべりデー"
+ },
+ "ลูกค้าช่างคุยเยอะเป็นพิเศษ": {
+  "en": "Lots of chatty customers",
+  "zh": "愛聊天的客人特別多",
+  "ja": "おしゃべりなお客さんがいっぱい"
+ },
+ "วันคุณนายนัดรวมตัว": {
+  "en": "Madams' meetup day",
+  "zh": "貴婦聚會日",
+  "ja": "マダムの集まる日"
+ },
+ "คุณนาย VIP มาเพียบ": {
+  "en": "VIP madams galore",
+  "zh": "VIP 貴婦一大群",
+  "ja": "VIPマダムがたくさん"
+ },
+ "วันร้อนจัด": {
+  "en": "Scorching day",
+  "zh": "超熱的一天",
+  "ja": "猛暑日"
+ },
+ "ยาเย็นเสื่อมไวขึ้น": {
+  "en": "Cold medicines spoil faster",
+  "zh": "冷藏藥更快變質",
+  "ja": "冷蔵の薬が早く傷む"
+ },
+ "เก็บเงินให้ได้ ฿{0}": {
+  "en": "Earn ฿{0}",
+  "zh": "賺到 ฿{0}",
+  "ja": "฿{0} かせごう"
+ },
+ "ทำคอมโบให้ถึง ×{0}": {
+  "en": "Reach a ×{0} combo",
+  "zh": "連擊達到 ×{0}",
+  "ja": "コンボ ×{0} を達成"
+ },
+ "ส่งยาให้ลูกค้า {0} คน ห้ามมีใครรอจนกลับ": {
+  "en": "Serve {0} customers, no one leaves waiting",
+  "zh": "服務 {0} 位客人，不能讓任何人等到離開",
+  "ja": "{0}人に薬を渡そう。待ちくたびれて帰る人はゼロで"
+ },
+ "ส่งยาให้ลูกค้าครบ {0} คน": {
+  "en": "Serve all {0} customers",
+  "zh": "服務全部 {0} 位客人",
+  "ja": "{0}人全員に薬を渡そう"
+ },
+ "พร้อม…": {
+  "en": "Ready…",
+  "zh": "準備…",
+  "ja": "よーい…"
+ },
+ "เริ่ม!": {
+  "en": "Go!",
+  "zh": "開始！",
+  "ja": "スタート！"
+ },
+ "ด่าน": {
+  "en": "Level",
+  "zh": "關卡",
+  "ja": "ステージ"
+ },
+ "คอมโบ": {
+  "en": "Combo",
+  "zh": "連擊",
+  "ja": "コンボ"
+ },
+ "พัก": {
+  "en": "Pause",
+  "zh": "暫停",
+  "ja": "一時停止"
+ },
+ "เภสัชพาร์ทไทม์": {
+  "en": "Part-time pharmacist",
+  "zh": "兼職藥師",
+  "ja": "パートの薬剤師"
+ },
+ "ยาเม็ด": {
+  "en": "Tablets",
+  "zh": "藥錠",
+  "ja": "錠剤"
+ },
+ "ผู้ช่วย": {
+  "en": "Assistant",
+  "zh": "助理",
+  "ja": "アシスタント"
+ },
+ "ซองสีชา": {
+  "en": "Amber bag",
+  "zh": "褐色藥袋",
+  "ja": "遮光袋"
+ },
+ "โกร่งบดยา": {
+  "en": "Mortar",
+  "zh": "研缽",
+  "ja": "乳鉢"
+ },
+ "ยาน้ำ": {
+  "en": "Liquids",
+  "zh": "藥水",
+  "ja": "水薬"
+ },
+ "ปลดล็อกด่าน {0}": {
+  "en": "Unlocks at level {0}",
+  "zh": "第 {0} 關解鎖",
+  "ja": "ステージ{0}で解放"
+ },
+ "ยาเย็น": {
+  "en": "Cold",
+  "zh": "冷藏藥",
+  "ja": "冷蔵"
+ },
+ "ถังขยะ": {
+  "en": "Trash",
+  "zh": "垃圾桶",
+  "ja": "ゴミ箱"
+ },
+ "ทิ้ง": {
+  "en": "Bin",
+  "zh": "丟掉",
+  "ja": "すてる"
+ },
+ "ต่อคิว": {
+  "en": "In line",
+  "zh": "排隊",
+  "ja": "待ち"
+ },
+ "รอคิวไม่ไหวแล้ว!": {
+  "en": "Can't wait any longer!",
+  "zh": "等不下去了！",
+  "ja": "もう待てない！"
+ },
+ "มีลูกค้ารอคิวจนกลับไป": {
+  "en": "A customer gave up waiting in line",
+  "zh": "有客人排隊等太久離開了",
+  "ja": "列で待ちきれずに帰ったお客さんがいます"
+ },
+ "แตะคุย": {
+  "en": "Tap to chat",
+  "zh": "點我聊天",
+  "ja": "タップで話す"
+ },
+ "<i class=\"badge\">บด</i>": {
+  "en": "<i class=\"badge\">Crush</i>",
+  "zh": "<i class=\"badge\">磨</i>",
+  "ja": "<i class=\"badge\">粉</i>"
+ },
+ "เย้!": {
+  "en": "Yay!",
+  "zh": "耶！",
+  "ja": "やった！"
+ },
+ "เย้ ได้ยาแล้ว!": {
+  "en": "Yay, got my medicine!",
+  "zh": "耶，拿到藥了！",
+  "ja": "やった、お薬もらえた！"
+ },
+ "ขอบคุณค่า!": {
+  "en": "Thank you!",
+  "zh": "謝謝～！",
+  "ja": "ありがとう！"
+ },
+ "อื้มม~": {
+  "en": "Mmm~",
+  "zh": "嗯～",
+  "ja": "うーん～"
+ },
+ "อื้มม ขอบคุณนะ~": {
+  "en": "Mmm, thanks~",
+  "zh": "嗯，謝謝喔～",
+  "ja": "うーん、ありがとね～"
+ },
+ "ทิปคุยถูกคอ 💬": {
+  "en": "Chat tip 💬",
+  "zh": "聊得開心的小費 💬",
+  "ja": "おしゃべりチップ 💬"
+ },
+ "<em>ซองชา</em>": {
+  "en": "<em>Amber</em>",
+  "zh": "<em>褐袋</em>",
+  "ja": "<em>遮光</em>"
+ },
+ "⚡ เครื่องกำลังบด…": {
+  "en": "⚡ Machine crushing…",
+  "zh": "⚡ 機器研磨中…",
+  "ja": "⚡ 機械ですりつぶし中…"
+ },
+ "แตะบด!": {
+  "en": "Tap to crush!",
+  "zh": "點擊研磨！",
+  "ja": "タップでつぶす！"
+ },
+ "<em>แบ่งห่อ</em>": {
+  "en": "<em>Packing</em>",
+  "zh": "<em>分包</em>",
+  "ja": "<em>分包</em>"
+ },
+ "<em class=\"tapme\">เขย่า!</em>": {
+  "en": "<em class=\"tapme\">Shake!</em>",
+  "zh": "<em class=\"tapme\">搖一搖！</em>",
+  "ja": "<em class=\"tapme\">振って！</em>"
+ },
+ "<em>เติมน้ำ</em>": {
+  "en": "<em>Water</em>",
+  "zh": "<em>加水</em>",
+  "ja": "<em>水を入れる</em>"
+ },
+ "<em>ติดฉลาก</em>": {
+  "en": "<em>Label</em>",
+  "zh": "<em>貼標籤</em>",
+  "ja": "<em>ラベル</em>"
+ },
+ "<em class=\"tapme\">ตกตะกอน</em>": {
+  "en": "<em class=\"tapme\">Settled</em>",
+  "zh": "<em class=\"tapme\">沉澱了</em>",
+  "ja": "<em class=\"tapme\">沈殿</em>"
+ },
+ "<em>แพ็กไอซ์</em>": {
+  "en": "<em>Ice pack</em>",
+  "zh": "<em>放冰寶</em>",
+  "ja": "<em>保冷剤</em>"
+ },
+ "<em class=\"bad\">ยาเสื่อม</em>": {
+  "en": "<em class=\"bad\">Spoiled</em>",
+  "zh": "<em class=\"bad\">變質</em>",
+  "ja": "<em class=\"bad\">劣化</em>"
+ },
+ "ยังไม่มีลูกค้าสั่งยานี้": {
+  "en": "No one has ordered this yet",
+  "zh": "還沒有客人點這個藥",
+  "ja": "まだ誰もこの薬を注文していません"
+ },
+ "ถาดนับยาเต็ม": {
+  "en": "Counting trays are full",
+  "zh": "數藥盤滿了",
+  "ja": "数え皿がいっぱい"
+ },
+ "โต๊ะผสมยาไม่ว่าง": {
+  "en": "Mixing table is busy",
+  "zh": "調劑桌沒有空位",
+  "ja": "調剤台が空いていません"
+ },
+ "กล่องแพ็กไม่ว่าง": {
+  "en": "Packing box is busy",
+  "zh": "包裝盒沒有空位",
+  "ja": "パック用の箱が空いていません"
+ },
+ "กำลังนับยา…": {
+  "en": "Counting…",
+  "zh": "數藥中…",
+  "ja": "数え中…"
+ },
+ "ซองสีชาไม่ว่าง": {
+  "en": "Amber bags are busy",
+  "zh": "褐色藥袋沒有空位",
+  "ja": "遮光袋が空いていません"
+ },
+ "โกร่งบดยาไม่ว่าง": {
+  "en": "Mortar is busy",
+  "zh": "研缽沒有空位",
+  "ja": "乳鉢が空いていません"
+ },
+ "ยังไม่มีลูกค้าสั่งยานี้ · โกร่งไม่ว่าง": {
+  "en": "No one has ordered this yet · mortar is busy",
+  "zh": "還沒有客人點這個藥 · 研缽沒有空位",
+  "ja": "まだ誰も注文していません · 乳鉢が空いていません"
+ },
+ "บดเตรียมไว้ก่อนได้!": {
+  "en": "You can crush it ahead!",
+  "zh": "可以先磨好備用！",
+  "ja": "先にすりつぶしておけるよ！"
+ },
+ "กำลังใส่ซองชา…": {
+  "en": "Bagging…",
+  "zh": "裝袋中…",
+  "ja": "袋に入れ中…"
+ },
+ "กำลังแบ่งห่อ…": {
+  "en": "Packing…",
+  "zh": "分包中…",
+  "ja": "分包中…"
+ },
+ "กำลังเติมน้ำ…": {
+  "en": "Adding water…",
+  "zh": "加水中…",
+  "ja": "水を入れ中…"
+ },
+ "รอสักครู่…": {
+  "en": "Just a moment…",
+  "zh": "請稍等…",
+  "ja": "ちょっと待ってね…"
+ },
+ "กำลังแพ็กไอซ์แพ็ก…": {
+  "en": "Packing with an ice pack…",
+  "zh": "放冰寶包裝中…",
+  "ja": "保冷剤でパック中…"
+ },
+ "ยาเสื่อมแล้ว!": {
+  "en": "Spoiled!",
+  "zh": "藥變質了！",
+  "ja": "薬が劣化した！"
+ },
+ "สำเร็จ!": {
+  "en": "Done!",
+  "zh": "成功！",
+  "ja": "クリア！"
+ },
+ "ทำเป้าหมายครบแล้ว": {
+  "en": "Goal complete",
+  "zh": "目標達成",
+  "ja": "目標達成"
+ },
+ "ไม่สำเร็จ": {
+  "en": "Not quite",
+  "zh": "失敗了",
+  "ja": "失敗"
+ },
+ "คอมโบ ×3": {
+  "en": "Combo ×3",
+  "zh": "連擊 ×3",
+  "ja": "コンボ ×3"
+ },
+ "เงิน ×1.2": {
+  "en": "Coins ×1.2",
+  "zh": "金錢 ×1.2",
+  "ja": "お金 ×1.2"
+ },
+ "คอมโบ ×6 เยี่ยม!": {
+  "en": "Combo ×6, great!",
+  "zh": "連擊 ×6 太棒了！",
+  "ja": "コンボ ×6 すごい！"
+ },
+ "เงิน ×1.5": {
+  "en": "Coins ×1.5",
+  "zh": "金錢 ×1.5",
+  "ja": "お金 ×1.5"
+ },
+ "ไฟลุก! ×{0}": {
+  "en": "On fire! ×{0}",
+  "zh": "火力全開！×{0}",
+  "ja": "フィーバー！×{0}"
+ },
+ "8 วิ เงิน ×2 ลูกค้าไม่หงุดหงิด": {
+  "en": "8 s of ×2 coins, customers stay calm",
+  "zh": "8 秒內金錢 ×2，客人不會不耐煩",
+  "ja": "8秒間お金×2、お客さんもイライラしない"
+ },
+ "คอมโบ ×{0}": {
+  "en": "Combo ×{0}",
+  "zh": "連擊 ×{0}",
+  "ja": "コンボ ×{0}"
+ },
+ "คอมโบหลุด": {
+  "en": "Combo lost",
+  "zh": "連擊中斷",
+  "ja": "コンボが切れた"
+ },
+ "ไฟมอดแล้ว": {
+  "en": "The fire's out",
+  "zh": "火力結束",
+  "ja": "フィーバー終了"
+ },
+ "ต่อคอมโบไปอีก!": {
+  "en": "Keep the combo going!",
+  "zh": "繼續接連擊！",
+  "ja": "コンボを続けよう！"
+ },
+ "ไฟลุก ×2": {
+  "en": "On fire ×2",
+  "zh": "火力全開 ×2",
+  "ja": "フィーバー ×2"
+ },
+ "เงิน ×{0}": {
+  "en": "Coins ×{0}",
+  "zh": "金錢 ×{0}",
+  "ja": "お金 ×{0}"
+ },
+ "-{0} ทิ้งยาเสื่อม": {
+  "en": "-{0} spoiled stock thrown away",
+  "zh": "-{0} 丟掉變質藥品",
+  "ja": "-{0} 劣化した薬を廃棄"
+ },
+ "แยกเข้าตู้ยาหมดอายุ": {
+  "en": "Moved to the expired-stock cabinet",
+  "zh": "移到過期藥品櫃",
+  "ja": "期限切れの薬の棚へ"
+ },
+ "ทิ้งแล้ว": {
+  "en": "Thrown away",
+  "zh": "已丟掉",
+  "ja": "すてました"
+ },
+ "ยังไม่มา": {
+  "en": "Still to come",
+  "zh": "還沒來",
+  "ja": "まだ来ていない"
+ },
+ "เป้า ฿{0}/{1}": {
+  "en": "Goal ฿{0}/{1}",
+  "zh": "目標 ฿{0}/{1}",
+  "ja": "目標 ฿{0}/{1}"
+ },
+ "คอมโบสูงสุด {0}/{1}": {
+  "en": "Best combo {0}/{1}",
+  "zh": "最高連擊 {0}/{1}",
+  "ja": "最高コンボ {0}/{1}"
+ },
+ "ส่งยาแล้ว": {
+  "en": "Served",
+  "zh": "已交藥",
+  "ja": "渡した人数"
+ },
+ "คน": {
+  "en": "customers",
+  "zh": "人",
+  "ja": "人"
+ },
+ " · ห้ามพลาด": {
+  "en": " · no misses",
+  "zh": " · 不能失誤",
+  "ja": " · ミスなし"
+ },
+ "ไปละนะ~": {
+  "en": "I'll be off then~",
+  "zh": "那我先走囉～",
+  "ja": "じゃあ行くね～"
+ },
+ "รอไม่ไหวแล้ว!": {
+  "en": "Can't wait any longer!",
+  "zh": "等不下去了！",
+  "ja": "もう待てない！"
+ },
+ "มีลูกค้ารอจนกลับไป": {
+  "en": "A customer gave up waiting",
+  "zh": "有客人等太久離開了",
+  "ja": "待ちきれずに帰ったお客さんがいます"
+ },
+ "ลูกค้าหมดก่อนถึงเป้า": {
+  "en": "Ran out of customers before the goal",
+  "zh": "客人都走了，還沒達到目標",
+  "ja": "目標に届く前にお客さんがいなくなった"
+ },
+ "วันนี้ร้อนเนอะ~": {
+  "en": "Hot today, huh~",
+  "zh": "今天好熱喔～",
+  "ja": "今日は暑いね～"
+ },
+ "หลานเพิ่งสอบติดนะ!": {
+  "en": "My grandkid just passed the entrance exam!",
+  "zh": "我孫子剛考上學校了！",
+  "ja": "孫が試験に受かったのよ！"
+ },
+ "แมวที่บ้านอ้วนอีกแล้ว": {
+  "en": "My cat got fat again",
+  "zh": "家裡的貓又變胖了",
+  "ja": "うちの猫がまた太っちゃって"
+ },
+ "ผักที่ตลาดแพงขึ้นอีก": {
+  "en": "Vegetables at the market went up again",
+  "zh": "市場的菜又漲價了",
+  "ja": "市場の野菜がまた値上がりしたの"
+ },
+ "ละครเมื่อคืนดูยัง?": {
+  "en": "Did you watch the drama last night?",
+  "zh": "昨晚的連續劇看了嗎？",
+  "ja": "ゆうべのドラマ見た？"
+ },
+ "ลูกสาวจะแต่งงานเดือนหน้า": {
+  "en": "My daughter's getting married next month",
+  "zh": "我女兒下個月要結婚了",
+  "ja": "娘が来月結婚するのよ"
+ },
+ "เดินมาเหนื่อยเลย ขอนั่งแป๊บ": {
+  "en": "Walking here wore me out, let me sit a bit",
+  "zh": "走過來好累，讓我坐一下",
+  "ja": "歩いて疲れちゃった、ちょっと座らせて"
+ },
+ "ร้านนี้แอร์เย็นดีจัง": {
+  "en": "The air-con here is so nice",
+  "zh": "這家店冷氣好涼",
+  "ja": "このお店、エアコンが涼しいわね"
+ },
+ "ทายสิ ป้าอายุเท่าไหร่~": {
+  "en": "Guess how old I am~",
+  "zh": "猜猜阿姨幾歲～",
+  "ja": "おばちゃん何歳だと思う～？"
+ },
+ "เมื่อเช้ารถติดมากเลย": {
+  "en": "Traffic was awful this morning",
+  "zh": "今天早上塞車好嚴重",
+  "ja": "今朝は渋滞がひどかったよ"
+ },
+ "ฝนจะตกไหมเนี่ย": {
+  "en": "Is it going to rain?",
+  "zh": "會不會下雨啊？",
+  "ja": "雨降るのかしら？"
+ },
+ "ข้างบ้านเปิดร้านกาแฟใหม่": {
+  "en": "A new café opened next door",
+  "zh": "隔壁開了一家新咖啡店",
+  "ja": "となりに新しいカフェができたの"
+ },
+ "ลุงเพิ่งหัดเล่นมือถือ": {
+  "en": "I just started learning to use a smartphone",
+  "zh": "阿伯剛學會用手機",
+  "ja": "おじさん、スマホを覚えたばかりでね"
+ },
+ "หมาที่บ้านชอบกินแตงโม": {
+  "en": "Our dog loves watermelon",
+  "zh": "我家的狗愛吃西瓜",
+  "ja": "うちの犬はスイカが大好きでね"
+ },
+ "งานวัดปีนี้คนเยอะมาก": {
+  "en": "The temple fair was packed this year",
+  "zh": "今年廟會人好多",
+  "ja": "今年のお祭りはすごい人だったよ"
+ },
+ "ขอบใจนะ คุยสนุกดี!": {
+  "en": "Thanks, that was a fun chat!",
+  "zh": "謝謝啦，聊得好開心！",
+  "ja": "ありがとう、楽しかった！"
+ },
+ "ค่อยยังชั่ว ได้คุยแล้ว": {
+  "en": "What a relief to have someone to talk to",
+  "zh": "有人聊天真好",
+  "ja": "話せてすっきりしたよ"
+ },
+ "แค่แวะมาทักเฉย ๆ จ้า": {
+  "en": "Just dropped by to say hi",
+  "zh": "只是順路來打個招呼",
+  "ja": "ちょっと顔を見に寄っただけよ"
+ },
+ "ไว้มาคุยใหม่นะ~": {
+  "en": "Let's chat again sometime~",
+  "zh": "下次再來聊喔～",
+  "ja": "また話そうね～"
+ },
+ "ขอบใจที่ฟังนะหลาน": {
+  "en": "Thanks for listening, dear",
+  "zh": "謝謝你聽我說喔",
+  "ja": "聞いてくれてありがとね"
+ },
+ "อยากได้ยาด้วย! ทิปพิเศษ": {
+  "en": "I'd like some medicine too! Special tip",
+  "zh": "我也要買藥！特別小費",
+  "ja": "薬もちょうだい！特別チップ"
+ },
+ "+{0} ทิปน้ำใจ": {
+  "en": "+{0} kindness tip",
+  "zh": "+{0} 暖心小費",
+  "ja": "+{0} 心づけチップ"
+ },
+ "คุยเฉย ๆ จ้า": {
+  "en": "Just chatting~",
+  "zh": "只是聊聊天～",
+  "ja": "おしゃべりだけ～"
+ },
+ "กดค้างในช่องด้านบน แล้วเลือก วาง ได้เลย": {
+  "en": "Long-press the box above and choose Paste",
+  "zh": "長按上面的格子，選擇「貼上」",
+  "ja": "上の欄を長押しして「ペースト」を選んでね"
+ },
+ "ลูกค้ามาเพิ่ม!": {
+  "en": "More customers!",
+  "zh": "客人變多了！",
+  "ja": "お客さん追加！"
+ },
+ "อีก 3 คน สู้ ๆ": {
+  "en": "3 more — you got this",
+  "zh": "再 3 位，加油！",
+  "ja": "あと3人、がんばれ！"
+ },
+ "ของขวัญ!": {
+  "en": "Gift!",
+  "zh": "禮物！",
+  "ja": "プレゼント！"
+ },
+ "+{0} เพชร{1}": {
+  "en": "+{0} gems{1}",
+  "zh": "+{0} 鑽石{1}",
+  "ja": "+{0} ジェム{1}"
+ },
+ "เก็บดาวรวมให้ครบ {0} ดวงเพื่อเปิดบทใหม่ ลองเล่นด่านเก่าให้ได้ 3 ดาว": {
+  "en": "Collect {0} stars in total to open the next chapter. Try for 3★ on earlier levels.",
+  "zh": "總星數集滿 {0} 顆就能開啟新章節，回去把之前的關卡打到 3 星吧。",
+  "ja": "合計 {0} 個の星で次の章が開きます。前のステージで3つ星をねらおう。"
+ },
+ "แตะของที่จะทิ้ง": {
+  "en": "Tap the item to throw away",
+  "zh": "點要丟掉的東西",
+  "ja": "すてる物をタップ"
+ },
+ "พักเบรก": {
+  "en": "Break time",
+  "zh": "休息一下",
+  "ja": "ひと休み"
+ },
+ "· ลูกค้า": {
+  "en": "· customers",
+  "zh": "· 客人",
+  "ja": "· お客さん"
+ },
+ "แผนที่": {
+  "en": "Map",
+  "zh": "地圖",
+  "ja": "マップ"
+ },
+ "เริ่มใหม่": {
+  "en": "Restart",
+  "zh": "重新開始",
+  "ja": "やり直す"
+ },
+ "เล่นต่อ": {
+  "en": "Resume",
+  "zh": "繼續玩",
+  "ja": "つづける"
+ },
+ "ลูกค้ามาแล้ว! ในกรอบคำพูดคือยาที่ลูกค้าต้องการ": {
+  "en": "A customer is here! The speech bubble shows the medicine they need.",
+  "zh": "客人來了！對話框裡就是客人要的藥。",
+  "ja": "お客さんが来た！吹き出しの中がほしい薬だよ。"
+ },
+ "แตะขวดยาลดไข้ ยาจะไปอยู่บนถาดนับยา": {
+  "en": "Tap the fever-reducer jar — the tablets go onto the counting tray.",
+  "zh": "點退燒藥的藥罐，藥會跑到數藥盤上。",
+  "ja": "解熱剤のびんをタップすると、数え皿にのるよ。"
+ },
+ "ผู้ช่วยกำลังนับยา รอให้วงกลมวิ่งครบ": {
+  "en": "The assistant is counting — wait for the circle to fill.",
+  "zh": "助理正在數藥，等圓圈跑完一圈。",
+  "ja": "アシスタントが数えています。円がいっぱいになるまで待ってね。"
+ },
+ "นับเสร็จแล้ว! แตะซองยา ระบบจะส่งให้ลูกค้าที่รออยู่เอง": {
+  "en": "Counting done! Tap the packet and it goes to the waiting customer.",
+  "zh": "數好了！點藥包，系統會交給等待的客人。",
+  "ja": "数え終わり！薬袋をタップすると待っているお客さんに渡るよ。"
+ },
+ "ได้ยาครบ ลูกค้าก็จ่ายเงิน ยิ่งส่งเร็วยิ่งได้ทิปเยอะ": {
+  "en": "Once they have everything, customers pay. The faster you serve, the bigger the tip.",
+  "zh": "藥都拿齊了客人就會付錢，越快交藥小費越多。",
+  "ja": "全部そろうとお客さんが支払います。早いほどチップも多いよ。"
+ },
+ "ถาดนับยามี 2 ช่อง ยาเม็ดเตรียมไว้ก่อนได้ วางรอนานแค่ไหนก็ไม่เสีย": {
+  "en": "The counting tray has 2 slots. You can prepare tablets ahead — they never go bad.",
+  "zh": "數藥盤有 2 格，藥錠可以先準備好，放多久都不會壞。",
+  "ja": "数え皿は2つ。錠剤は先に準備しておけて、いくら置いても傷まないよ。"
+ },
+ "ยาน้ำแก้ไอพร้อมจ่าย แตะครั้งเดียวส่งถึงลูกค้าเลย": {
+  "en": "Cough syrup is ready to go — one tap sends it to the customer.",
+  "zh": "止咳糖漿已經備好，點一下就交給客人。",
+  "ja": "せき止めシロップはそのまま。タップ1回でお客さんへ。"
+ },
+ "ยาน้ำปฏิชีวนะเด็กเป็นผงแห้ง แตะขวดเพื่อส่งไปโต๊ะผสม": {
+  "en": "The kids' antibiotic syrup is a dry powder. Tap the bottle to send it to the mixing table.",
+  "zh": "兒童抗生素藥水是乾粉，點藥瓶送到調劑桌。",
+  "ja": "子ども用の抗生物質シロップは粉。びんをタップして調剤台へ。"
+ },
+ "เติมน้ำแล้ว! แตะเพื่อเขย่าให้ผงละลายเข้ากัน": {
+  "en": "Water's in! Tap to shake until the powder dissolves.",
+  "zh": "加好水了！點擊搖勻讓藥粉溶開。",
+  "ja": "水が入った！タップして振って、粉を溶かそう。"
+ },
+ "ติดฉลากวันหมดอายุแล้ว แตะเพื่อส่ง อย่าลืมย้ำลูกค้าว่ายาปฏิชีวนะต้องกินให้ครบโดส ครบคอร์สนะ": {
+  "en": "Expiry label on — tap to hand it over. Remind the customer to finish the whole course of antibiotics!",
+  "zh": "貼好效期標籤了，點擊交出。別忘了提醒客人抗生素要吃完整個療程！",
+  "ja": "使用期限ラベルを貼ったよ。タップして渡そう。抗生物質は最後まで飲み切るよう伝えてね！"
+ },
+ "ยาใหม่! ยาแก้อักเสบ (NSAIDs) ใช้ลดปวด ลดบวม ไม่ได้ฆ่าเชื้อ คนละตัวกับยาปฏิชีวนะ ระวังสับสนนะ": {
+  "en": "New medicine! Anti-inflammatories (NSAIDs) ease pain and swelling but don't kill bacteria — not the same as antibiotics. Don't mix them up!",
+  "zh": "新藥！消炎止痛藥（NSAIDs）止痛消腫，但不會殺菌，和抗生素不一樣，別搞混喔！",
+  "ja": "新しい薬！消炎鎮痛薬（NSAIDs）は痛みや腫れを和らげるけど、細菌はやっつけません。抗生物質とは別物、まちがえないでね！"
+ },
+ "ลูกค้าเด็กต้องใช้ไซริงค์ป้อนยาด้วย แตะเพื่อส่ง": {
+  "en": "Young customers need an oral syringe too — tap to hand it over.",
+  "zh": "小朋友客人也需要餵藥針筒，點擊交出。",
+  "ja": "子どものお客さんには投薬用シリンジも。タップして渡そう。"
+ },
+ "ยาน้ำที่วางนานตกตะกอนแล้ว แตะเพื่อเขย่าอีกครั้งก่อนส่ง": {
+  "en": "This syrup has settled — tap to shake it again before handing it over.",
+  "zh": "藥水放太久沉澱了，交出前再點擊搖一次。",
+  "ja": "シロップが沈殿したよ。渡す前にもう一度タップして振ろう。"
+ },
+ "วิตามินซีไม่ทนแสง แตะซองยาเพื่อส่งไปใส่ซองสีชาก่อน": {
+  "en": "Vitamin C can't take light — tap the packet to send it to an amber bag first.",
+  "zh": "維他命C怕光，先點藥包送去裝褐色藥袋。",
+  "ja": "ビタミンCは光に弱いので、薬袋をタップして先に遮光袋へ。"
+ },
+ "ใส่ซองสีชาเรียบร้อย แตะเพื่อส่ง": {
+  "en": "Amber bag done — tap to hand it over.",
+  "zh": "褐色藥袋裝好了，點擊交出。",
+  "ja": "遮光袋に入れたよ。タップして渡そう。"
+ },
+ "อินซูลินเก็บในตู้เย็น แตะเพื่อแพ็กใส่ถุงเย็นกับไอซ์แพ็ก": {
+  "en": "Insulin lives in the fridge — tap to pack it in a cool bag with an ice pack.",
+  "zh": "胰島素放在冰箱，點擊放進保冷袋並加冰寶。",
+  "ja": "インスリンは冷蔵庫。タップして保冷剤と一緒に保冷袋へ。"
+ },
+ "แถบสีฟ้าคือความเย็น ถ้าหมดยาจะเสื่อมต้องทิ้ง แตะส่งเลย!": {
+  "en": "The blue bar is the cold. If it runs out the medicine spoils and must be thrown away — hand it over now!",
+  "zh": "藍色條是冷度，用完藥就會變質只能丟掉，快交出！",
+  "ja": "青いバーは冷たさ。なくなると薬が劣化して捨てることに。すぐ渡そう！"
+ },
+ "ลูกค้าสูงอายุกลืนยาเม็ดลำบาก ขอยาความดันแบบบดผง": {
+  "en": "This elderly customer can't swallow tablets and needs the blood pressure pill crushed.",
+  "zh": "這位長輩吞藥錠有困難，要磨成粉的降血壓藥。",
+  "ja": "このお年寄りは錠剤が飲み込めないので、降圧薬を粉にしてほしいそう。"
+ },
+ "เริ่มจากนับยาความดันก่อน": {
+  "en": "Start by counting the blood pressure pills.",
+  "zh": "先數降血壓藥。",
+  "ja": "まずは降圧薬を数えよう。"
+ },
+ "แตะซองยา ระบบจะส่งเข้าโกร่งบดยาให้เอง": {
+  "en": "Tap the packet — it goes into the mortar automatically.",
+  "zh": "點藥包，系統會自動送進研缽。",
+  "ja": "薬袋をタップすると自動で乳鉢へ。"
+ },
+ "แตะโกร่งรัว ๆ เพื่อบดยาให้ละเอียด!": {
+  "en": "Tap the mortar fast to grind it fine!",
+  "zh": "連點研缽把藥磨細！",
+  "ja": "乳鉢を連打して細かくすりつぶそう！"
+ },
+ "แบ่งห่อเสร็จแล้ว แตะเพื่อส่ง": {
+  "en": "Packets are ready — tap to hand them over.",
+  "zh": "分包好了，點擊交出。",
+  "ja": "分包できた。タップして渡そう。"
+ },
+ "คุณนาย VIP จ่าย 1.5 เท่า แต่รอได้น้อยกว่า ส่งให้ก่อนเลย": {
+  "en": "A VIP madam pays 1.5× but waits less — serve her first!",
+  "zh": "VIP 貴婦付 1.5 倍，但等待時間較短，先服務她！",
+  "ja": "VIPマダムは1.5倍払うけど待てる時間が短い。先に渡そう！"
+ },
+ "ลูกค้าคนนี้อยากคุย แตะที่ตัวลูกค้าซ้ำ ๆ เพื่อคุย ไม่แน่อาจซื้อยาเพิ่มพร้อมทิป หรือจะปล่อยไปก็ได้": {
+  "en": "This customer wants to chat. Tap them again and again — they might buy more with a tip, or you can let them go.",
+  "zh": "這位客人想聊天，連續點他就能聊。說不定會多買藥還給小費，也可以不理他。",
+  "ja": "このお客さんは話したいみたい。何度もタップして話そう。薬を追加でチップ付きで買ってくれるかも。放っておいてもOK。"
+ },
+ "คอมโบ! ส่งยาต่อเนื่องก่อนวงรอบตัวเลขหมด ×3 ได้เงิน ×1.2 · ×6 ได้ ×1.5 · ×10 ไฟลุก! เงิน ×2": {
+  "en": "Combo! Keep serving before the ring runs out. ×3 = coins ×1.2 · ×6 = ×1.5 · ×10 = on fire! coins ×2",
+  "zh": "連擊！在圓圈消失前繼續交藥。×3 金錢 ×1.2 · ×6 為 ×1.5 · ×10 火力全開！金錢 ×2",
+  "ja": "コンボ！数字の輪がなくなる前に渡し続けよう。×3でお金×1.2・×6で×1.5・×10でフィーバー！お金×2"
+ },
+ "ไฟลุกแล้ว! 8 วินาทีนี้ลูกค้าไม่หงุดหงิดและได้เงิน 2 เท่า รีบส่งให้มากที่สุด!": {
+  "en": "On fire! For 8 seconds customers stay calm and pay double — serve as many as you can!",
+  "zh": "火力全開！這 8 秒客人不會不耐煩，金錢 2 倍，盡量多交藥！",
+  "ja": "フィーバー！8秒間お客さんはイライラせず、お金2倍。どんどん渡そう！"
+ },
+ "ยาเสื่อมแล้ว ใช้ไม่ได้ ลากลงถังขยะหรือแตะเพื่อทิ้ง ครั้งหน้ารีบส่งก่อนแถบความเย็นหมดนะ": {
+  "en": "This medicine has spoiled and can't be used. Drag it to the bin or tap to throw it away. Next time hand it over before the cold bar runs out!",
+  "zh": "這個藥變質了不能用，拖到垃圾桶或點擊丟掉。下次要在冷度用完前交出喔！",
+  "ja": "この薬は劣化して使えません。ゴミ箱へドラッグするかタップしてすてよう。次は冷たさがなくなる前に渡してね！"
+ },
+ "<button class=\"rz-b sm\" data-r=\"hok\">เข้าใจแล้ว</button>": {
+  "en": "<button class=\"rz-b sm\" data-r=\"hok\">Got it</button>",
+  "zh": "<button class=\"rz-b sm\" data-r=\"hok\">知道了</button>",
+  "ja": "<button class=\"rz-b sm\" data-r=\"hok\">わかった</button>"
+ },
+ "☕ สนับสนุนผู้พัฒนา": {
+  "en": "☕ Support the developer",
+  "zh": "☕ 支持開發者",
+  "ja": "☕ 開発者を応援"
+ },
+ "ขอบคุณที่เล่นร้านยาทันใจ": {
+  "en": "Thanks for playing Rx, Please!",
+  "zh": "感謝遊玩《神速藥局》",
+  "ja": "おまたせ薬局を遊んでくれてありがとう"
+ },
+ "เกมนี้ทำโดยเภสัชกรคนหนึ่งที่อยากให้ความรู้เรื่องยาเข้าถึงง่ายและสนุก ถ้าชอบและอยากเป็นกำลังใจ สแกนพร้อมเพย์ได้เลย จะเท่าไหร่ก็ขอบคุณมากครับ 💛": {
+  "en": "This game is made by a pharmacist who wants medicine knowledge to be easy and fun. If you enjoy it and want to cheer me on, you can scan PromptPay (Thailand) — any amount is truly appreciated 💛",
+  "zh": "這款遊戲由一位藥師製作，希望讓用藥知識變得簡單又有趣。如果喜歡並想給點鼓勵，可以掃描 PromptPay（泰國），多少都非常感謝 💛",
+  "ja": "このゲームは、薬の知識を身近で楽しいものにしたいと願う薬剤師が作っています。気に入って応援してくれるなら、PromptPay（タイ）でスキャンしてください。金額に関係なく本当にうれしいです 💛"
+ },
+ "QR พร้อมเพย์สำหรับสนับสนุนผู้พัฒนา": {
+  "en": "PromptPay QR to support the developer",
+  "zh": "支持開發者的 PromptPay QR",
+  "ja": "開発者応援用の PromptPay QR"
+ },
+ "พร้อมเพย์ (e-Wallet ID)": {
+  "en": "PromptPay (e-Wallet ID)",
+  "zh": "PromptPay（e-Wallet ID）",
+  "ja": "PromptPay（e-Wallet ID）"
+ },
+ "คัดลอกเลข": {
+  "en": "Copy number",
+  "zh": "複製號碼",
+  "ja": "番号をコピー"
+ },
+ "เล่นบนมือถือ: กดคัดลอกเลข แล้วเปิดแอปธนาคาร › โอนเงิน › พร้อมเพย์ › e-Wallet ID แล้ววางเลข หรือบันทึกรูป QR แล้วเลือกสแกนจากรูปภาพ · การสนับสนุนไม่ได้ของในเกม เป็นกำลังใจล้วน ๆ": {
+  "en": "On a phone: copy the number, then open your Thai banking app › Transfer › PromptPay › e-Wallet ID and paste it, or save the QR image and scan it from your photos · Support gives no in-game items — it's purely encouragement",
+  "zh": "手機上：複製號碼後打開泰國銀行 App › 轉帳 › PromptPay › e-Wallet ID 貼上號碼，或儲存 QR 圖片再從相簿掃描 · 贊助不會得到遊戲道具，純粹是鼓勵",
+  "ja": "スマホの場合：番号をコピーしてタイの銀行アプリ › 送金 › PromptPay › e-Wallet ID に貼り付けるか、QR画像を保存して写真から読み取ってください · 応援してもゲーム内アイテムはもらえません。純粋な応援です"
+ },
+ "ร้านยาทันใจ-สนับสนุน.jpg": {
+  "en": "RxPlease-support.jpg",
+  "zh": "神速藥局-支持.jpg",
+  "ja": "おまたせ薬局-応援.jpg"
+ },
+ "บันทึกรูป QR": {
+  "en": "Save QR image",
+  "zh": "儲存 QR 圖片",
+  "ja": "QR画像を保存"
+ },
+ "💬 ติชมเกม": {
+  "en": "💬 Feedback",
+  "zh": "💬 意見回饋",
+  "ja": "💬 感想を送る"
+ },
+ "มาเปิดร้านยาด้วยกัน! ฉันเล่นถึงด่าน {0} แล้ว 💊 ร้านยาทันใจ เกมจัดยาน่ารัก ๆ เล่นฟรีในเบราว์เซอร์": {
+  "en": "Come run a pharmacy with me! I've reached level {0} 💊 Rx, Please! — a cute pharmacy game, free to play in your browser",
+  "zh": "一起來開藥局吧！我已經玩到第 {0} 關了 💊《神速藥局》可愛的配藥遊戲，瀏覽器免費玩",
+  "ja": "一緒に薬局をやろう！ステージ{0}まで来たよ 💊 おまたせ薬局は、ブラウザで無料で遊べるかわいい調剤ゲーム"
+ },
+ "คัดลอกแล้ว ✓": {
+  "en": "Copied ✓",
+  "zh": "已複製 ✓",
+  "ja": "コピーしました ✓"
+ },
+ "พื้นที่บริการและมุมให้คำปรึกษารวมไม่น้อยกว่า 8 ตร.ม.": {
+  "en": "Service and counseling area of at least 8 m² in total",
+  "zh": "服務區和諮詢區合計不少於 8 平方公尺",
+  "ja": "サービスと相談のスペースが合計8㎡以上"
+ },
+ "มุมให้คำปรึกษาแยกเป็นสัดส่วน": {
+  "en": "A separate counseling corner",
+  "zh": "獨立的用藥諮詢角落",
+  "ja": "区切られた相談コーナー"
+ },
+ "เก็บยาทั่วไปไม่เกิน 30°C พ้นแสงแดดและความชื้น": {
+  "en": "General medicines stored below 30°C, away from sunlight and moisture",
+  "zh": "一般藥品存放在 30°C 以下，避免日照和潮濕",
+  "ja": "一般の薬は30°C以下、直射日光と湿気を避けて保管"
+ },
+ "ตู้เย็นเก็บยาที่ 2–8°C (ถ้ามียาเย็น)": {
+  "en": "Medicine fridge at 2–8°C (if cold medicines are stocked)",
+  "zh": "藥品冰箱 2–8°C（有冷藏藥時）",
+  "ja": "薬用冷蔵庫 2〜8°C（冷蔵の薬がある場合）"
+ },
+ "ถาดนับเม็ดยา เครื่องวัดความดัน เครื่องชั่งน้ำหนัก ที่วัดส่วนสูง": {
+  "en": "Pill-counting tray, blood pressure monitor, scale and height measure",
+  "zh": "數藥盤、血壓計、體重計、身高尺",
+  "ja": "錠剤カウンター、血圧計、体重計、身長計"
+ },
+ "ถังดับเพลิงพร้อมใช้": {
+  "en": "Fire extinguisher ready to use",
+  "zh": "滅火器隨時可用",
+  "ja": "すぐ使える消火器"
+ },
+ "เภสัชกรสวมเสื้อกาวน์และติดป้ายแสดงตน": {
+  "en": "Pharmacist wears a white coat and a name badge",
+  "zh": "藥師穿白袍並配戴識別證",
+  "ja": "薬剤師は白衣を着て名札をつける"
+ },
+ "ป้ายเตือนเรื่องแพ้ยา และถามประวัติแพ้ยาก่อนจ่ายทุกครั้ง": {
+  "en": "Drug-allergy warning sign, and always ask about allergies before dispensing",
+  "zh": "張貼藥物過敏警示，每次給藥前都詢問過敏史",
+  "ja": "薬アレルギーの注意表示、渡す前に毎回アレルギー歴を確認"
+ },
+ "ฉลากยามีชื่อร้าน ผู้ป่วย ชื่อยา ข้อบ่งใช้ วิธีใช้ คำเตือน": {
+  "en": "Labels show the pharmacy, patient, drug name, indication, directions and warnings",
+  "zh": "藥袋標示藥局、病人、藥名、用途、用法和警語",
+  "ja": "ラベルに薬局名・患者名・薬の名前・効能・使い方・注意を記載"
+ },
+ "แยกเก็บยาหมดอายุ จ่ายยาแบบหมดอายุก่อนออกก่อน (FEFO)": {
+  "en": "Expired stock kept separately; dispense first-expiry, first-out (FEFO)",
+  "zh": "過期藥品分開存放，依「先到期先出」（FEFO）給藥",
+  "ja": "期限切れの薬は分けて保管、期限の近いものから出す（FEFO）"
+ },
+ "ฉลากตัวใหญ่มีภาพประกอบ": {
+  "en": "Large-print picture labels",
+  "zh": "大字圖示標籤",
+  "ja": "大きな文字と絵のラベル"
+ },
+ "ราคายาทุกตัว +5%": {
+  "en": "All medicine prices +5%",
+  "zh": "所有藥價 +5%",
+  "ja": "すべての薬の値段 +5%"
+ },
+ "ฉลากตัวอักษรใหญ่และภาพบอกเวลากินยา ช่วยผู้สูงอายุและคนสายตาไม่ดีอ่านง่าย ลดการกินยาผิด": {
+  "en": "Large print and pictures showing when to take each dose help older people and those with poor eyesight read labels and avoid mistakes",
+  "zh": "大字和服藥時間圖示，讓長輩和視力不好的人容易閱讀，減少吃錯藥",
+  "ja": "大きな文字と飲む時間の絵で、お年寄りや目の悪い人も読みやすく、飲み間違いを減らせる"
+ },
+ "<rect x=\"8\" y=\"5\" width=\"24\" height=\"30\" rx=\"4\" fill=\"#fff\" stroke=\"#9A72F0\" stroke-width=\"2.4\"/><text x=\"20\" y=\"20\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#9A72F0\" font-family=\"Mali,sans-serif\">ก</text><circle cx=\"14\" cy=\"28\" r=\"3\" fill=\"#FFC93C\"/><path d=\"M22 28h6\" stroke=\"#9A72F0\" stroke-width=\"2.2\" stroke-linecap=\"round\"/>": {
+  "en": "<rect x=\"8\" y=\"5\" width=\"24\" height=\"30\" rx=\"4\" fill=\"#fff\" stroke=\"#9A72F0\" stroke-width=\"2.4\"/><text x=\"20\" y=\"20\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#9A72F0\" font-family=\"Mali,sans-serif\">A</text><circle cx=\"14\" cy=\"28\" r=\"3\" fill=\"#FFC93C\"/><path d=\"M22 28h6\" stroke=\"#9A72F0\" stroke-width=\"2.2\" stroke-linecap=\"round\"/>",
+  "zh": "<rect x=\"8\" y=\"5\" width=\"24\" height=\"30\" rx=\"4\" fill=\"#fff\" stroke=\"#9A72F0\" stroke-width=\"2.4\"/><text x=\"20\" y=\"20\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#9A72F0\" font-family=\"Mali,sans-serif\">藥</text><circle cx=\"14\" cy=\"28\" r=\"3\" fill=\"#FFC93C\"/><path d=\"M22 28h6\" stroke=\"#9A72F0\" stroke-width=\"2.2\" stroke-linecap=\"round\"/>",
+  "ja": "<rect x=\"8\" y=\"5\" width=\"24\" height=\"30\" rx=\"4\" fill=\"#fff\" stroke=\"#9A72F0\" stroke-width=\"2.4\"/><text x=\"20\" y=\"20\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#9A72F0\" font-family=\"Mali,sans-serif\">あ</text><circle cx=\"14\" cy=\"28\" r=\"3\" fill=\"#FFC93C\"/><path d=\"M22 28h6\" stroke=\"#9A72F0\" stroke-width=\"2.2\" stroke-linecap=\"round\"/>"
+ },
+ "เครื่องนับเม็ดยาอัตโนมัติ": {
+  "en": "Automatic pill counter",
+  "zh": "自動數藥機",
+  "ja": "自動錠剤カウンター"
+ },
+ "นับยาเม็ดเร็วขึ้น 8%": {
+  "en": "Count tablets 8% faster",
+  "zh": "數藥錠快 8%",
+  "ja": "錠剤を数える速さ +8%"
+ },
+ "ช่วยนับยาจำนวนมากได้เร็วและแม่นยำ ลดภาระงานและความคลาดเคลื่อน": {
+  "en": "Counts large quantities quickly and accurately, cutting workload and errors",
+  "zh": "快速又準確地數大量藥錠，減輕工作量和錯誤",
+  "ja": "大量の錠剤を速く正確に数え、負担とミスを減らす"
+ },
+ "บัตรแพ้ยาให้ผู้ป่วยพกติดตัว": {
+  "en": "Drug-allergy cards for patients to carry",
+  "zh": "給病人隨身攜帶的藥物過敏卡",
+  "ja": "患者さんが持ち歩く薬アレルギーカード"
+ },
+ "คุยกับลูกค้าช่างคุยแล้วซื้อยา ได้ทิปพิเศษเพิ่ม": {
+  "en": "Chatty customers who buy give an extra tip",
+  "zh": "和愛聊天的客人聊完買藥，額外小費",
+  "ja": "おしゃべりなお客さんが買うとチップ追加"
+ },
+ "บัตรระบุชื่อยาที่แพ้และอาการ ผู้ป่วยยื่นให้แพทย์หรือเภสัชกรได้ทุกที่ ป้องกันแพ้ยาซ้ำ": {
+  "en": "The card lists the drugs and the reaction, so patients can show any doctor or pharmacist and avoid a repeat allergy",
+  "zh": "卡片寫明過敏的藥名和症狀，病人到哪裡都能出示給醫師或藥師，避免再次過敏",
+  "ja": "アレルギーの薬と症状を書いたカード。どこでも医師や薬剤師に見せられ、同じアレルギーを防げる"
+ },
+ "มุมนั่งรอพร้อมน้ำดื่ม": {
+  "en": "Waiting corner with drinking water",
+  "zh": "附飲用水的候藥區",
+  "ja": "飲み水つきの待合コーナー"
+ },
+ "ลูกค้ารอได้นานขึ้น 5%": {
+  "en": "Customers wait 5% longer",
+  "zh": "客人可多等 5%",
+  "ja": "お客さんの待てる時間 +5%"
+ },
+ "ที่นั่งสบายและน้ำดื่มทำให้ผู้ป่วย โดยเฉพาะผู้สูงอายุ รอรับยาได้ไม่เหนื่อย": {
+  "en": "Comfy seats and water mean patients — especially older ones — can wait for their medicine without getting tired",
+  "zh": "舒適的座位和飲用水，讓病人特別是長輩等藥時不會累",
+  "ja": "座りやすい席と飲み水があれば、特にお年寄りも疲れずに薬を待てる"
+ },
+ "ป้ายร้านไฟน่ารัก": {
+  "en": "Cute illuminated shop sign",
+  "zh": "可愛的燈光招牌",
+  "ja": "かわいい光る看板"
+ },
+ "ทิป +5%": {
+  "en": "Tips +5%",
+  "zh": "小費 +5%",
+  "ja": "チップ +5%"
+ },
+ "ป้ายร้านที่มองเห็นชัดช่วยให้ผู้ป่วยหาร้านเจอง่าย ทั้งกลางวันและกลางคืน": {
+  "en": "A clearly visible sign helps patients find the pharmacy, day or night",
+  "zh": "清楚的招牌讓病人白天晚上都容易找到藥局",
+  "ja": "よく見える看板なら、昼も夜も薬局を見つけやすい"
+ },
+ "ห้องให้คำปรึกษาส่วนตัว": {
+  "en": "Private counseling room",
+  "zh": "私人諮詢室",
+  "ja": "個室の相談室"
+ },
+ "ลูกค้ารอได้นานขึ้น 8%": {
+  "en": "Customers wait 8% longer",
+  "zh": "客人可多等 8%",
+  "ja": "お客さんの待てる時間 +8%"
+ },
+ "ห้องปิดมิดชิดเหมาะกับเรื่องส่วนตัว เช่น โรคเรื้อรัง ยาคุมกำเนิด หรือการเลิกบุหรี่ ผู้ป่วยกล้าเล่ามากขึ้น": {
+  "en": "A closed room suits private matters like chronic illness, birth control or quitting smoking, so patients open up more",
+  "zh": "隱密的房間適合談私人話題，例如慢性病、避孕或戒菸，病人比較敢說",
+  "ja": "慢性疾患や避妊、禁煙などプライベートな話に向いた個室。患者さんが話しやすくなる"
+ },
+ "เครื่องบันทึกอุณหภูมิตู้เย็นอัตโนมัติ": {
+  "en": "Automatic fridge temperature logger",
+  "zh": "冰箱溫度自動記錄器",
+  "ja": "冷蔵庫の自動温度記録計"
+ },
+ "ยาเย็นอยู่ได้นานขึ้น 15%": {
+  "en": "Cold medicines last 15% longer",
+  "zh": "冷藏藥能撐久 15%",
+  "ja": "冷蔵の薬がもつ時間 +15%"
+ },
+ "บันทึกอุณหภูมิตลอดวันและแจ้งเตือนเมื่อออกนอกช่วง 2–8°C แก้ไขได้ทันก่อนยาเสีย": {
+  "en": "Logs temperature all day and alerts when it leaves 2–8°C, so you can fix it before medicines spoil",
+  "zh": "全天記錄溫度，超出 2–8°C 時發出警示，可在藥品變質前處理",
+  "ja": "一日中温度を記録し、2〜8°Cを外れたら知らせるので、薬が傷む前に対処できる"
+ },
+ "ระบบเรียกคิวอัตโนมัติ": {
+  "en": "Automatic queue system",
+  "zh": "自動叫號系統",
+  "ja": "自動の順番呼び出し"
+ },
+ "ลูกค้าในแถวใจเย็นขึ้น": {
+  "en": "Customers in line stay calmer",
+  "zh": "排隊的客人更有耐心",
+  "ja": "列のお客さんが落ち着く"
+ },
+ "บัตรคิวและจอเรียกคิวช่วยให้ผู้ป่วยรู้ลำดับของตัวเอง ไม่ต้องยืนเบียดหน้าเคาน์เตอร์": {
+  "en": "Queue tickets and a display let patients know their turn without crowding the counter",
+  "zh": "號碼牌和叫號螢幕讓病人知道自己的順序，不用擠在櫃台前",
+  "ja": "番号札と呼び出し画面で自分の順番がわかり、カウンター前で混み合わない"
+ },
+ "เครื่องตรวจน้ำตาลปลายนิ้ว": {
+  "en": "Fingertip blood sugar meter",
+  "zh": "指尖血糖機",
+  "ja": "指先の血糖測定器"
+ },
+ "บริการคัดกรองเบาหวานเบื้องต้น ช่วยค้นหาผู้ที่ควรไปพบแพทย์ได้เร็วขึ้น": {
+  "en": "Basic diabetes screening helps find people who should see a doctor sooner",
+  "zh": "初步糖尿病篩檢，幫助更早找出該就醫的人",
+  "ja": "簡単な糖尿病チェックで、早めに受診すべき人を見つけられる"
+ },
+ "ทางลาดและราวจับ": {
+  "en": "Ramp and handrails",
+  "zh": "無障礙坡道和扶手",
+  "ja": "スロープと手すり"
+ },
+ "ลูกค้ารอได้นานขึ้น 4%": {
+  "en": "Customers wait 4% longer",
+  "zh": "客人可多等 4%",
+  "ja": "お客さんの待てる時間 +4%"
+ },
+ "ช่วยผู้สูงอายุ ผู้ใช้วีลแชร์ และคนเข็นรถเข็นเด็ก เข้าร้านได้สะดวกและปลอดภัย": {
+  "en": "Helps older people, wheelchair users and parents with strollers get in easily and safely",
+  "zh": "幫助長輩、輪椅使用者和推嬰兒車的人方便安全地進店",
+  "ja": "お年寄りや車いすの人、ベビーカーの人も楽に安全に入れる"
+ },
+ "กล่องรับคืนยาเหลือใช้": {
+  "en": "Leftover-medicine return box",
+  "zh": "剩餘藥品回收箱",
+  "ja": "残った薬の回収ボックス"
+ },
+ "ทิ้งยาเสื่อมไม่เสียเงิน": {
+  "en": "Throwing away spoiled stock costs nothing",
+  "zh": "丟掉變質藥品不扣錢",
+  "ja": "劣化した薬をすててもお金がかからない"
+ },
+ "ชวนผู้ป่วยนำยาเหลือใช้หรือหมดอายุจากบ้านมาทิ้งอย่างถูกวิธี แทนการทิ้งรวมกับขยะทั่วไป": {
+  "en": "Invites patients to bring leftover or expired medicines from home for proper disposal instead of putting them in household trash",
+  "zh": "鼓勵病人把家裡剩餘或過期的藥帶來正確丟棄，而不是丟進一般垃圾",
+  "ja": "家で余ったり期限が切れたりした薬を持ってきてもらい、一般ごみではなく正しく処分する"
+ },
+ "มุมให้คำปรึกษาเลิกบุหรี่": {
+  "en": "Quit-smoking counseling corner",
+  "zh": "戒菸諮詢角落",
+  "ja": "禁煙相談コーナー"
+ },
+ "เงินจบด่าน +5%": {
+  "en": "End-of-level coins +5%",
+  "zh": "過關獎金 +5%",
+  "ja": "クリア報酬 +5%"
+ },
+ "เภสัชกรช่วยวางแผนเลิกบุหรี่ ให้คำแนะนำเรื่องยาช่วยเลิกและติดตามผล": {
+  "en": "The pharmacist helps plan quitting, advises on stop-smoking medicines and follows up",
+  "zh": "藥師協助擬定戒菸計畫，提供戒菸藥物建議並追蹤",
+  "ja": "薬剤師が禁煙の計画づくりを手伝い、禁煙補助薬の説明やフォローをする"
+ },
+ "ร้านของฉัน": {
+  "en": "My pharmacy",
+  "zh": "我的藥局",
+  "ja": "わたしの薬局"
+ },
+ "ร้านเราผ่านมาตรฐาน GPP ตั้งแต่วันเปิดร้านแล้ว มาต่อเติมบริการเสริมให้ลูกค้าประทับใจกัน": {
+  "en": "Our pharmacy has met the GPP standard since day one. Now let's add extra services to delight customers.",
+  "zh": "我們的藥局開幕就通過 GPP 標準了，再來加點加值服務讓客人更滿意吧。",
+  "ja": "わたしたちの薬局は開店時からGPP基準をクリア。さらにサービスを追加してお客さんを喜ばせよう。"
+ },
+ "· <b style=\"color:#E7A92B\">ร้านขวัญใจชุมชน!</b>": {
+  "en": "· <b style=\"color:#E7A92B\">Community favorite!</b>",
+  "zh": "· <b style=\"color:#E7A92B\">社區最愛藥局！</b>",
+  "ja": "· <b style=\"color:#E7A92B\">地域のお気に入り薬局！</b>"
+ },
+ "ผ่านแล้ว ✓": {
+  "en": "Passed ✓",
+  "zh": "已通過 ✓",
+  "ja": "クリア ✓"
+ },
+ "<div class=\"rz-cert\">ร้านขวัญใจชุมชน</div>": {
+  "en": "<div class=\"rz-cert\">Community favorite</div>",
+  "zh": "<div class=\"rz-cert\">社區最愛藥局</div>",
+  "ja": "<div class=\"rz-cert\">地域のお気に入り薬局</div>"
+ },
+ "<span class=\"rz-max\">ติดตั้งแล้ว</span>": {
+  "en": "<span class=\"rz-max\">Installed</span>",
+  "zh": "<span class=\"rz-max\">已安裝</span>",
+  "ja": "<span class=\"rz-max\">設置済み</span>"
+ },
+ "ติดตั้ง": {
+  "en": "Install",
+  "zh": "安裝",
+  "ja": "設置"
+ },
+ "มาตรฐาน GPP ที่ร้านมีครบตั้งแต่วันแรก": {
+  "en": "GPP standards our pharmacy has met since day one",
+  "zh": "藥局開幕第一天就具備的 GPP 標準",
+  "ja": "開店初日からそろっているGPP基準"
+ },
+ "ร้านยาต้องผ่านเกณฑ์นี้ก่อนจึงจะเปิดให้บริการได้": {
+  "en": "In Thailand a pharmacy must meet these before it may open",
+  "zh": "在泰國，藥局要先符合這些標準才能營業",
+  "ja": "タイでは、この基準を満たさないと薬局を開けません"
+ },
+ "กลับแผนที่": {
+  "en": "Back to map",
+  "zh": "回到地圖",
+  "ja": "マップへ戻る"
+ },
+ "ลองติดตั้งฉลากตัวใหญ่มีภาพประกอบดู ผู้สูงอายุอ่านง่าย ยาทุกตัวขายได้แพงขึ้น": {
+  "en": "Try installing large-print picture labels — easier for older people to read, and every medicine sells for more",
+  "zh": "試試安裝大字圖示標籤，長輩看得更清楚，每種藥都能賣得更好",
+  "ja": "大きな文字と絵のラベルを設置してみよう。お年寄りも読みやすく、薬の値段も上がるよ"
+ },
+ "ร้านขวัญใจชุมชน!": {
+  "en": "Community favorite!",
+  "zh": "社區最愛藥局！",
+  "ja": "地域のお気に入り薬局！"
+ },
+ "ต่อเติมครบทุกบริการ รับโบนัส 500": {
+  "en": "Every service added — 500 bonus",
+  "zh": "所有服務都加好了，獎勵 500",
+  "ja": "すべてのサービスを追加、ボーナス500"
+ },
+ "สารานุกรมยา": {
+  "en": "Medicine encyclopedia",
+  "zh": "藥物百科",
+  "ja": "くすり図鑑"
+ },
+ "ภารกิจประจำวัน": {
+  "en": "Daily quests",
+  "zh": "每日任務",
+  "ja": "デイリーミッション"
+ },
+ "ร้านค้าอัปเกรด": {
+  "en": "Upgrade shop",
+  "zh": "升級商店",
+  "ja": "強化ショップ"
+ },
+ "ลดต้นทุนยา": {
+  "en": "Lower drug costs",
+  "zh": "降低進貨成本",
+  "ja": "仕入れ値下げ"
+ },
+ "ต่อเติมร้านยา": {
+  "en": "Expand the pharmacy",
+  "zh": "擴建藥局",
+  "ja": "薬局を増築"
+ },
+ "หลังร้าน": {
+  "en": "Back room",
+  "zh": "藥局後場",
+  "ja": "バックヤード"
+ },
+ "ซื้อปลีกจากร้านส่ง": {
+  "en": "Retail from a wholesaler",
+  "zh": "向批發商零買",
+  "ja": "問屋から少しずつ買う"
+ },
+ "ซื้อยกกล่องใหญ่": {
+  "en": "Buy big boxes",
+  "zh": "整箱大量購買",
+  "ja": "大箱でまとめ買い"
+ },
+ "สั่งตรงจากบริษัทยา": {
+  "en": "Order direct from the drug company",
+  "zh": "直接向藥廠訂貨",
+  "ja": "製薬会社から直接仕入れ"
+ },
+ "ทำสัญญาซื้อรายปี": {
+  "en": "Yearly supply contract",
+  "zh": "簽年度採購合約",
+  "ja": "年間契約で仕入れ"
+ },
+ "ราคาต่อชิ้นถูกลง": {
+  "en": "Lower price per item",
+  "zh": "每件價格更便宜",
+  "ja": "1個あたりが安くなる"
+ },
+ "ได้ราคาส่งดีขึ้น": {
+  "en": "Better wholesale price",
+  "zh": "批發價更好",
+  "ja": "卸値がもっと安く"
+ },
+ "ได้ส่วนลดสูงสุด": {
+  "en": "Biggest discount",
+  "zh": "最高折扣",
+  "ja": "最大の割引"
+ },
+ "เสิร์ฟลูกค้า {n} คน": {
+  "en": "Serve {n} customers",
+  "zh": "服務 {n} 位客人",
+  "ja": "{n}人のお客さんに渡す"
+ },
+ "ส่งยาเม็ด {n} ซอง": {
+  "en": "Hand out {n} tablet packets",
+  "zh": "交出 {n} 包藥錠",
+  "ja": "錠剤の袋を{n}個渡す"
+ },
+ "ผ่านด่าน {n} ด่าน": {
+  "en": "Clear {n} levels",
+  "zh": "過 {n} 關",
+  "ja": "{n}ステージクリア"
+ },
+ "ได้ 3 ดาว {n} ด่าน": {
+  "en": "Get 3★ on {n} levels",
+  "zh": "{n} 關拿到 3 星",
+  "ja": "{n}ステージで3つ星"
+ },
+ "หาเงินรวม ฿{n}": {
+  "en": "Earn ฿{n} in total",
+  "zh": "累計賺 ฿{n}",
+  "ja": "合計 ฿{n} かせぐ"
+ },
+ "ส่งยาน้ำ {n} ขวด": {
+  "en": "Hand out {n} liquid medicines",
+  "zh": "交出 {n} 瓶藥水",
+  "ja": "水薬を{n}本渡す"
+ },
+ "ทำคอมโบให้ถึง ×{n} ในด่านเดียว": {
+  "en": "Reach a ×{n} combo in one level",
+  "zh": "單一關卡連擊達到 ×{n}",
+  "ja": "1ステージでコンボ ×{n}"
+ },
+ "ผสมยาน้ำแห้ง {n} ขวด": {
+  "en": "Mix {n} dry syrups",
+  "zh": "調配 {n} 瓶乾糖漿",
+  "ja": "ドライシロップを{n}本溶かす"
+ },
+ "ไฟลุก {n} ครั้ง": {
+  "en": "Go on fire {n} times",
+  "zh": "火力全開 {n} 次",
+  "ja": "フィーバー{n}回"
+ },
+ "ใส่ซองสีชา {n} ซอง": {
+  "en": "Fill {n} amber bags",
+  "zh": "裝 {n} 個褐色藥袋",
+  "ja": "遮光袋を{n}個使う"
+ },
+ "ส่งยาเย็นทันเวลา {n} ชิ้น": {
+  "en": "Deliver {n} cold items in time",
+  "zh": "及時交出 {n} 件冷藏藥",
+  "ja": "冷蔵の薬を{n}個時間内に渡す"
+ },
+ "บดยาแบ่งห่อ {n} ห่อ": {
+  "en": "Crush and pack {n} packets",
+  "zh": "磨粉分包 {n} 包",
+  "ja": "すりつぶして{n}包分包"
+ },
+ "เสิร์ฟลูกค้า VIP {n} คน": {
+  "en": "Serve {n} VIP customers",
+  "zh": "服務 {n} 位 VIP 客人",
+  "ja": "VIPのお客さん{n}人に渡す"
+ },
+ "คุยกับลูกค้าช่างคุย {n} คน": {
+  "en": "Chat with {n} chatty customers",
+  "zh": "和 {n} 位愛聊天的客人聊天",
+  "ja": "おしゃべりなお客さん{n}人と話す"
+ },
+ "เสิร์ฟลูกค้าครบ {n} คน": {
+  "en": "Serve {n} customers in total",
+  "zh": "累計服務 {n} 位客人",
+  "ja": "合計{n}人のお客さんに渡す"
+ },
+ "ผ่านด่านครบ {n} ด่าน": {
+  "en": "Clear {n} levels in total",
+  "zh": "累計過 {n} 關",
+  "ja": "合計{n}ステージクリア"
+ },
+ "ไฟลุกครบ {n} ครั้ง": {
+  "en": "Go on fire {n} times in total",
+  "zh": "累計火力全開 {n} 次",
+  "ja": "合計{n}回フィーバー"
+ },
+ "ทำคอมโบสูงสุด ×{n}": {
+  "en": "Reach a ×{n} best combo",
+  "zh": "最高連擊達到 ×{n}",
+  "ja": "最高コンボ ×{n}"
+ },
+ "เปิดอ่านสารานุกรม {n} เรื่อง": {
+  "en": "Read {n} encyclopedia entries",
+  "zh": "閱讀 {n} 篇藥物百科",
+  "ja": "図鑑を{n}件読む"
+ },
+ "บรรเทาปวด ลดไข้": {
+  "en": "Relieves pain and fever",
+  "zh": "止痛、退燒",
+  "ja": "痛みと熱をやわらげる"
+ },
+ "กินห่างกันอย่างน้อย 4–6 ชั่วโมง และไม่กินเกินขนาดต่อวันที่ฉลากกำหนด": {
+  "en": "Take doses at least 4–6 hours apart, and never go over the daily dose on the label.",
+  "zh": "每次至少間隔 4–6 小時，每天總量不可超過標示劑量。",
+  "ja": "4〜6時間以上あけて飲み、ラベルの1日量を超えないこと。"
+ },
+ "ยาแก้หวัดหลายสูตรมีพาราเซตามอลผสมอยู่แล้ว ถ้ากินคู่กันอาจได้ยาเกินขนาดโดยไม่รู้ตัว": {
+  "en": "Many cold remedies already contain paracetamol — taking them together can lead to an overdose without realising.",
+  "zh": "很多感冒藥已經含有乙醯胺酚，一起吃可能在不知不覺中過量。",
+  "ja": "かぜ薬の多くにはアセトアミノフェンが入っています。一緒に飲むと知らないうちに飲みすぎることも。"
+ },
+ "กินเกินขนาดหรือร่วมกับการดื่มสุราเป็นประจำ เสี่ยงต่อตับ": {
+  "en": "Overdosing, or taking it with regular heavy drinking, can harm the liver.",
+  "zh": "過量服用或經常喝酒時服用，會傷肝。",
+  "ja": "飲みすぎたり、日常的な飲酒と一緒に飲んだりすると肝臓に負担がかかります。"
+ },
+ "แตะขวด → ถาดนับยา → แตะซองส่ง": {
+  "en": "Tap the jar → counting tray → tap the packet to hand over",
+  "zh": "點藥罐 → 數藥盤 → 點藥包交出",
+  "ja": "びんをタップ → 数え皿 → 薬袋をタップして渡す"
+ },
+ "บรรเทาอาการแพ้ เช่น น้ำมูกไหล จาม คัน ผื่นลมพิษ": {
+  "en": "Relieves allergy symptoms such as runny nose, sneezing, itching and hives",
+  "zh": "緩解過敏症狀，例如流鼻水、打噴嚏、發癢、蕁麻疹",
+  "ja": "鼻水・くしゃみ・かゆみ・じんましんなどのアレルギー症状をやわらげる"
+ },
+ "เป็นยาแก้แพ้รุ่นใหม่ ง่วงน้อยกว่ารุ่นเก่า แต่บางคนยังง่วงได้": {
+  "en": "A newer antihistamine — less drowsy than older ones, but some people still get sleepy",
+  "zh": "新一代抗組織胺，比舊型不易嗜睡，但有些人還是會想睡",
+  "ja": "新しいタイプの抗ヒスタミン薬。昔のものより眠くなりにくいが、眠くなる人もいる"
+ },
+ "ควรระวังถ้าต้องขับรถหรือทำงานกับเครื่องจักร และเลี่ยงแอลกอฮอล์": {
+  "en": "Take care if you drive or operate machinery, and avoid alcohol",
+  "zh": "開車或操作機械時要小心，並避免喝酒",
+  "ja": "車の運転や機械の操作に注意し、お酒は控えましょう"
+ },
+ "ยาลดความดันโลหิต": {
+  "en": "Lowers blood pressure",
+  "zh": "降血壓",
+  "ja": "血圧を下げる"
+ },
+ "ควรกินทุกวันในเวลาใกล้เคียงกัน แม้ไม่มีอาการก็ไม่ควรหยุดยาเอง": {
+  "en": "Take it every day at about the same time. Don't stop on your own, even if you feel fine.",
+  "zh": "每天在差不多的時間服用，即使沒有症狀也不要自行停藥。",
+  "ja": "毎日だいたい同じ時間に飲みます。症状がなくても自己判断でやめないこと。"
+ },
+ "ผลข้างเคียงที่พบได้คือข้อเท้าบวม หน้าแดง ปวดศีรษะ ถ้าเป็นมากควรปรึกษาแพทย์หรือเภสัชกร": {
+  "en": "Possible side effects include swollen ankles, flushing and headache — if they're bad, talk to a doctor or pharmacist.",
+  "zh": "可能的副作用有腳踝水腫、臉紅、頭痛，嚴重時請諮詢醫師或藥師。",
+  "ja": "足首のむくみ、顔のほてり、頭痛などの副作用があります。ひどいときは医師や薬剤師に相談を。"
+ },
+ "ยาเดิมอาจเปลี่ยนบริษัทผู้ผลิต ทำให้รูปร่างเม็ดเปลี่ยน แต่ตัวยาและความแรงเท่าเดิม": {
+  "en": "The same medicine may switch manufacturer and change shape, but the drug and strength stay the same.",
+  "zh": "同一種藥可能換廠牌，外觀會不同，但成分和劑量一樣。",
+  "ja": "同じ薬でもメーカーが変わって形が変わることがありますが、成分と強さは同じです。"
+ },
+ "ยาเม็ด · กันแสง": {
+  "en": "Tablet · keep from light",
+  "zh": "藥錠 · 避光",
+  "ja": "錠剤 · 遮光"
+ },
+ "วิตามินเสริม ป้องกันภาวะขาดวิตามินซี": {
+  "en": "Supplement to prevent vitamin C deficiency",
+  "zh": "營養補充，預防維他命C缺乏",
+  "ja": "ビタミンC不足を防ぐサプリメント"
+ },
+ "วิตามินซีเสื่อมได้เมื่อโดนแสงและความชื้น จึงควรเก็บในซองหรือขวดกันแสง ปิดให้สนิท": {
+  "en": "Vitamin C breaks down with light and moisture, so keep it in a light-proof bag or bottle, tightly closed.",
+  "zh": "維他命C遇光和濕氣會變質，要放在避光的藥袋或藥瓶裡並密封。",
+  "ja": "ビタミンCは光と湿気で劣化するので、遮光の袋やびんに入れてしっかり閉めて保管します。"
+ },
+ "ส่วนใหญ่ได้วิตามินซีจากผักผลไม้เพียงพออยู่แล้ว": {
+  "en": "Most people already get enough vitamin C from fruit and vegetables.",
+  "zh": "大部分人從蔬菜水果就能攝取足夠的維他命C。",
+  "ja": "たいていの人は野菜や果物から十分なビタミンCをとれています。"
+ },
+ "กินขนาดสูงมากอาจทำให้ปวดท้อง ท้องเสีย และเพิ่มความเสี่ยงนิ่วในไตในบางคน": {
+  "en": "Very high doses can cause stomach ache and diarrhoea, and raise the risk of kidney stones in some people.",
+  "zh": "吃太高劑量可能會肚子痛、腹瀉，有些人還會增加腎結石風險。",
+  "ja": "大量にとると腹痛や下痢を起こしたり、人によっては腎臓結石のリスクが上がったりします。"
+ },
+ "นับยา → ส่งเข้าซองสีชา → แตะส่ง": {
+  "en": "Count → amber bag → tap to hand over",
+  "zh": "數藥 → 裝褐色藥袋 → 點擊交出",
+  "ja": "数える → 遮光袋へ → タップして渡す"
+ },
+ "ยาเม็ด · NSAIDs": {
+  "en": "Tablet · NSAIDs",
+  "zh": "藥錠 · NSAIDs",
+  "ja": "錠剤 · NSAIDs"
+ },
+ "ยาแก้อักเสบ ลดปวด ลดบวม ลดไข้ เช่น ปวดกล้ามเนื้อ ข้ออักเสบ ปวดประจำเดือน": {
+  "en": "Anti-inflammatory for pain, swelling and fever — e.g. muscle pain, arthritis, period pain",
+  "zh": "消炎止痛藥，止痛、消腫、退燒，例如肌肉痛、關節炎、經痛",
+  "ja": "痛み・腫れ・熱をおさえる消炎鎮痛薬。筋肉痛、関節炎、生理痛など"
+ },
+ "ยาแก้อักเสบ (NSAIDs) ไม่ใช่ยาปฏิชีวนะ ไม่ได้ฆ่าเชื้อ ใช้บรรเทาอาการปวด บวม แดง ร้อน": {
+  "en": "Anti-inflammatories (NSAIDs) are not antibiotics and don't kill germs. They relieve pain, swelling, redness and heat.",
+  "zh": "消炎止痛藥（NSAIDs）不是抗生素，不會殺菌，用來緩解疼痛、腫脹、紅、熱。",
+  "ja": "消炎鎮痛薬（NSAIDs）は抗生物質ではなく、菌を殺しません。痛み・腫れ・赤み・熱をやわらげます。"
+ },
+ "ควรกินหลังอาหารทันทีและดื่มน้ำตาม เพราะระคายเคืองกระเพาะ ใช้นานหรือขนาดสูงเสี่ยงแผลในกระเพาะ": {
+  "en": "Take right after a meal with plenty of water, as it can irritate the stomach. Long use or high doses risk stomach ulcers.",
+  "zh": "會刺激胃，要飯後立即服用並多喝水。長期或高劑量使用可能引起胃潰瘍。",
+  "ja": "胃を荒らしやすいので食後すぐに水と一緒に。長く使ったり量が多かったりすると胃潰瘍のリスクがあります。"
+ },
+ "ผู้ที่เป็นโรคไต โรคกระเพาะ หอบหืดบางราย แพ้แอสไพริน หรือตั้งครรภ์ ควรปรึกษาแพทย์หรือเภสัชกรก่อนใช้": {
+  "en": "People with kidney disease, stomach problems, some types of asthma, aspirin allergy, or who are pregnant should ask a doctor or pharmacist first.",
+  "zh": "有腎臟病、胃病、某些氣喘、對阿斯匹靈過敏或懷孕的人，使用前要先問醫師或藥師。",
+  "ja": "腎臓病、胃の病気、一部のぜんそく、アスピリンアレルギーのある人や妊娠中の人は、使う前に医師や薬剤師に相談を。"
+ },
+ "ไม่ควรกินยาแก้อักเสบหลายชนิดพร้อมกัน": {
+  "en": "Don't take more than one anti-inflammatory at the same time.",
+  "zh": "不要同時吃好幾種消炎止痛藥。",
+  "ja": "消炎鎮痛薬を何種類も同時に飲まないこと。"
+ },
+ "ยาเตรียมพิเศษ": {
+  "en": "Special preparation",
+  "zh": "特殊調劑",
+  "ja": "特別な調剤"
+ },
+ "ยาบดผงสำหรับผู้ที่กลืนยาเม็ดลำบาก": {
+  "en": "Crushed powder for people who struggle to swallow tablets",
+  "zh": "磨成粉，給吞藥錠有困難的人",
+  "ja": "錠剤を飲み込みにくい人のための粉砕した薬"
+ },
+ "ก่อนบดต้องเช็กเสมอว่ายาตัวนั้นบดได้ ยาเคลือบลำไส้และยาออกฤทธิ์นาน (CR, ER, SR, XL) ห้ามบด": {
+  "en": "Always check that a medicine can be crushed first. Enteric-coated and long-acting tablets (CR, ER, SR, XL) must not be crushed.",
+  "zh": "磨粉前一定要先確認能不能磨。腸溶錠和長效錠（CR、ER、SR、XL）不可磨粉。",
+  "ja": "粉砕する前に必ず確認を。腸溶錠や徐放錠（CR、ER、SR、XL）は粉砕してはいけません。"
+ },
+ "ยาที่บดแล้วควรผสมน้ำเล็กน้อยหรืออาหารอ่อน ๆ แล้วกินทันที": {
+  "en": "Mix crushed medicine with a little water or soft food and take it right away.",
+  "zh": "磨好的藥加少量水或軟質食物，立即服用。",
+  "ja": "粉砕した薬は少しの水かやわらかい食べ物に混ぜて、すぐに飲みます。"
+ },
+ "ถ้ามียาหลายตัวที่กลืนลำบาก ถามเภสัชกรเรื่องยารูปแบบน้ำแทนได้": {
+  "en": "If several medicines are hard to swallow, ask the pharmacist about liquid versions.",
+  "zh": "如果好幾種藥都難吞，可以問藥師有沒有藥水劑型。",
+  "ja": "飲み込みにくい薬がいくつもあるなら、水薬にできないか薬剤師に聞いてみましょう。"
+ },
+ "นับยาความดัน → ส่งเข้าโกร่ง → แตะรัว ๆ บด → แบ่งห่อ": {
+  "en": "Count the BP pills → mortar → tap fast to crush → pack",
+  "zh": "數降血壓藥 → 送進研缽 → 連點研磨 → 分包",
+  "ja": "降圧薬を数える → 乳鉢へ → 連打ですりつぶす → 分包"
+ },
+ "บรรเทาอาการไอ": {
+  "en": "Relieves coughs",
+  "zh": "緩解咳嗽",
+  "ja": "せきをしずめる"
+ },
+ "ตวงด้วยถ้วยหรือช้อนตวงที่ให้มา ช้อนกินข้าวแต่ละคันขนาดไม่เท่ากัน": {
+  "en": "Measure with the cup or spoon provided — kitchen spoons come in all sizes.",
+  "zh": "用附的量杯或量匙量，一般湯匙大小都不一樣。",
+  "ja": "付属のカップやスプーンで量ります。食事用のスプーンは大きさがまちまちです。"
+ },
+ "ยาแก้ไอมีหลายแบบ ทั้งกดอาการไอและละลายเสมหะ ควรเลือกให้ตรงกับอาการ": {
+  "en": "There are different cough medicines — cough suppressants and expectorants — so pick one that matches the symptoms.",
+  "zh": "止咳藥有好幾種，有的抑制咳嗽，有的化痰，要依症狀選擇。",
+  "ja": "せき止めにはせきをおさえるものと、たんを出しやすくするものがあります。症状に合ったものを選びましょう。"
+ },
+ "บางสูตรทำให้ง่วง อ่านฉลากก่อนใช้": {
+  "en": "Some formulas cause drowsiness — read the label first.",
+  "zh": "有些配方會讓人想睡，使用前先看標籤。",
+  "ja": "眠くなるタイプもあるので、使う前にラベルを読みましょう。"
+ },
+ "พร้อมจ่าย แตะครั้งเดียวส่งถึงลูกค้า": {
+  "en": "Ready to go — one tap hands it to the customer",
+  "zh": "已經備好，點一下就交給客人",
+  "ja": "そのまま渡せる。タップ1回でお客さんへ"
+ },
+ "อุปกรณ์": {
+  "en": "Equipment",
+  "zh": "器材",
+  "ja": "器具"
+ },
+ "ตวงยาน้ำให้เด็กได้แม่นยำ": {
+  "en": "Measures kids' liquid medicine accurately",
+  "zh": "準確量取兒童藥水",
+  "ja": "子どもの水薬を正確に量る"
+ },
+ "แม่นยำกว่าช้อน เหมาะกับยาที่ต้องตวงเป็นมิลลิลิตร": {
+  "en": "More accurate than a spoon — ideal for doses in millilitres.",
+  "zh": "比湯匙更準，適合以毫升計量的藥。",
+  "ja": "スプーンより正確。ミリリットルで量る薬にぴったり。"
+ },
+ "<b>เทียบหน่วยตวงยา</b><span class=\"rz-conv\"><span>1 ซีซี (cc)<b>= 1 มล. (mL)</b></span><span>½ ช้อนชา<b>= 2.5 มล.</b></span><span>1 ช้อนชา (tsp)<b>= 5 มล.</b></span><span>1 ช้อนโต๊ะ (tbsp)<b>= 15 มล.</b></span></span>": {
+  "en": "<b>Measuring units</b><span class=\"rz-conv\"><span>1 cc<b>= 1 mL</b></span><span>½ teaspoon<b>= 2.5 mL</b></span><span>1 teaspoon (tsp)<b>= 5 mL</b></span><span>1 tablespoon (tbsp)<b>= 15 mL</b></span></span>",
+  "zh": "<b>計量單位換算</b><span class=\"rz-conv\"><span>1 cc<b>= 1 mL（毫升）</b></span><span>½ 茶匙<b>= 2.5 mL</b></span><span>1 茶匙（tsp）<b>= 5 mL</b></span><span>1 湯匙（tbsp）<b>= 15 mL</b></span></span>",
+  "ja": "<b>計量の単位</b><span class=\"rz-conv\"><span>1 cc<b>= 1 mL</b></span><span>小さじ½<b>= 2.5 mL</b></span><span>小さじ1（tsp）<b>= 5 mL</b></span><span>大さじ1（tbsp）<b>= 15 mL</b></span></span>"
+ },
+ "1 ช้อนโต๊ะ เท่ากับ 3 ช้อนชา อ่านฉลากให้ดีว่าเขียนช้อนชาหรือช้อนโต๊ะ เพราะปริมาณต่างกันถึง 3 เท่า": {
+  "en": "1 tablespoon = 3 teaspoons. Read the label carefully — the amounts differ threefold.",
+  "zh": "1 湯匙等於 3 茶匙，看清楚標籤寫的是茶匙還是湯匙，份量差 3 倍。",
+  "ja": "大さじ1は小さじ3杯分。ラベルが小さじか大さじかよく確認を。量が3倍も違います。"
+ },
+ "ช้อนกินข้าวหรือช้อนกาแฟที่บ้านมีขนาดไม่เท่ากัน ไม่ควรใช้แทน \"ช้อนชา\" บนฉลากยา ให้ใช้ไซริงค์ ถ้วยตวง หรือช้อนตวงที่มากับขวดยา": {
+  "en": "Household spoons vary in size — don't use them for a \"teaspoon\" on a medicine label. Use a syringe, measuring cup or the spoon that came with the bottle.",
+  "zh": "家裡的湯匙、咖啡匙大小不一，不要拿來代替藥袋上的「茶匙」，要用針筒、量杯或藥瓶附的量匙。",
+  "ja": "家の食事用スプーンやコーヒースプーンは大きさがばらばら。ラベルの「小さじ」の代わりに使わず、シリンジや計量カップ、薬に付いてきたスプーンを使いましょう。"
+ },
+ "ค่อย ๆ ป้อนเข้ากระพุ้งแก้ม ไม่ฉีดตรงเข้าคอ เพื่อลดการสำลัก": {
+  "en": "Squirt it slowly into the inside of the cheek, not straight down the throat, to avoid choking.",
+  "zh": "慢慢推到臉頰內側，不要直接射進喉嚨，避免嗆到。",
+  "ja": "ほおの内側にゆっくり入れます。むせないように、のどに直接押し込まないこと。"
+ },
+ "ล้างให้สะอาดและผึ่งให้แห้งหลังใช้ทุกครั้ง": {
+  "en": "Wash and air-dry it after every use.",
+  "zh": "每次用完都要洗乾淨並晾乾。",
+  "ja": "使うたびにきれいに洗って乾かしましょう。"
+ },
+ "ยาปฏิชีวนะ · ยาน้ำแห้ง": {
+  "en": "Antibiotic · dry syrup",
+  "zh": "抗生素 · 乾糖漿",
+  "ja": "抗生物質 · ドライシロップ"
+ },
+ "ยาปฏิชีวนะชนิดน้ำสำหรับเด็ก ใช้รักษาการติดเชื้อแบคทีเรีย": {
+  "en": "Liquid antibiotic for children, used to treat bacterial infections",
+  "zh": "兒童用的抗生素藥水，治療細菌感染",
+  "ja": "細菌の感染症を治す子ども用の抗生物質シロップ"
+ },
+ "ต้องกินให้ครบโดสและครบคอร์สตามที่แพทย์หรือเภสัชกรสั่ง แม้อาการดีขึ้นแล้วก็ไม่ควรหยุดยาเอง": {
+  "en": "Finish every dose and the whole course as the doctor or pharmacist directs. Don't stop on your own even if you feel better.",
+  "zh": "要依醫師或藥師指示吃足劑量、吃完療程，症狀好轉也不要自行停藥。",
+  "ja": "医師や薬剤師の指示どおり、量も日数も最後まで飲み切ります。良くなっても自己判断でやめないこと。"
+ },
+ "ตวงให้ได้ขนาดตามฉลากทุกครั้ง และกินให้ครบทุกมื้อตรงเวลา ถ้าลืมให้กินทันทีที่นึกได้ แต่ถ้าใกล้มื้อถัดไปให้ข้ามไป ห้ามกินเบิ้ลสองเท่า": {
+  "en": "Measure the dose on the label every time and take each dose on time. If you forget, take it as soon as you remember — but if the next dose is close, skip it. Never take a double dose.",
+  "zh": "每次都量足標籤上的劑量，按時服用。忘了吃就在想起時馬上補吃，但如果快到下一次就跳過，不可以一次吃兩倍。",
+  "ja": "毎回ラベルの量を量って、時間どおりに飲みます。飲み忘れたら気づいたときにすぐ飲み、次の時間が近ければ1回とばします。2回分をまとめて飲まないこと。"
+ },
+ "กินไม่ครบหรือใช้โดยไม่จำเป็นทำให้เกิดเชื้อดื้อยา ครั้งหน้ายาอาจใช้ไม่ได้ผล": {
+  "en": "Not finishing the course, or using it when it isn't needed, breeds drug-resistant bacteria — next time the medicine may not work.",
+  "zh": "沒吃完或不必要時亂用，會產生抗藥性細菌，下次藥可能就沒效了。",
+  "ja": "飲み切らなかったり、必要ないのに使ったりすると耐性菌が生まれ、次に薬が効かなくなるかもしれません。"
+ },
+ "ไม่แบ่งยาให้คนอื่น และไม่เก็บยาที่เหลือไว้กินเองครั้งหน้า": {
+  "en": "Don't share it with others, and don't keep leftovers for next time.",
+  "zh": "不要分給別人吃，也不要留剩藥下次自己吃。",
+  "ja": "人に分けたり、残りを次のためにとっておいたりしないこと。"
+ },
+ "หลังผสมน้ำมีอายุสั้น มักราว 7–14 วัน เขย่าขวดก่อนรินทุกครั้ง": {
+  "en": "Once mixed it doesn't keep long, often about 7–14 days. Shake the bottle before every dose.",
+  "zh": "加水調配後保存期限很短，通常約 7–14 天，每次倒藥前都要搖勻。",
+  "ja": "水で溶かした後は長くもたず、たいてい7〜14日ほど。毎回びんを振ってから量ります。"
+ },
+ "แตะขวด → เติมน้ำ → แตะเขย่า → ติดฉลาก → แตะส่ง": {
+  "en": "Tap the bottle → add water → tap to shake → label → tap to hand over",
+  "zh": "點藥瓶 → 加水 → 點擊搖勻 → 貼標籤 → 點擊交出",
+  "ja": "びんをタップ → 水を入れる → タップして振る → ラベル → タップして渡す"
+ },
+ "ยาฉีดลดระดับน้ำตาลในเลือดสำหรับผู้ป่วยเบาหวาน": {
+  "en": "Injectable medicine that lowers blood sugar for people with diabetes",
+  "zh": "糖尿病人用的降血糖注射藥",
+  "ja": "糖尿病の人の血糖を下げる注射薬"
+ },
+ "ปากกาที่ยังไม่เปิดใช้เก็บในตู้เย็น 2–8°C ห้ามแช่ช่องแช่แข็ง": {
+  "en": "Keep unopened pens in the fridge at 2–8°C — never in the freezer.",
+  "zh": "未開封的胰島素筆冷藏在 2–8°C，不可冷凍。",
+  "ja": "未開封のペンは冷蔵庫（2〜8°C）で保管。冷凍しないこと。"
+ },
+ "ปากกาที่เปิดใช้แล้วเก็บที่อุณหภูมิห้องได้ประมาณ 4–8 สัปดาห์ แล้วแต่ชนิด หลบแดดและความร้อน": {
+  "en": "A pen in use can stay at room temperature for about 4–8 weeks depending on the type, away from sun and heat.",
+  "zh": "開封使用中的筆可放室溫約 4–8 週（依種類不同），避開日照和高溫。",
+  "ja": "使用中のペンは種類によって約4〜8週間、室温で保管できます。直射日光と高温は避けて。"
+ },
+ "ถ้าใจสั่น เหงื่อแตก หน้ามืด อาจเป็นน้ำตาลต่ำ ให้กินของหวานทันที": {
+  "en": "Shaking, sweating or feeling faint may mean low blood sugar — eat something sugary right away.",
+  "zh": "如果心悸、冒冷汗、頭暈眼花，可能是低血糖，要馬上吃甜的東西。",
+  "ja": "動悸、冷や汗、目の前が暗くなる感じは低血糖かもしれません。すぐに甘いものを口にしましょう。"
+ },
+ "ควรเปลี่ยนตำแหน่งฉีดเวียนไปเรื่อย ๆ": {
+  "en": "Keep rotating the injection site.",
+  "zh": "注射部位要輪流更換。",
+  "ja": "注射する場所は少しずつずらしていきましょう。"
+ },
+ "แตะในตู้เย็น → แพ็กไอซ์แพ็ก → รีบส่งก่อนแถบความเย็นหมด": {
+  "en": "Tap it in the fridge → pack with an ice pack → hurry before the cold bar runs out",
+  "zh": "點冰箱裡的藥 → 放冰寶包裝 → 冷度用完前趕快交出",
+  "ja": "冷蔵庫の中をタップ → 保冷剤でパック → 冷たさがなくなる前に急いで渡す"
+ },
+ "ยาหยอดตาลดความดันลูกตา (ต้อหิน)": {
+  "en": "Eye drops that lower eye pressure (glaucoma)",
+  "zh": "降眼壓的眼藥水（青光眼）",
+  "ja": "眼圧を下げる目薬（緑内障）"
+ },
+ "ขวดที่ยังไม่เปิดเก็บในตู้เย็น หลังเปิดเก็บที่อุณหภูมิห้องได้ประมาณ 6 สัปดาห์": {
+  "en": "Keep unopened bottles in the fridge; once opened they can stay at room temperature for about 6 weeks.",
+  "zh": "未開封的放冰箱，開封後可放室溫約 6 週。",
+  "ja": "未開封は冷蔵庫で。開封後は室温で約6週間保管できます。"
+ },
+ "อาจทำให้ขนตายาวขึ้นหรือสีม่านตาเข้มขึ้นได้": {
+  "en": "It may make eyelashes longer or darken the iris.",
+  "zh": "可能會讓睫毛變長或虹膜顏色變深。",
+  "ja": "まつ毛が長くなったり、黒目の色が濃くなったりすることがあります。"
+ },
+ "ถ้าใช้ยาหยอดตาหลายตัว ควรเว้นห่างกันอย่างน้อย 5 นาที": {
+  "en": "If you use several eye drops, wait at least 5 minutes between them.",
+  "zh": "如果要點好幾種眼藥水，每種之間至少間隔 5 分鐘。",
+  "ja": "何種類も目薬をさすときは、5分以上あけましょう。"
+ },
+ "แตะในตู้เย็น → แพ็กไอซ์แพ็ก → รีบส่ง": {
+  "en": "Tap it in the fridge → pack with an ice pack → hurry",
+  "zh": "點冰箱裡的藥 → 放冰寶包裝 → 趕快交出",
+  "ja": "冷蔵庫の中をタップ → 保冷剤でパック → 急いで渡す"
+ },
+ "ยาน้ำแห้งผสมน้ำ": {
+  "en": "Dry syrup + water",
+  "zh": "乾糖漿加水",
+  "ja": "ドライシロップに水"
+ },
+ "ยาบางชนิดไม่คงตัวเมื่อเป็นน้ำ จึงผลิตเป็นผงแห้งแล้วผสมน้ำตอนจ่าย": {
+  "en": "Some medicines aren't stable as liquids, so they're made as dry powder and mixed with water when dispensed.",
+  "zh": "有些藥做成藥水不穩定，所以做成乾粉，給藥時才加水調配。",
+  "ja": "水の状態では不安定な薬もあるので、粉にしておき、渡すときに水で溶かします。"
+ },
+ "ใช้น้ำตามปริมาณบนฉลาก ผสมแล้วเขียนวันหมดอายุใหม่บนขวด": {
+  "en": "Use the amount of water on the label, then write the new expiry date on the bottle.",
+  "zh": "依標籤上的水量加水，調好後在瓶上寫新的效期。",
+  "ja": "ラベルの量の水を使い、溶かしたら新しい使用期限をびんに書きます。"
+ },
+ "ตะกอนนอนก้นเป็นเรื่องปกติของยาน้ำแขวนตะกอน เขย่าก่อนใช้ทุกครั้ง": {
+  "en": "Sediment at the bottom is normal for a suspension — shake before every use.",
+  "zh": "懸液劑底部有沉澱是正常的，每次使用前都要搖勻。",
+  "ja": "懸濁液の底に沈殿するのは普通のこと。使うたびに振りましょう。"
+ },
+ "ยาปฏิชีวนะ กินให้ครบ": {
+  "en": "Antibiotics: finish the course",
+  "zh": "抗生素要吃完",
+  "ja": "抗生物質は飲み切る"
+ },
+ "ยาปฏิชีวนะไม่ใช่ยาแก้อักเสบ ใช้ฆ่าหรือยับยั้งเชื้อแบคทีเรีย": {
+  "en": "Antibiotics are not anti-inflammatories. They kill or stop bacteria.",
+  "zh": "抗生素不是消炎止痛藥，是用來殺死或抑制細菌。",
+  "ja": "抗生物質は消炎鎮痛薬ではありません。細菌を殺したり増えるのをおさえたりします。"
+ },
+ "ไข้หวัด เจ็บคอ ท้องเสียส่วนใหญ่เกิดจากไวรัส ยาปฏิชีวนะไม่ช่วยให้หายเร็วขึ้น": {
+  "en": "Most colds, sore throats and diarrhoea are caused by viruses — antibiotics won't make you better faster.",
+  "zh": "大部分感冒、喉嚨痛、腹瀉是病毒引起的，抗生素不會讓你好得比較快。",
+  "ja": "かぜ・のどの痛み・下痢のほとんどはウイルスが原因。抗生物質を飲んでも早く治りません。"
+ },
+ "เมื่อแพทย์สั่งแล้ว ต้องกินให้ครบโดส ครบคอร์ส ตรงเวลา แม้อาการดีขึ้นก็ไม่หยุดเอง": {
+  "en": "Once prescribed, take every dose, finish the course and stay on time — don't stop just because you feel better.",
+  "zh": "醫師開了就要吃足劑量、吃完療程、準時服用，症狀好轉也不要自行停藥。",
+  "ja": "処方されたら、量・日数・時間を守って最後まで。良くなってもやめないこと。"
+ },
+ "กินไม่ครบหรือใช้พร่ำเพรื่อ ทำให้เกิดเชื้อดื้อยา ซึ่งรักษายากขึ้นมาก": {
+  "en": "Not finishing, or overusing them, breeds drug-resistant bacteria that are much harder to treat.",
+  "zh": "沒吃完或濫用會產生抗藥性細菌，治療會難很多。",
+  "ja": "飲み切らなかったり使いすぎたりすると、治りにくい耐性菌が生まれます。"
+ },
+ "ถ้ามีผื่น ปากบวม ตาบวม หายใจลำบากหลังกินยา ให้หยุดยาและรีบพบแพทย์ทันที": {
+  "en": "If you get a rash, swollen lips or eyes, or trouble breathing after taking it, stop and see a doctor right away.",
+  "zh": "吃藥後如果出現皮疹、嘴唇或眼睛腫、呼吸困難，要停藥並立刻就醫。",
+  "ja": "飲んだあとに発疹、くちびるや目の腫れ、息苦しさが出たら、すぐにやめて受診を。"
+ },
+ "ยาแก้อักเสบ ≠ ยาปฏิชีวนะ": {
+  "en": "Anti-inflammatory ≠ antibiotic",
+  "zh": "消炎止痛藥 ≠ 抗生素",
+  "ja": "消炎鎮痛薬 ≠ 抗生物質"
+ },
+ "คนไทยมักเรียกยาปฏิชีวนะว่า “ยาแก้อักเสบ” ซึ่งเป็นยาคนละกลุ่มกัน": {
+  "en": "In Thailand people often call antibiotics \"anti-inflammatories\" — but they're different groups of medicine.",
+  "zh": "在泰國，很多人把抗生素叫做「消炎藥」（台灣也常這樣說），但它們是不同類的藥。",
+  "ja": "タイでは抗生物質を「炎症止め」と呼ぶ人が多いのですが、まったく別の種類の薬です。"
+ },
+ "ยาแก้อักเสบ (NSAIDs) เช่น ไอบูโพรเฟน ลดปวด บวม แดง ร้อน แต่ไม่ฆ่าเชื้อ": {
+  "en": "Anti-inflammatories (NSAIDs) such as ibuprofen ease pain, swelling, redness and heat, but don't kill germs.",
+  "zh": "消炎止痛藥（NSAIDs）例如布洛芬，可緩解疼痛、腫脹、紅、熱，但不會殺菌。",
+  "ja": "イブプロフェンなどの消炎鎮痛薬（NSAIDs）は痛み・腫れ・赤み・熱をやわらげますが、菌は殺しません。"
+ },
+ "ยาปฏิชีวนะ เช่น อะม็อกซีซิลลิน ใช้ฆ่าเชื้อแบคทีเรีย ไม่ได้ลดปวดบวมโดยตรง": {
+  "en": "Antibiotics such as amoxicillin kill bacteria, but don't directly ease pain or swelling.",
+  "zh": "抗生素例如安莫西林用來殺細菌，不會直接止痛消腫。",
+  "ja": "アモキシシリンなどの抗生物質は細菌を殺しますが、痛みや腫れを直接おさえるわけではありません。"
+ },
+ "เวลาซื้อยาควรบอกอาการให้ชัด เภสัชกรจะเลือกยาให้ตรงกับสาเหตุ": {
+  "en": "When buying medicine, describe your symptoms clearly so the pharmacist can choose one that fits the cause.",
+  "zh": "買藥時要把症狀說清楚，藥師才能依原因選對藥。",
+  "ja": "薬を買うときは症状をはっきり伝えましょう。薬剤師が原因に合った薬を選んでくれます。"
+ },
+ "ซองสีชากันแสง": {
+  "en": "Light-proof amber bags",
+  "zh": "避光褐色藥袋",
+  "ja": "遮光袋"
+ },
+ "ยาบางชนิดเสื่อมสลายเมื่อโดนแสง จึงใช้ซองหรือขวดสีชา": {
+  "en": "Some medicines break down in light, so they go in amber bags or bottles.",
+  "zh": "有些藥遇光會分解，所以裝在褐色藥袋或藥瓶裡。",
+  "ja": "光で分解する薬は、茶色い袋やびんに入れます。"
+ },
+ "อย่าแกะยาออกจากซองกันแสงมาใส่ตลับใสทิ้งไว้นาน ๆ": {
+  "en": "Don't move medicines out of their light-proof packaging into a clear box for long.",
+  "zh": "不要把藥從避光包裝拿出來，長時間放在透明盒子裡。",
+  "ja": "遮光の袋から出して、透明なケースに長く入れておかないこと。"
+ },
+ "ยาเย็น 2–8°C": {
+  "en": "Cold medicines 2–8°C",
+  "zh": "冷藏藥 2–8°C",
+  "ja": "冷蔵の薬 2〜8°C"
+ },
+ "ยาบางชนิดต้องเก็บในตู้เย็น 2–8°C ตลอดเวลา เรียกว่าระบบลูกโซ่ความเย็น": {
+  "en": "Some medicines must always stay in a 2–8°C fridge — this is called the cold chain.",
+  "zh": "有些藥必須一直保存在 2–8°C 冰箱，這叫做冷鏈。",
+  "ja": "いつも2〜8°Cの冷蔵庫に入れておく必要がある薬もあります。これをコールドチェーンといいます。"
+ },
+ "ขนส่งกลับบ้านด้วยกระเป๋าเก็บความเย็นกับไอซ์แพ็ก แต่ไม่ให้ยาสัมผัสน้ำแข็งโดยตรง": {
+  "en": "Carry them home in a cool bag with an ice pack, but don't let the medicine touch the ice directly.",
+  "zh": "用保冷袋加冰寶帶回家，但不要讓藥直接碰到冰塊。",
+  "ja": "保冷バッグと保冷剤で持ち帰りますが、薬が氷に直接ふれないようにします。"
+ },
+ "ยาที่แข็งตัวเพราะแช่แข็งไม่ควรนำมาใช้": {
+  "en": "Medicine that has frozen solid should not be used.",
+  "zh": "結凍過的藥不能再用。",
+  "ja": "凍ってしまった薬は使わないこと。"
+ },
+ "ยากับอากาศร้อน": {
+  "en": "Medicines in hot weather",
+  "zh": "藥品與炎熱天氣",
+  "ja": "薬と暑い天気"
+ },
+ "ยาส่วนใหญ่ควรเก็บที่อุณหภูมิไม่เกินที่ฉลากกำหนด มักไม่เกิน 25–30°C พ้นแสงแดดและความชื้น": {
+  "en": "Store most medicines no warmer than the label says — usually below 25–30°C, away from sun and moisture.",
+  "zh": "大部分藥品要存放在標籤規定的溫度以下，通常不超過 25–30°C，避開日照和潮濕。",
+  "ja": "ほとんどの薬はラベルの温度以下（たいてい25〜30°C以下）で、直射日光と湿気を避けて保管します。"
+ },
+ "อย่าทิ้งยาไว้ในรถที่จอดกลางแดด ข้างในร้อนจนยาเสื่อมได้": {
+  "en": "Don't leave medicines in a car parked in the sun — it gets hot enough to ruin them.",
+  "zh": "不要把藥放在停在太陽下的車裡，車內熱到藥會變質。",
+  "ja": "日なたに止めた車に薬を置きっぱなしにしないこと。中が熱くなって薬がダメになります。"
+ },
+ "ยาที่เปลี่ยนสี เปลี่ยนกลิ่น หรือยาเม็ดที่ชื้นเยิ้ม ไม่ควรนำมาใช้ ให้ปรึกษาเภสัชกร": {
+  "en": "Don't use medicine that has changed colour or smell, or tablets that are damp and sticky — ask a pharmacist.",
+  "zh": "變色、變味或受潮黏黏的藥錠不要再用，請諮詢藥師。",
+  "ja": "色やにおいが変わった薬、湿ってべたべたの錠剤は使わず、薬剤師に相談しましょう。"
+ },
+ "บดยาแบ่งห่อ": {
+  "en": "Crushing and packing",
+  "zh": "磨粉分包",
+  "ja": "粉砕と分包"
+ },
+ "ช่วยผู้ป่วยกลืนลำบากหรือให้ยาทางสายให้อาหาร": {
+  "en": "Helps patients who struggle to swallow, or who take medicine through a feeding tube",
+  "zh": "幫助吞嚥困難或用鼻胃管給藥的病人",
+  "ja": "飲み込みにくい人や、チューブで栄養をとる人を助けます"
+ },
+ "ไม่ใช่ทุกยาที่บดได้ ต้องเช็กรายการยาห้ามบดก่อนทุกครั้ง": {
+  "en": "Not every medicine can be crushed — always check the do-not-crush list first.",
+  "zh": "不是每種藥都能磨粉，每次都要先查「不可磨粉」清單。",
+  "ja": "すべての薬を粉砕できるわけではありません。毎回「粉砕不可」リストを確認しましょう。"
+ },
+ "ใครทำอะไรในร้านยา": {
+  "en": "Who does what in a pharmacy",
+  "zh": "藥局裡誰做什麼",
+  "ja": "薬局ではだれが何をする？"
+ },
+ "ร้านยาแผนปัจจุบันต้องมีเภสัชกรอยู่ปฏิบัติหน้าที่ตลอดเวลาที่เปิดร้าน": {
+  "en": "In Thailand, a pharmacy must have a pharmacist on duty the whole time it's open.",
+  "zh": "在泰國，藥局營業時間內必須一直有藥師執業。",
+  "ja": "タイでは、薬局が開いている間はずっと薬剤師がいなければなりません。"
+ },
+ "ผู้ช่วยเภสัชกรช่วยงานได้ เช่น จัดเตรียมยา นับยา ติดฉลาก และดูแลการจัดเก็บยา ภายใต้การกำกับของเภสัชกร": {
+  "en": "Pharmacy assistants help prepare and count medicines, label them and look after storage, under a pharmacist's supervision.",
+  "zh": "藥局助理可以在藥師監督下協助備藥、數藥、貼標籤和管理藥品存放。",
+  "ja": "薬局の助手は薬剤師の監督のもとで、薬の準備や数え、ラベル貼り、保管を手伝います。"
+ },
+ "การส่งมอบยาและให้คำแนะนำการใช้ยาแก่ผู้ป่วยเป็นหน้าที่ของเภสัชกร": {
+  "en": "Handing over medicines and advising patients on how to use them is the pharmacist's job.",
+  "zh": "交付藥品並向病人說明用法，是藥師的工作。",
+  "ja": "薬を渡して使い方を説明するのは薬剤師の仕事です。"
+ },
+ "ถ้าไม่แน่ใจเรื่องยา ถามเภสัชกรประจำร้านได้เสมอ": {
+  "en": "If you're unsure about a medicine, you can always ask the pharmacist.",
+  "zh": "對藥有疑問時，隨時都可以問藥局的藥師。",
+  "ja": "薬のことで迷ったら、いつでも薬局の薬剤師に聞きましょう。"
+ },
+ "ร้านยาคุณภาพ (GPP)": {
+  "en": "Good Pharmacy Practice (GPP)",
+  "zh": "優良藥局作業規範（GPP）",
+  "ja": "薬局の品質基準（GPP）"
+ },
+ "GPP คือหลักวิธีปฏิบัติทางเภสัชกรรมชุมชน มาตรฐานที่ร้านยาแผนปัจจุบันต้องทำตาม": {
+  "en": "GPP (Good Pharmacy Practice) is the standard community pharmacies in Thailand must follow.",
+  "zh": "GPP 是泰國社區藥局必須遵守的優良藥事作業規範。",
+  "ja": "GPP（Good Pharmacy Practice）は、タイの薬局が守らなければならない基準です。"
+ },
+ "ร้านยาต้องผ่านเกณฑ์ GPP ก่อนจึงจะได้รับอนุญาตเปิดให้บริการ": {
+  "en": "A pharmacy must pass GPP before it's licensed to open.",
+  "zh": "藥局要先通過 GPP 才能取得營業許可。",
+  "ja": "GPPを満たさないと薬局の営業許可がおりません。"
+ },
+ "ต้องมีเภสัชกรอยู่ปฏิบัติงาน สวมเสื้อกาวน์ และแสดงป้ายชื่อ เลขใบอนุญาต และรูปถ่าย": {
+  "en": "A pharmacist must be on duty in a white coat, displaying a name badge, licence number and photo.",
+  "zh": "藥師必須在場執業、穿白袍，並展示姓名牌、執照號碼和照片。",
+  "ja": "薬剤師が勤務し、白衣を着て、名札・免許番号・写真を掲示します。"
+ },
+ "มีมุมให้คำปรึกษาแยกสัดส่วน เก็บยาทั่วไปไม่เกิน 30°C และยาเย็นที่ 2–8°C": {
+  "en": "A separate counseling corner; general medicines below 30°C and cold medicines at 2–8°C.",
+  "zh": "設有獨立諮詢角落，一般藥品存放在 30°C 以下，冷藏藥 2–8°C。",
+  "ja": "区切られた相談コーナーがあり、一般の薬は30°C以下、冷蔵の薬は2〜8°Cで保管。"
+ },
+ "ยาหมดอายุต้องแยกเก็บ และจ่ายยาตามหลักหมดอายุก่อนออกก่อน (FEFO)": {
+  "en": "Expired stock must be kept separately, and medicines dispensed first-expiry, first-out (FEFO).",
+  "zh": "過期藥品要分開存放，依「先到期先出」（FEFO）給藥。",
+  "ja": "期限切れの薬は分けて保管し、期限の近いものから出します（FEFO）。"
+ },
+ "ต้องถามประวัติแพ้ยาก่อนจ่ายยาทุกครั้ง": {
+  "en": "Always ask about drug allergies before dispensing.",
+  "zh": "每次給藥前都要詢問藥物過敏史。",
+  "ja": "薬を渡す前に毎回アレルギー歴を確認します。"
+ },
+ "ร้านยา": {
+  "en": "Rx, ",
+  "zh": "神速",
+  "ja": "おまたせ"
+ },
+ "ทันใจ": {
+  "en": "Please!",
+  "zh": "藥局",
+  "ja": "薬局"
+ },
+ "แตะเพื่อเริ่มเปิดร้าน": {
+  "en": "Tap to open the pharmacy",
+  "zh": "點一下開店",
+  "ja": "タップしてお店をオープン"
+ },
+ "ตัวละครและร้านยาเป็นเรื่องสมมติ · เกมนี้ทำเพื่อการเรียนรู้และความบันเทิง ไม่ใช่แหล่งอ้างอิงทางการแพทย์": {
+  "en": "Characters and pharmacies are fictional · This game is for learning and fun, not a medical reference",
+  "zh": "角色和藥局都是虛構的 · 本遊戲用於學習和娛樂，不是醫療參考資料",
+  "ja": "登場人物と薬局はフィクションです · 学びと娯楽のためのゲームで、医療の参考資料ではありません"
+ },
+ "ตั้งค่า": {
+  "en": "Settings",
+  "zh": "設定",
+  "ja": "設定"
+ },
+ "เลื่อนลงแล้วเลือก <b>เพิ่มไปยังหน้าจอโฮม</b>": {
+  "en": "Scroll down and choose <b>Add to Home Screen</b>",
+  "zh": "往下滑，選擇<b>加入主畫面</b>",
+  "ja": "下にスクロールして<b>ホーム画面に追加</b>を選ぶ"
+ },
+ "เปิดเกมจากไอคอนนี้ เล่นเต็มจอได้เลย!": {
+  "en": "Open the game from this icon to play full screen!",
+  "zh": "從這個圖示開啟遊戲，就能全螢幕玩！",
+  "ja": "このアイコンから開けば全画面で遊べる！"
+ },
+ "ไม่มีแถบเบราว์เซอร์มากวน เหมือนแอปเกม": {
+  "en": "No browser bars in the way — just like a game app",
+  "zh": "沒有瀏覽器工具列干擾，就像遊戲 App",
+  "ja": "ブラウザのバーがなく、ゲームアプリみたい"
+ },
+ "แตะปุ่ม <b>⋯</b> ข้างช่องที่อยู่เว็บ": {
+  "en": "Tap the <b>⋯</b> button next to the address bar",
+  "zh": "點網址列旁的 <b>⋯</b> 按鈕",
+  "ja": "アドレスバーの横の <b>⋯</b> をタップ"
+ },
+ "ถ้าแถบล่างมีปุ่มแชร์ อยู่แล้ว แตะปุ่มนั้นแล้วข้ามไปขั้นถัดไปได้เลย": {
+  "en": "If the bottom bar already has a Share button, tap it and skip to the next step",
+  "zh": "如果下方工具列已經有分享按鈕，點它直接跳到下一步",
+  "ja": "下のバーに共有ボタンがあれば、それをタップして次へ進んでOK"
+ },
+ "เลือก <b>แชร์</b>": {
+  "en": "Choose <b>Share</b>",
+  "zh": "選擇<b>分享</b>",
+  "ja": "<b>共有</b>を選ぶ"
+ },
+ "เปิดสวิตช์ <b>เปิดเป็นเว็บแอป</b> ไว้ แล้วแตะ <b>เพิ่ม</b>": {
+  "en": "Turn on <b>Open as Web App</b>, then tap <b>Add</b>",
+  "zh": "打開<b>以網頁 App 開啟</b>，再點<b>新增</b>",
+  "ja": "<b>Webアプリとして開く</b>をオンにして<b>追加</b>をタップ"
+ },
+ "แตะปุ่ม <b>แชร์</b> ที่แถบล่างของ Safari": {
+  "en": "Tap the <b>Share</b> button in Safari's bottom bar",
+  "zh": "點 Safari 下方工具列的<b>分享</b>按鈕",
+  "ja": "Safari の下のバーの<b>共有</b>ボタンをタップ"
+ },
+ "รูปสี่เหลี่ยมมีลูกศรชี้ขึ้น": {
+  "en": "A square with an arrow pointing up",
+  "zh": "一個有向上箭頭的方框",
+  "ja": "上向きの矢印がついた四角"
+ },
+ "แตะ <b>เพิ่ม</b> ที่มุมขวาบน": {
+  "en": "Tap <b>Add</b> at the top right",
+  "zh": "點右上角的<b>新增</b>",
+  "ja": "右上の<b>追加</b>をタップ"
+ },
+ "แตะปุ่ม <b>แชร์</b> ที่ช่องที่อยู่เว็บด้านบน": {
+  "en": "Tap the <b>Share</b> button in the address bar at the top",
+  "zh": "點上方網址列的<b>分享</b>按鈕",
+  "ja": "上のアドレスバーの<b>共有</b>ボタンをタップ"
+ },
+ "เปิดเกมใน <b>Safari</b> ก่อน": {
+  "en": "Open the game in <b>Safari</b> first",
+  "zh": "先用 <b>Safari</b> 開啟遊戲",
+  "ja": "まず <b>Safari</b> でゲームを開く"
+ },
+ "กดปุ่มคัดลอกลิงก์ด้านล่าง แล้วเปิด Safari วางในช่องที่อยู่เว็บ": {
+  "en": "Tap the copy-link button below, then open Safari and paste it into the address bar",
+  "zh": "點下方的複製連結按鈕，再打開 Safari 貼到網址列",
+  "ja": "下のリンクコピーをタップして、Safari のアドレスバーに貼り付け"
+ },
+ "แตะปุ่ม <b>⋯</b> มุมขวาบน": {
+  "en": "Tap the <b>⋯</b> button at the top right",
+  "zh": "點右上角的 <b>⋯</b> 按鈕",
+  "ja": "右上の <b>⋯</b> をタップ"
+ },
+ "เลือก <b>เปิดในเบราว์เซอร์</b>": {
+  "en": "Choose <b>Open in browser</b>",
+  "zh": "選擇<b>在瀏覽器中開啟</b>",
+  "ja": "<b>ブラウザで開く</b>を選ぶ"
+ },
+ "(Open in browser · บางแอปเขียนว่า เปิดใน Safari หรือ เปิดใน Chrome)": {
+  "en": "(Some apps say Open in Safari or Open in Chrome)",
+  "zh": "（有些 App 寫的是「在 Safari 中開啟」或「在 Chrome 中開啟」）",
+  "ja": "（アプリによっては「Safariで開く」「Chromeで開く」と書かれています）"
+ },
+ "เกมจะเปิดในเบราว์เซอร์ของเครื่อง": {
+  "en": "The game opens in your phone's browser",
+  "zh": "遊戲會在手機的瀏覽器中開啟",
+  "ja": "ゲームが端末のブラウザで開きます"
+ },
+ "ตอนนี้เปิดเกมอยู่ในแอป {0} ซึ่งเล่นเต็มจอไม่ได้": {
+  "en": "The game is open inside the {0} app, which can't play full screen",
+  "zh": "現在遊戲開在 {0} App 裡，無法全螢幕",
+  "ja": "今は {0} アプリの中で開いているので、全画面にできません"
+ },
+ "จากนั้นกด ⚙️ ตั้งค่า › เล่นเต็มจอ เพื่อดูวิธีเพิ่มเกมไว้ที่หน้าจอโฮม": {
+  "en": "Then tap ⚙️ Settings › Full screen to see how to add the game to your Home Screen",
+  "zh": "然後點 ⚙️ 設定 › 全螢幕，看怎麼把遊戲加到主畫面",
+  "ja": "次に ⚙️ 設定 › 全画面 で、ホーム画面に追加する方法を見よう"
+ },
+ "แตะเริ่มเกม แล้วเกมจะขยายเต็มจอให้เอง": {
+  "en": "Tap to start and the game goes full screen by itself",
+  "zh": "點開始遊戲，遊戲會自動全螢幕",
+  "ja": "タップして始めると自動で全画面になります"
+ },
+ "เล่นเต็มจอ · ขั้นที่": {
+  "en": "Full screen · step",
+  "zh": "全螢幕 · 步驟",
+  "ja": "全画面 · ステップ"
+ },
+ "จาก": {
+  "en": "of",
+  "zh": "/",
+  "ja": "/"
+ },
+ "📲 เปิดในเบราว์เซอร์ก่อนนะ": {
+  "en": "📲 Open in a browser first",
+  "zh": "📲 先用瀏覽器開啟",
+  "ja": "📲 まずブラウザで開いてね"
+ },
+ "📱 เปิดร้านแบบเต็มจอ": {
+  "en": "📱 Play full screen",
+  "zh": "📱 全螢幕開店",
+  "ja": "📱 全画面でオープン"
+ },
+ "🔗 คัดลอกลิงก์เกม": {
+  "en": "🔗 Copy game link",
+  "zh": "🔗 複製遊戲連結",
+  "ja": "🔗 ゲームのリンクをコピー"
+ },
+ "เล่นไว้แล้ว? ไอคอนบนหน้าจอโฮมเก็บเซฟแยกจากเบราว์เซอร์ คัดลอกรหัสเซฟไว้ก่อน แล้วไปวางที่ ⚙️ ตั้งค่า › ย้ายเซฟ": {
+  "en": "Already playing? The Home Screen icon keeps a separate save from the browser. Copy your save code first, then paste it in ⚙️ Settings › Move save",
+  "zh": "已經玩過了？主畫面圖示的存檔和瀏覽器分開，先複製存檔碼，再到 ⚙️ 設定 › 轉移存檔貼上",
+  "ja": "もう遊んでいる？ホーム画面のアイコンはブラウザとは別のセーブになります。先にセーブコードをコピーして ⚙️ 設定 › セーブ移行 に貼り付けてね"
+ },
+ "💾 คัดลอกรหัสเซฟ": {
+  "en": "💾 Copy save code",
+  "zh": "💾 複製存檔碼",
+  "ja": "💾 セーブコードをコピー"
+ },
+ "ย้อนกลับ": {
+  "en": "Back",
+  "zh": "返回",
+  "ja": "戻る"
+ },
+ "ไว้ทีหลัง": {
+  "en": "Later",
+  "zh": "以後再說",
+  "ja": "あとで"
+ },
+ "เข้าใจแล้ว": {
+  "en": "Got it",
+  "zh": "知道了",
+  "ja": "わかった"
+ },
+ "ถัดไป": {
+  "en": "Next",
+  "zh": "下一步",
+  "ja": "次へ"
+ },
+ "ยกเลิก": {
+  "en": "Cancel",
+  "zh": "取消",
+  "ja": "キャンセル"
+ },
+ "เพิ่มไปยังหน้าจอโฮม": {
+  "en": "Add to Home Screen",
+  "zh": "加入主畫面",
+  "ja": "ホーム画面に追加"
+ },
+ "เพิ่ม": {
+  "en": "Add",
+  "zh": "新增",
+  "ja": "追加"
+ },
+ "แชร์": {
+  "en": "Share",
+  "zh": "分享",
+  "ja": "共有"
+ },
+ "เพิ่มบุ๊กมาร์ก": {
+  "en": "Add Bookmark",
+  "zh": "加入書籤",
+  "ja": "ブックマークを追加"
+ },
+ "ค้นหาในหน้า": {
+  "en": "Find on Page",
+  "zh": "在頁面上尋找",
+  "ja": "ページを検索"
+ },
+ "แท็บใหม่": {
+  "en": "New Tab",
+  "zh": "新增分頁",
+  "ja": "新規タブ"
+ },
+ "คัดลอก": {
+  "en": "Copy",
+  "zh": "拷貝",
+  "ja": "コピー"
+ },
+ "เพิ่มไปยังรายการอ่าน": {
+  "en": "Add to Reading List",
+  "zh": "加入閱讀列表",
+  "ja": "リーディングリストに追加"
+ },
+ "เปิดเป็นเว็บแอป": {
+  "en": "Open as Web App",
+  "zh": "以網頁 App 開啟",
+  "ja": "Webアプリとして開く"
+ },
+ "เปิดในเบราว์เซอร์": {
+  "en": "Open in browser",
+  "zh": "在瀏覽器中開啟",
+  "ja": "ブラウザで開く"
+ },
+ "คัดลอกลิงก์": {
+  "en": "Copy link",
+  "zh": "複製連結",
+  "ja": "リンクをコピー"
+ },
+ "รีเฟรช": {
+  "en": "Refresh",
+  "zh": "重新整理",
+  "ja": "再読み込み"
+ },
+ "ผ่าน {0} ด่าน · ดาว {1} · เหรียญ {2}": {
+  "en": "{0} levels cleared · {1} stars · {2} coins",
+  "zh": "過了 {0} 關 · {1} 顆星 · {2} 金幣",
+  "ja": "{0}ステージクリア · 星 {1} · コイン {2}"
+ },
+ "💾 ย้ายเซฟ": {
+  "en": "💾 Move save",
+  "zh": "💾 轉移存檔",
+  "ja": "💾 セーブ移行"
+ },
+ "ยินดีต้อนรับสู่ร้านแบบเต็มจอ!": {
+  "en": "Welcome to the full-screen pharmacy!",
+  "zh": "歡迎來到全螢幕藥局！",
+  "ja": "全画面の薬局へようこそ！"
+ },
+ "ย้ายเซฟไปเล่นต่อที่อื่น": {
+  "en": "Move your save to play elsewhere",
+  "zh": "轉移存檔到別處繼續玩",
+  "ja": "セーブを移して別の場所で続ける"
+ },
+ "<p class=\"rz-sub\">เคยเล่นไว้ในเบราว์เซอร์? วางรหัสเซฟด้านล่างแล้วเล่นต่อได้เลย ถ้าเพิ่งเริ่มเล่น กดปิดได้เลย</p>": {
+  "en": "<p class=\"rz-sub\">Played in the browser before? Paste your save code below and carry on. Just starting? You can close this.</p>",
+  "zh": "<p class=\"rz-sub\">之前在瀏覽器玩過？把存檔碼貼在下面就能繼續玩。剛開始玩的話直接關閉就好。</p>",
+  "ja": "<p class=\"rz-sub\">ブラウザで遊んでいた？下にセーブコードを貼れば続きから遊べます。初めてなら閉じてOK。</p>"
+ },
+ "<p class=\"rz-sub small\">ใช้ย้ายจาก Safari ไปไอคอนบนหน้าจอโฮม หรือย้ายไปเครื่องใหม่</p>": {
+  "en": "<p class=\"rz-sub small\">Use this to move from Safari to the Home Screen icon, or to a new device</p>",
+  "zh": "<p class=\"rz-sub small\">用來從 Safari 轉到主畫面圖示，或轉到新手機</p>",
+  "ja": "<p class=\"rz-sub small\">Safari からホーム画面のアイコンへ、または新しい端末へ移すときに使います</p>"
+ },
+ "ส่งเซฟออก": {
+  "en": "Export save",
+  "zh": "匯出存檔",
+  "ja": "セーブを書き出す"
+ },
+ "คัดลอกรหัสเซฟ": {
+  "en": "Copy save code",
+  "zh": "複製存檔碼",
+  "ja": "セーブコードをコピー"
+ },
+ "รับเซฟเข้า": {
+  "en": "Import save",
+  "zh": "匯入存檔",
+  "ja": "セーブを読み込む"
+ },
+ "วางรหัสที่คัดลอกมา แล้วกดโหลดเซฟ": {
+  "en": "Paste the code you copied, then tap Load save",
+  "zh": "貼上複製的存檔碼，再點載入存檔",
+  "ja": "コピーしたコードを貼り付けて「セーブを読み込む」をタップ"
+ },
+ "วางจากคลิปบอร์ด": {
+  "en": "Paste from clipboard",
+  "zh": "從剪貼簿貼上",
+  "ja": "クリップボードから貼り付け"
+ },
+ "โหลดเซฟ": {
+  "en": "Load save",
+  "zh": "載入存檔",
+  "ja": "セーブを読み込む"
+ },
+ "รหัสไม่ถูกต้อง ลองกดคัดลอกรหัสเซฟใหม่อีกครั้ง แล้ววางให้ครบทั้งหมด": {
+  "en": "That code isn't valid. Copy the save code again and paste all of it.",
+  "zh": "存檔碼不正確，請重新複製存檔碼並完整貼上。",
+  "ja": "コードが正しくありません。もう一度セーブコードをコピーして、全部貼り付けてください。"
+ },
+ "เจอเซฟแล้ว!": {
+  "en": "Save found!",
+  "zh": "找到存檔了！",
+  "ja": "セーブが見つかった！"
+ },
+ "เซฟในเครื่องนี้ (": {
+  "en": "The save on this device (",
+  "zh": "這台裝置上的存檔（",
+  "ja": "この端末のセーブ（"
+ },
+ ") จะถูกแทนที่": {
+  "en": ") will be replaced",
+  "zh": "）會被取代",
+  "ja": "）は上書きされます"
+ },
+ "ใช้เซฟนี้เลย": {
+  "en": "Use this save",
+  "zh": "使用這個存檔",
+  "ja": "このセーブを使う"
+ },
+ "ภาษา": {
+  "en": "Language",
+  "zh": "語言",
+  "ja": "言語"
+ },
+ "คำแนะนำจากพี่แอน": {
+  "en": "Tips from Ann",
+  "zh": "安姐的提示",
+  "ja": "アンさんのヒント"
+ },
+ "มือชี้สอนวิธีเล่นและระบบใหม่": {
+  "en": "A pointing hand teaches how to play and new features",
+  "zh": "手指提示教你怎麼玩和新功能",
+  "ja": "指さしで遊び方や新しい機能を教えてくれる"
+ },
+ "เสียงประกอบ": {
+  "en": "Sound effects",
+  "zh": "音效",
+  "ja": "効果音"
+ },
+ "เพลง": {
+  "en": "Music",
+  "zh": "音樂",
+  "ja": "音楽"
+ },
+ "🎨 ไอคอนยาแบบ 3D": {
+  "en": "🎨 3D medicine icons",
+  "zh": "🎨 3D 藥品圖示",
+  "ja": "🎨 3Dの薬アイコン"
+ },
+ "ปิดไว้": {
+  "en": "Off",
+  "zh": "關閉",
+  "ja": "オフ"
+ },
+ "ไอคอนแบบคลาสสิก": {
+  "en": "classic icons",
+  "zh": "經典圖示",
+  "ja": "クラシックアイコン"
+ },
+ "📳 สั่นตอนเล่น": {
+  "en": "📳 Vibration",
+  "zh": "📳 震動",
+  "ja": "📳 バイブ"
+ },
+ "สั่นเบา ๆ ตอนบดยา เขย่าขวด เสิร์ฟยา และตอนพลาด": {
+  "en": "Light buzz when crushing, shaking, serving and missing",
+  "zh": "研磨、搖勻、交藥和失誤時輕輕震動",
+  "ja": "すりつぶす・振る・渡す・ミスのときに軽く振動"
+ },
+ "เล่นเต็มจอ": {
+  "en": "Full screen",
+  "zh": "全螢幕",
+  "ja": "全画面"
+ },
+ "เปิดเต็มจอให้เองทุกครั้งที่แตะเริ่มเกม": {
+  "en": "Go full screen every time you tap to start",
+  "zh": "每次點開始遊戲時自動全螢幕",
+  "ja": "スタートするたびに自動で全画面"
+ },
+ "📱 เล่นเต็มจอ": {
+  "en": "📱 Play full screen",
+  "zh": "📱 全螢幕遊玩",
+  "ja": "📱 全画面で遊ぶ"
+ },
+ "เปิดในเบราว์เซอร์ก่อน แล้วเพิ่มเกมไว้ที่หน้าจอโฮม": {
+  "en": "Open in a browser first, then add the game to your Home Screen",
+  "zh": "先用瀏覽器開啟，再把遊戲加到主畫面",
+  "ja": "まずブラウザで開いて、ゲームをホーム画面に追加"
+ },
+ "เพิ่มเกมไว้ที่หน้าจอโฮม แล้วเปิดจากไอคอน": {
+  "en": "Add the game to your Home Screen and open it from the icon",
+  "zh": "把遊戲加到主畫面，從圖示開啟",
+  "ja": "ゲームをホーム画面に追加してアイコンから開く"
+ },
+ "ดูวิธี": {
+  "en": "How",
+  "zh": "看說明",
+  "ja": "見かた"
+ },
+ "📊 ส่งสถิติการเล่น": {
+  "en": "📊 Send play stats",
+  "zh": "📊 傳送遊玩統計",
+  "ja": "📊 プレイ統計を送る"
+ },
+ "ไม่เก็บชื่อ ใช้แค่สถิติการเล่นและจังหวัดโดยประมาณ เพื่อปรับด่านให้สนุกขึ้น": {
+  "en": "No names — only play stats and rough region, to make the levels more fun",
+  "zh": "不收集姓名，只用遊玩統計和大概地區，讓關卡更好玩",
+  "ja": "名前は集めません。プレイ統計とおおよその地域だけで、ステージをもっと楽しくします"
+ },
+ "📣 ชวนเพื่อน": {
+  "en": "📣 Invite friends",
+  "zh": "📣 邀請朋友",
+  "ja": "📣 友だちを誘う"
+ },
+ "ส่งลิงก์เกมให้เพื่อนผ่าน LINE หรือแอปอื่น": {
+  "en": "Send the game link to friends via LINE or another app",
+  "zh": "透過 LINE 或其他 App 把遊戲連結傳給朋友",
+  "ja": "LINEなどのアプリで友だちにリンクを送る"
+ },
+ "คัดลอกรหัสไปเล่นต่อที่ไอคอนหน้าจอโฮมหรือเครื่องอื่น": {
+  "en": "Copy a code to continue on the Home Screen icon or another device",
+  "zh": "複製存檔碼，到主畫面圖示或其他裝置繼續玩",
+  "ja": "コードをコピーして、ホーム画面のアイコンや別の端末で続ける"
+ },
+ "เปิด": {
+  "en": "Open",
+  "zh": "開啟",
+  "ja": "開く"
+ },
+ "เป็นกำลังใจให้ทำเวอร์ชันต่อไป": {
+  "en": "Encourage the next version",
+  "zh": "鼓勵開發下一個版本",
+  "ja": "次のバージョンへの応援に"
+ },
+ "สนับสนุน": {
+  "en": "Support",
+  "zh": "支持",
+  "ja": "応援する"
+ },
+ "💬 ติชม / แนะนำเกม": {
+  "en": "💬 Feedback / suggestions",
+  "zh": "💬 意見 / 建議",
+  "ja": "💬 感想・提案"
+ },
+ "บอกเราได้ว่าชอบอะไร อยากให้ปรับอะไร": {
+  "en": "Tell us what you like and what to improve",
+  "zh": "告訴我們你喜歡什麼、想改什麼",
+  "ja": "好きなところや直してほしいところを教えてね"
+ },
+ "เปิดฟอร์ม": {
+  "en": "Open form",
+  "zh": "開啟表單",
+  "ja": "フォームを開く"
+ },
+ "ตัวละคร ร้านยา และภาพยาเป็นเรื่องสมมติ เกร็ดความรู้ในเกมเป็นข้อมูลทั่วไป ไม่ใช่คำแนะนำการรักษา ควรปรึกษาแพทย์หรือเภสัชกรเสมอ": {
+  "en": "Characters, pharmacies and medicine pictures are fictional. Tips in the game are general information, not treatment advice — always consult a doctor or pharmacist.",
+  "zh": "角色、藥局和藥品圖片都是虛構的。遊戲中的小知識是一般資訊，不是治療建議，請務必諮詢醫師或藥師。",
+  "ja": "登場人物・薬局・薬の絵はフィクションです。ゲーム内の豆知識は一般的な情報で、治療のアドバイスではありません。必ず医師や薬剤師に相談してください。"
+ },
+ "ต่อเติมร้าน · ด่าน 13": {
+  "en": "Expand · level 13",
+  "zh": "擴建 · 第 13 關",
+  "ja": "増築 · ステージ13"
+ },
+ "ของขวัญ": {
+  "en": "Gift",
+  "zh": "禮物",
+  "ja": "プレゼント"
+ },
+ "ทดลองตัวช่วยฟรี": {
+  "en": "Free booster trial",
+  "zh": "免費試用道具",
+  "ja": "ブースター無料おためし"
+ },
+ "บทที่": {
+  "en": "Chapter",
+  "zh": "章節",
+  "ja": "チャプター"
+ },
+ "🚧 บทต่อไปกำลังพัฒนา · ติดตามเวอร์ชันใหม่": {
+  "en": "🚧 Next chapter in development · watch for the new version",
+  "zh": "🚧 下一章開發中 · 敬請期待新版本",
+  "ja": "🚧 次の章は開発中 · 新バージョンをお楽しみに"
+ },
+ "ร้านค้า": {
+  "en": "Shop",
+  "zh": "商店",
+  "ja": "ショップ"
+ },
+ "ภารกิจ": {
+  "en": "Quests",
+  "zh": "任務",
+  "ja": "ミッション"
+ },
+ "สารานุกรม": {
+  "en": "Encyclopedia",
+  "zh": "百科",
+  "ja": "図鑑"
+ },
+ "แต่งร้าน": {
+  "en": "Decorate",
+  "zh": "裝潢",
+  "ja": "デコ"
+ },
+ "🚧 รอเวอร์ชันใหม่": {
+  "en": "🚧 Coming soon",
+  "zh": "🚧 敬請期待",
+  "ja": "🚧 近日公開"
+ },
+ "เปิดบทใหม่": {
+  "en": "Open new chapter",
+  "zh": "開啟新章節",
+  "ja": "新しい章を開く"
+ },
+ "เล่นด่าน": {
+  "en": "Play level",
+  "zh": "開始關卡",
+  "ja": "ステージを遊ぶ"
+ },
+ "<div class=\"rz-swipeh\">👆 ปัดซ้าย-ขวาเพื่อเปลี่ยนบท</div>": {
+  "en": "<div class=\"rz-swipeh\">👆 Swipe left or right to change chapter</div>",
+  "zh": "<div class=\"rz-swipeh\">👆 左右滑動切換章節</div>",
+  "ja": "<div class=\"rz-swipeh\">👆 左右にスワイプで章を切り替え</div>"
+ },
+ "บทใหม่ต้องใช้ดาวรวม {0} ดวง ลองกลับไปเล่นด่านเก่าให้ได้ 3 ดาวนะ": {
+  "en": "The new chapter needs {0} stars in total. Go back and get 3★ on earlier levels!",
+  "zh": "新章節需要總共 {0} 顆星，回去把之前的關卡打到 3 星吧！",
+  "ja": "新しい章には合計 {0} 個の星が必要。前のステージで3つ星をねらおう！"
+ },
+ "ร้านค้าอัปเกรดเปิดแล้ว! ใช้เงินที่สะสมทำให้ร้านเร็วขึ้น พี่แถมให้อีก 100 แตะตรงนี้เลย": {
+  "en": "The upgrade shop is open! Spend your savings to make the pharmacy faster. Here's 100 extra — tap here!",
+  "zh": "升級商店開張了！用存下的錢讓藥局更快，再送你 100，點這裡！",
+  "ja": "アップグレードショップがオープン！貯めたお金でお店を速くしよう。100おまけするね、ここをタップ！"
+ },
+ "อัปเกรดแล้วใช้ได้ทุกด่าน พร้อมแล้วไปด่านต่อไปกันเลย!": {
+  "en": "Upgrades work on every level. Ready? On to the next level!",
+  "zh": "升級在每一關都有效，準備好就去下一關吧！",
+  "ja": "アップグレードは全ステージで有効。準備ができたら次のステージへ！"
+ },
+ "ยาที่ร้านเริ่มขายจะถูกบันทึกไว้ในสารานุกรม แตะเข้าไปอ่านเกร็ดความรู้ได้เลย": {
+  "en": "Medicines your pharmacy starts selling are saved in the encyclopedia — tap to read the tips!",
+  "zh": "藥局開始賣的藥會記錄在百科裡，點進去看小知識吧！",
+  "ja": "お店で売り始めた薬は図鑑に記録されます。タップして豆知識を読もう！"
+ },
+ "ภารกิจประจำวันมาแล้ว! ทำภารกิจครบรับเงินรางวัล เปลี่ยนใหม่ทุกวัน": {
+  "en": "Daily quests are here! Complete them for coin rewards — new ones every day.",
+  "zh": "每日任務來了！完成任務領獎金，每天都會更新。",
+  "ja": "デイリーミッション登場！クリアするとお金がもらえる。毎日新しくなるよ。"
+ },
+ "หลังร้านเปิดแล้ว! ใช้เงินเปลี่ยนสีชั้นวางยา แต่งธีมเทศกาล ร้านยิ่งสวย ลูกค้ายิ่งให้ทิปมากขึ้น": {
+  "en": "The back room is open! Spend coins to recolour the shelves and add festival themes — the prettier the shop, the bigger the tips.",
+  "zh": "藥局後場開放了！花錢換藥架顏色、布置節慶主題，店越漂亮客人小費越多。",
+  "ja": "バックヤードがオープン！お金で棚の色を変えたり季節のテーマで飾ったり。お店がきれいなほどチップが増えるよ。"
+ },
+ "ร้านเราผ่านมาตรฐาน GPP ตั้งแต่เปิดร้านแล้ว ต่อไปเก็บเงินต่อเติมบริการเสริมให้ลูกค้าประทับใจ แตะที่ร้านเลย": {
+  "en": "Our pharmacy has met the GPP standard since opening. Next, save up for extra services that delight customers — tap the shop!",
+  "zh": "我們的藥局開幕就通過 GPP 標準了，接下來存錢加點加值服務讓客人更滿意，點藥局吧！",
+  "ja": "わたしたちの薬局は開店時からGPP基準をクリア。次はお金を貯めて、お客さんが喜ぶサービスを追加しよう。お店をタップ！"
+ },
+ "ลดต้นทุนยาได้แล้ว! ซื้อยาทีละมากหรือสั่งตรงจากบริษัท ต้นทุนถูกลง ขายแต่ละชิ้นได้กำไรมากขึ้น ไปที่ร้านค้ากัน": {
+  "en": "You can lower drug costs now! Buy in bulk or order direct from the company — cheaper stock means more profit per item. Head to the shop!",
+  "zh": "現在可以降低進貨成本了！大量購買或直接向藥廠訂貨，成本更低，每件利潤更高。去商店看看！",
+  "ja": "仕入れコストを下げられるようになった！まとめ買いや製薬会社からの直接仕入れで原価が下がり、1個ごとの利益がアップ。ショップへ行こう！"
+ },
+ "รับแล้ว": {
+  "en": "Claimed",
+  "zh": "已領取",
+  "ja": "受け取り済み"
+ },
+ "ทำครบทั้ง 3 ภารกิจ": {
+  "en": "Complete all 3 quests",
+  "zh": "完成全部 3 個任務",
+  "ja": "3つのミッションをすべてクリア"
+ },
+ "ภารกิจใหม่ทุกวันตอนเที่ยงคืน": {
+  "en": "New quests every day at midnight",
+  "zh": "每天午夜更新任務",
+  "ja": "毎日0時に新しいミッション"
+ },
+ "ทำครบทั้ง 4 ภารกิจ · แถมเพชร 5": {
+  "en": "Complete all 4 quests · plus 5 gems",
+  "zh": "完成全部 4 個任務 · 加送 5 顆鑽石",
+  "ja": "4つのミッションをすべてクリア · ジェム5個おまけ"
+ },
+ "ภารกิจใหม่ทุกวันจันทร์": {
+  "en": "New quests every Monday",
+  "zh": "每週一更新任務",
+  "ja": "毎週月曜に新しいミッション"
+ },
+ "ประจำวัน": {
+  "en": "Daily",
+  "zh": "每日",
+  "ja": "デイリー"
+ },
+ "ประจำสัปดาห์": {
+  "en": "Weekly",
+  "zh": "每週",
+  "ja": "ウィークリー"
+ },
+ "มิชชั่น": {
+  "en": "Missions",
+  "zh": "挑戰",
+  "ja": "ミッション"
+ },
+ "รับทั้งหมด": {
+  "en": "Claim all",
+  "zh": "全部領取",
+  "ja": "すべて受け取る"
+ },
+ "ยังไม่มีรางวัลให้รับ": {
+  "en": "No rewards to claim yet",
+  "zh": "目前沒有可領的獎勵",
+  "ja": "受け取れる報酬はまだありません"
+ },
+ "สารานุกรมร้านยา": {
+  "en": "Pharmacy encyclopedia",
+  "zh": "藥局百科",
+  "ja": "薬局図鑑"
+ },
+ "ด่าน {0}": {
+  "en": "Level {0}",
+  "zh": "第 {0} 關",
+  "ja": "ステージ{0}"
+ },
+ "แตะการ์ดเพื่ออ่านเกร็ดความรู้ การ์ดที่มีป้ายใหม่คือเรื่องที่ยังไม่ได้อ่าน": {
+  "en": "Tap a card to read the tip. Cards marked NEW are ones you haven't read yet.",
+  "zh": "點卡片閱讀小知識，有「新」標記的是還沒讀過的。",
+  "ja": "カードをタップして豆知識を読もう。NEWマークはまだ読んでいないカード。"
+ },
+ "ความรู้ทั่วไป": {
+  "en": "General knowledge",
+  "zh": "一般知識",
+  "ja": "一般知識"
+ },
+ "🎮 ในเกมร้านยาทันใจ": {
+  "en": "🎮 In the game",
+  "zh": "🎮 在遊戲中",
+  "ja": "🎮 ゲームでは"
+ },
+ "ขายได้": {
+  "en": "Sells for",
+  "zh": "售價",
+  "ja": "売値"
+ },
+ "ต่อชิ้น ·": {
+  "en": "each ·",
+  "zh": "/件 ·",
+  "ja": "/個 ·"
+ },
+ "เป็นเหรียญในเกมเท่านั้น ไม่ใช่ราคาหรือกำไรของยาจริง": {
+  "en": "In-game coins only — not the real price or profit of the medicine",
+  "zh": "只是遊戲中的金幣，不是藥品真正的價格或利潤",
+  "ja": "ゲーム内のコインです。実際の薬の値段や利益ではありません"
+ },
+ "ดูทั้งหมด": {
+  "en": "See all",
+  "zh": "查看全部",
+  "ja": "すべて見る"
+ },
+ "อ่านแล้ว ✓": {
+  "en": "Read ✓",
+  "zh": "已讀 ✓",
+  "ja": "読んだ ✓"
+ },
+ "อ่านจบแล้ว รับ": {
+  "en": "Done reading, claim",
+  "zh": "讀完了，領取",
+  "ja": "読み終わった、受け取る"
+ },
+ "กำไร ฿": {
+  "en": "Profit ฿",
+  "zh": "利潤 ฿",
+  "ja": "利益 ฿"
+ },
+ "→ ฿{0}": {
+  "en": "→ ฿{0}",
+  "zh": "→ ฿{0}",
+  "ja": "→ ฿{0}"
+ },
+ "{0} · ต้นทุนต่ำสุดแล้ว": {
+  "en": "{0} · lowest cost reached",
+  "zh": "{0} · 已是最低成本",
+  "ja": "{0} · 最安値に到達"
+ },
+ "ถัดไป: {0} · {1}": {
+  "en": "Next: {0} · {1}",
+  "zh": "下一步：{0} · {1}",
+  "ja": "次：{0} · {1}"
+ },
+ "<span class=\"rz-max\">สูงสุด</span>": {
+  "en": "<span class=\"rz-max\">Max</span>",
+  "zh": "<span class=\"rz-max\">最高</span>",
+  "ja": "<span class=\"rz-max\">最大</span>"
+ },
+ "ธงราวสีลูกกวาด": {
+  "en": "Candy-coloured bunting",
+  "zh": "糖果色彩旗",
+  "ja": "キャンディ色のガーランド"
+ },
+ "ธงสามเหลี่ยมหลากสีขึงทั่วร้าน": {
+  "en": "Colourful triangle flags strung across the shop",
+  "zh": "五顏六色的三角旗掛滿整間店",
+  "ja": "カラフルな三角旗をお店じゅうに"
+ },
+ "ต้นไม้ใบใหญ่": {
+  "en": "Big leafy plants",
+  "zh": "大葉盆栽",
+  "ja": "大きな観葉植物"
+ },
+ "มอนสเตอร่าคู่ ข้างหน้าต่าง": {
+  "en": "A pair of monsteras by the window",
+  "zh": "窗邊一對龜背芋",
+  "ja": "窓辺にモンステラをふたつ"
+ },
+ "ไฟประดับรอบหน้าต่าง": {
+  "en": "Window fairy lights",
+  "zh": "窗邊裝飾燈",
+  "ja": "窓のイルミネーション"
+ },
+ "ไฟดวงเล็กกะพริบระยิบรอบซุ้ม": {
+  "en": "Tiny twinkling lights around the arch",
+  "zh": "拱門周圍一閃一閃的小燈",
+  "ja": "アーチのまわりでキラキラ光る小さなライト"
+ },
+ "ลูกโป่งฉลองร้าน": {
+  "en": "Celebration balloons",
+  "zh": "慶祝氣球",
+  "ja": "お祝いの風船"
+ },
+ "ลูกโป่งลอยฟ่องข้างชั้นยา": {
+  "en": "Balloons floating beside the shelves",
+  "zh": "氣球飄在藥架旁",
+  "ja": "薬棚のそばにふわふわ風船"
+ },
+ "แมวส้มประจำร้าน": {
+  "en": "Ginger shop cat",
+  "zh": "店貓小橘",
+  "ja": "看板猫の茶トラ"
+ },
+ "นอนหลับปุ๋ยบนขอบหน้าต่าง หางแกว่งไปมา": {
+  "en": "Snoozing on the window ledge, tail swishing",
+  "zh": "在窗台上呼呼大睡，尾巴搖來搖去",
+  "ja": "窓辺でぐっすりお昼寝、しっぽがゆらゆら"
+ },
+ "ป้ายไฟ OPEN": {
+  "en": "OPEN neon sign",
+  "zh": "OPEN 霓虹燈招牌",
+  "ja": "OPENのネオン"
+ },
+ "ป้ายนีออนสีชมพูแขวนกลางหน้าต่าง": {
+  "en": "A pink neon sign hanging in the window",
+  "zh": "粉紅色霓虹燈掛在窗戶中間",
+  "ja": "窓の真ん中にピンクのネオンサイン"
+ },
+ "ป้ายร้านไฟวิบวับ": {
+  "en": "Sparkly marquee sign",
+  "zh": "閃亮燈泡招牌",
+  "ja": "キラキラの電飾看板"
+ },
+ "ป้าย “ร้านยาทันใจ” ขอบไฟเหมือนโรงละคร": {
+  "en": "The shop sign framed with theatre-style bulbs",
+  "zh": "店名招牌加上劇院風燈泡邊框",
+  "ja": "劇場みたいな電球で縁どった店名の看板"
+ },
+ "ชั้นไม้โอ๊ค": {
+  "en": "Oak shelves",
+  "zh": "橡木藥架",
+  "ja": "オーク材の棚"
+ },
+ "ชั้นวางยาไม้สีน้ำผึ้ง ของเดิมของร้าน": {
+  "en": "Honey-coloured wooden shelves — the shop's originals",
+  "zh": "蜂蜜色的木頭藥架，店裡原本的",
+  "ja": "はちみつ色の木の棚。お店のもともとの棚"
+ },
+ "ชั้นมิ้นต์พาสเทล": {
+  "en": "Pastel mint shelves",
+  "zh": "粉薄荷綠藥架",
+  "ja": "パステルミントの棚"
+ },
+ "ทาสีเขียวมิ้นต์ สดชื่นสบายตา": {
+  "en": "Painted mint green, fresh and easy on the eyes",
+  "zh": "漆成薄荷綠，清新舒服",
+  "ja": "ミントグリーンでさわやか"
+ },
+ "ชั้นซากุระ": {
+  "en": "Sakura shelves",
+  "zh": "櫻花粉藥架",
+  "ja": "さくら色の棚"
+ },
+ "ชมพูหวาน เข้ากับผ้าม่านหน้าร้าน": {
+  "en": "Sweet pink to match the shop curtains",
+  "zh": "甜甜的粉紅色，和店門窗簾很搭",
+  "ja": "店先のカーテンに合うやさしいピンク"
+ },
+ "ชั้นขาวมินิมอล": {
+  "en": "Minimal white shelves",
+  "zh": "極簡白藥架",
+  "ja": "ミニマルな白い棚"
+ },
+ "ขาวสะอาด แบบร้านยาโมเดิร์น": {
+  "en": "Clean white, like a modern pharmacy",
+  "zh": "乾淨的白色，像現代藥局",
+  "ja": "清潔感のある白、モダンな薬局風"
+ },
+ "ชั้นไม้วอลนัท": {
+  "en": "Walnut shelves",
+  "zh": "胡桃木藥架",
+  "ja": "ウォルナット材の棚"
+ },
+ "ไม้สีเข้ม ขลังแบบร้านยาเก่าแก่": {
+  "en": "Dark wood with an old-time apothecary feel",
+  "zh": "深色木頭，老字號藥房的氣氛",
+  "ja": "濃い色の木で老舗の薬屋さんの風格"
+ },
+ "ชั้นวางยาทองคำ": {
+  "en": "Golden shelves",
+  "zh": "黃金藥架",
+  "ja": "金色の薬棚"
+ },
+ "ทองอร่าม สำหรับเภสัชระดับตำนาน": {
+  "en": "Gleaming gold for legendary pharmacists",
+  "zh": "金光閃閃，給傳說級藥師",
+  "ja": "伝説の薬剤師のためのピカピカの金"
+ },
+ "ฮาโลวีนหวานหลอน": {
+  "en": "Spooky-sweet Halloween",
+  "zh": "甜蜜驚魂萬聖節",
+  "ja": "ちょっぴりこわかわハロウィン"
+ },
+ "ธงค้างคาว ฟักทองยิ้ม ผีน้อยกับแมวดำ": {
+  "en": "Bat bunting, smiling pumpkins, a little ghost and a black cat",
+  "zh": "蝙蝠彩旗、笑臉南瓜、小幽靈和黑貓",
+  "ja": "コウモリのガーランド、にっこりかぼちゃ、小さなおばけと黒猫"
+ },
+ "คริสต์มาสหิมะใส": {
+  "en": "Snowy Christmas",
+  "zh": "白雪聖誕節",
+  "ja": "雪のクリスマス"
+ },
+ "มาลัยสน ต้นคริสต์มาส ตุ๊กตาหิมะ": {
+  "en": "Pine garland, Christmas tree and snowman",
+  "zh": "松枝花圈、聖誕樹和雪人",
+  "ja": "もみの木のガーランド、クリスマスツリー、雪だるま"
+ },
+ "สงกรานต์สาดสุข": {
+  "en": "Splashy Songkran",
+  "zh": "潑水節",
+  "ja": "ソンクランの水かけ祭り"
+ },
+ "ธงตุงหลากสี ขันน้ำลอยมะลิ ช้างพ่นน้ำ": {
+  "en": "Colourful tung flags, a water bowl with jasmine, and a water-spraying elephant",
+  "zh": "彩色長條旗、漂著茉莉花的水碗、噴水的大象",
+  "ja": "カラフルなトゥン旗、ジャスミンを浮かべた水鉢、水をふく象"
+ },
+ "ลอยกระทงแสงเทียน": {
+  "en": "Candlelit Loy Krathong",
+  "zh": "燭光水燈節",
+  "ja": "ろうそくの灯りのロイクラトン"
+ },
+ "มาลัยดาวเรือง กระทงใบตอง โคมยี่เป็ง": {
+  "en": "Marigold garland, banana-leaf krathong and Yi Peng lanterns",
+  "zh": "萬壽菊花環、香蕉葉水燈和天燈",
+  "ja": "マリーゴールドの花飾り、バナナの葉の灯ろう、イーペンのランタン"
+ },
+ "ตรุษจีนรับทรัพย์": {
+  "en": "Lucky Lunar New Year",
+  "zh": "招財農曆新年",
+  "ja": "福を呼ぶ旧正月"
+ },
+ "โคมแดง ส้มมงคล สิงโตเชิดรับโชค": {
+  "en": "Red lanterns, lucky oranges and a lion dance for good fortune",
+  "zh": "紅燈籠、吉祥橘子和舞獅迎好運",
+  "ja": "赤いちょうちん、縁起のいいみかん、幸運を呼ぶ獅子舞"
+ },
+ "🔒 ด่าน": {
+  "en": "🔒 Level",
+  "zh": "🔒 關卡",
+  "ja": "🔒 ステージ"
+ },
+ "ใช้อยู่ ✓": {
+  "en": "In use ✓",
+  "zh": "使用中 ✓",
+  "ja": "使用中 ✓"
+ },
+ "ใช้": {
+  "en": "Use",
+  "zh": "使用",
+  "ja": "使う"
+ },
+ "หลังร้าน · แต่งร้าน": {
+  "en": "Back room · decorate",
+  "zh": "藥局後場 · 裝潢",
+  "ja": "バックヤード · デコ"
+ },
+ "💖 เสน่ห์ร้าน": {
+  "en": "💖 Shop charm",
+  "zh": "💖 店舖魅力",
+  "ja": "💖 お店の魅力"
+ },
+ "ชิ้น · ทิป +": {
+  "en": "items · tips +",
+  "zh": "件 · 小費 +",
+  "ja": "個 · チップ +"
+ },
+ " (เต็ม)": {
+  "en": " (max)",
+  "zh": " （已滿）",
+  "ja": " （最大）"
+ },
+ "👀 กำลังลองดู": {
+  "en": "👀 Previewing",
+  "zh": "👀 試看中",
+  "ja": "👀 おためし中"
+ },
+ "ธีมเทศกาล": {
+  "en": "Festival themes",
+  "zh": "節慶主題",
+  "ja": "季節のテーマ"
+ },
+ "ชั้นวางยา": {
+  "en": "Shelves",
+  "zh": "藥架",
+  "ja": "薬棚"
+ },
+ "ของตกแต่ง": {
+  "en": "Decorations",
+  "zh": "裝飾",
+  "ja": "飾り"
+ },
+ "แตะรายการเพื่อลองดูในร้านก่อนซื้อ ของแต่งทุกชิ้นเพิ่มทิป 1% (สูงสุด 15%)": {
+  "en": "Tap an item to preview it in the shop before buying. Every decoration adds 1% to tips (max 15%).",
+  "zh": "點選項目可以先在店裡試看再買，每件裝飾讓小費多 1%（最多 15%）。",
+  "ja": "タップすると買う前にお店でおためしできます。飾りひとつごとにチップ +1%（最大15%）。"
+ },
+ "ของแต่งแต่ละชิ้นเพิ่ม “เสน่ห์ร้าน” ลูกค้าให้ทิปมากขึ้น แตะซ่อนหรือแสดงได้ตลอด (ซ่อนแล้วโบนัสยังอยู่)": {
+  "en": "Each decoration adds \"shop charm\", so customers tip more. Tap to show or hide it any time (hidden ones still count).",
+  "zh": "每件裝飾都會增加「店舖魅力」，客人小費給更多。隨時點擊顯示或隱藏（隱藏了加成還在）。",
+  "ja": "飾りひとつごとに「お店の魅力」がアップしてチップが増えます。いつでもタップで表示・非表示を切り替えられます（隠してもボーナスはそのまま）。"
+ },
+ "แสดง": {
+  "en": "Show",
+  "zh": "顯示",
+  "ja": "表示"
+ },
+ "{0} {1}{2}{3} (สูงสุด)": {
+  "en": "{0} {1}{2}{3} (max)",
+  "zh": "{0} {1}{2}{3}（最高）",
+  "ja": "{0} {1}{2}{3}（最大）"
+ },
+ "ถาดนับยา": {
+  "en": "Counting trays",
+  "zh": "數藥盤",
+  "ja": "数え皿"
+ },
+ " ถาด": {
+  "en": " trays",
+  "zh": " 個",
+  "ja": " 枚"
+ },
+ "นับยา": {
+  "en": "Counting",
+  "zh": "數藥",
+  "ja": "数える時間"
+ },
+ " วิ": {
+  "en": " s",
+  "zh": " 秒",
+  "ja": " 秒"
+ },
+ "โต๊ะผสมยา": {
+  "en": "Mixing tables",
+  "zh": "調劑桌",
+  "ja": "調剤台"
+ },
+ " โต๊ะ": {
+  "en": " tables",
+  "zh": " 張",
+  "ja": " 台"
+ },
+ "คอมโบค้างได้": {
+  "en": "Combo holds",
+  "zh": "連擊維持",
+  "ja": "コンボ持続"
+ },
+ "ทิป": {
+  "en": "Tips",
+  "zh": "小費",
+  "ja": "チップ"
+ },
+ "ยาเย็นอยู่ได้": {
+  "en": "Cold lasts",
+  "zh": "冷度維持",
+  "ja": "冷たさ持続"
+ },
+ "กล่องแพ็กยาเย็น": {
+  "en": "Cold-pack boxes",
+  "zh": "冷藏包裝盒",
+  "ja": "保冷パック箱"
+ },
+ " กล่อง": {
+  "en": " boxes",
+  "zh": " 個",
+  "ja": " 個"
+ },
+ "บดยา": {
+  "en": "Crush",
+  "zh": "研磨",
+  "ja": "すりつぶし"
+ },
+ " ครั้ง": {
+  "en": " taps",
+  "zh": " 下",
+  "ja": " 回"
+ },
+ "ลูกค้ารอยาเม็ดจนกลับไป": {
+  "en": "Customers gave up waiting for tablets",
+  "zh": "客人等藥錠等到離開",
+  "ja": "錠剤を待ちきれず帰ったお客さんがいた"
+ },
+ "บดยาไม่ทัน ลูกค้ารอจนกลับไป": {
+  "en": "Crushing was too slow and customers left",
+  "zh": "研磨太慢，客人等到離開",
+  "ja": "すりつぶしが間に合わずお客さんが帰った"
+ },
+ "ผสมยาน้ำไม่ทัน": {
+  "en": "Mixing syrups was too slow",
+  "zh": "調配藥水來不及",
+  "ja": "シロップの準備が間に合わない"
+ },
+ "แพ็กยาเย็นไม่ทัน": {
+  "en": "Packing cold medicines was too slow",
+  "zh": "冷藏藥包裝來不及",
+  "ja": "冷蔵の薬のパックが間に合わない"
+ },
+ "ยาเย็นเสื่อมระหว่างรอส่ง": {
+  "en": "Cold medicines spoiled while waiting",
+  "zh": "冷藏藥在等待時變質了",
+  "ja": "渡す前に冷蔵の薬が劣化した"
+ },
+ "ลูกค้ารอไม่ไหวบ่อย": {
+  "en": "Customers often ran out of patience",
+  "zh": "客人常常等不下去",
+  "ja": "お客さんがよく待ちきれなくなる"
+ },
+ "คอมโบขาดก่อนถึงเป้า": {
+  "en": "The combo broke before the goal",
+  "zh": "連擊在達標前中斷了",
+  "ja": "目標の前にコンボが切れた"
+ },
+ "เงินไม่ถึงเป้า ทิปช่วยได้": {
+  "en": "Short of the coin goal — tips help",
+  "zh": "錢沒達到目標，小費可以幫忙",
+  "ja": "お金が目標に届かない。チップが助けになる"
+ },
+ "ช่วยให้ร้านทำงานไวขึ้นทุกด่าน": {
+  "en": "Makes the pharmacy faster on every level",
+  "zh": "讓藥局每一關都更快",
+  "ja": "すべてのステージでお店が速くなる"
+ },
+ "มีเงินพออัปเกรด “{0}” แล้ว": {
+  "en": "You have enough to upgrade \"{0}\"",
+  "zh": "錢夠升級「{0}」了",
+  "ja": "「{0}」をアップグレードできるお金があるよ"
+ },
+ "ลองอัปเกรด “{0}”": {
+  "en": "Try upgrading \"{0}\"",
+  "zh": "試試升級「{0}」",
+  "ja": "「{0}」をアップグレードしてみよう"
+ },
+ "ไปอัปเกรด": {
+  "en": "Go upgrade",
+  "zh": "去升級",
+  "ja": "アップグレードへ"
+ },
+ "อุปกรณ์ร้าน": {
+  "en": "Equipment",
+  "zh": "店內設備",
+  "ja": "設備"
+ },
+ "ตัวช่วย": {
+  "en": "Boosters",
+  "zh": "道具",
+  "ja": "ブースター"
+ },
+ "แต่งร้าน ›": {
+  "en": "Decorate ›",
+  "zh": "裝潢 ›",
+  "ja": "デコ ›"
+ },
+ "แนะนำให้ซื้อ “": {
+  "en": "Recommended: buy \"",
+  "zh": "推薦先買「",
+  "ja": "おすすめ：まず「"
+ },
+ "” ก่อน": {
+  "en": "\" first",
+  "zh": "」",
+  "ja": "」を買おう"
+ },
+ "เพชรหาได้จากกล่องของขวัญบนแผนที่ ด่านบอสได้ 3 ดาว และโบนัสภารกิจสัปดาห์ · ใช้เงินซื้อไม่ได้": {
+  "en": "Gems come from gift boxes on the map, 3★ on boss levels and the weekly quest bonus · they can't be bought with coins",
+  "zh": "鑽石可從地圖上的禮物盒、Boss 關 3 星和每週任務獎勵獲得 · 不能用金幣買",
+  "ja": "ジェムはマップのプレゼント箱、ボスステージの3つ星、ウィークリーミッションのボーナスでもらえます · コインでは買えません"
+ },
+ "มี": {
+  "en": "Have",
+  "zh": "擁有",
+  "ja": "所持"
+ },
+ "<small class=\"rz-recb\">⭐ แนะนำ</small>": {
+  "en": "<small class=\"rz-recb\">⭐ Recommended</small>",
+  "zh": "<small class=\"rz-recb\">⭐ 推薦</small>",
+  "ja": "<small class=\"rz-recb\">⭐ おすすめ</small>"
+ },
+ "<small class=\"rz-newb\">ใหม่</small>": {
+  "en": "<small class=\"rz-newb\">NEW</small>",
+  "zh": "<small class=\"rz-newb\">新</small>",
+  "ja": "<small class=\"rz-newb\">NEW</small>"
+ },
+ "ลองอัปเกรด “ไม้พายนับยาสปีด” ดูนะ ยาเม็ดจะนับเสร็จเร็วขึ้นทุกด่าน": {
+  "en": "Try upgrading the \"Speedy counting spatula\" — tablets will finish counting faster on every level.",
+  "zh": "試試升級「快速數藥刀」，每一關藥錠都會數得更快。",
+  "ja": "「スピード数え用ヘラ」をアップグレードしてみよう。どのステージでも錠剤を早く数えられるよ。"
+ },
+ "แท็บใหม่! แตะ “ลดต้นทุนยา”": {
+  "en": "New tab! Tap \"Lower drug costs\"",
+  "zh": "新分頁！點「降低進貨成本」",
+  "ja": "新しいタブ！「仕入れコストを下げる」をタップ"
+ },
+ "ลดต้นทุนยาที่ขายบ่อย ทุกครั้งที่ขายจะได้กำไรมากขึ้น": {
+  "en": "Lower the cost of medicines you sell often — every sale earns more profit",
+  "zh": "降低常賣藥品的成本，每賣一次利潤都更高",
+  "ja": "よく売れる薬の原価を下げれば、売るたびに利益が増える"
+ },
+ "เยี่ยม! ของที่อัปเกรดแล้วใช้ได้ตลอด กลับไปที่แผนที่กัน": {
+  "en": "Great! Upgrades last forever. Let's head back to the map.",
+  "zh": "太好了！升級永久有效，回地圖吧。",
+  "ja": "いいね！アップグレードはずっと有効。マップに戻ろう。"
+ },
+ "มุมนั่งรอ + น้ำเย็นฟรี": {
+  "en": "Waiting corner + free cold water",
+  "zh": "候藥區 + 免費冰水",
+  "ja": "待合コーナー＋冷たいお水サービス"
+ },
+ "ลูกค้ารอได้นานขึ้นเท่าตัว ทั้งที่เคาน์เตอร์และในแถว": {
+  "en": "Customers wait twice as long, at the counter and in line",
+  "zh": "客人在櫃台和排隊時都能多等一倍",
+  "ja": "カウンターでも列でも、お客さんが2倍長く待てる"
+ },
+ "กล่องโฟมเก็บความเย็น": {
+  "en": "Foam cool box",
+  "zh": "保麗龍保冷箱",
+  "ja": "発泡スチロールの保冷箱"
+ },
+ "แพ็กยาเย็นเสร็จไวขึ้น 3 เท่า และยาเย็นไม่เสื่อมตลอดด่าน": {
+  "en": "Cold medicines pack 3× faster and never spoil this level",
+  "zh": "冷藏藥包裝快 3 倍，整關都不會變質",
+  "ja": "冷蔵の薬のパックが3倍速く、このステージ中は劣化しない"
+ },
+ "เครื่องเขย่ายาอัตโนมัติ": {
+  "en": "Automatic medicine shaker",
+  "zh": "自動搖藥機",
+  "ja": "自動シェーカー"
+ },
+ "เติมน้ำแล้วเขย่าเอง ติดฉลากเร็วขึ้น และไม่ตกตะกอน ไม่ต้องแตะเลย": {
+  "en": "Shakes after water is added, labels faster and never settles — no taps needed",
+  "zh": "加水後自動搖勻，貼標籤更快，也不會沉澱，完全不用點",
+  "ja": "水を入れたら自動で振って、ラベルも速く、沈殿もしない。タップ不要"
+ },
+ "เช่าเครื่องบดยาไฟฟ้า": {
+  "en": "Rent an electric pill grinder",
+  "zh": "租用電動磨藥機",
+  "ja": "電動の粉砕機をレンタル"
+ },
+ "นับยาความดันเสร็จ ส่งเข้าเครื่องบดให้เอง บดและแบ่งห่อเองทั้งหมด ไม่ต้องแตะ": {
+  "en": "Once BP pills are counted, it takes them, crushes and packs them all by itself — no taps",
+  "zh": "降血壓藥數好後自動送進機器，研磨、分包全部自動，不用點",
+  "ja": "降圧薬を数え終わると機械が受け取って、すりつぶしと分包まで全部自動。タップ不要"
+ },
+ "จ้างผู้ช่วยเภสัชกร": {
+  "en": "Hire a pharmacy assistant",
+  "zh": "聘請藥局助理",
+  "ja": "薬局の助手をやとう"
+ },
+ "ช่วยหยิบยาลงถาดนับ เติมน้ำยาน้ำแห้ง และแพ็กยาเย็นให้ เราส่งยาเอง": {
+  "en": "Puts tablets on the tray, adds water to dry syrups and packs cold items — you just hand them over",
+  "zh": "幫忙把藥放上數藥盤、幫乾糖漿加水、包裝冷藏藥，你只要交藥就好",
+  "ja": "錠剤を数え皿へ、ドライシロップに水、冷蔵の薬のパックまで。あなたは渡すだけ"
+ },
+ "จ้างเภสัชกรพาร์ทไทม์": {
+  "en": "Hire a part-time pharmacist",
+  "zh": "聘請兼職藥師",
+  "ja": "パートの薬剤師をやとう"
+ },
+ "ทุก 15 วิ รับจัดและส่งยาให้ลูกค้า 1 คน ช่วยคุยกับคนต่อแถว": {
+  "en": "Every 15 s prepares and serves one customer, and chats with the queue",
+  "zh": "每 15 秒幫一位客人配藥並交藥，還會和排隊的人聊天",
+  "ja": "15秒ごとにお客さん1人分を準備して渡し、列の人の相手もしてくれる"
+ },
+ "โปรสะสมแต้มลูกค้า": {
+  "en": "Loyalty points promo",
+  "zh": "集點優惠活動",
+  "ja": "ポイントキャンペーン"
+ },
+ "ลูกค้าประทับใจ เงินที่ได้ในด่านนี้ +25%": {
+  "en": "Happy customers — coins earned this level +25%",
+  "zh": "客人很開心，這一關賺的錢 +25%",
+  "ja": "お客さん大満足、このステージのお金 +25%"
+ },
+ "<svg viewBox=\"0 0 40 40\"><path d=\"M8 17h24l-2 15a4 4 0 0 1-4 4H14a4 4 0 0 1-4-4Z\" fill=\"#FFC23C\" stroke=\"#C27416\" stroke-width=\"2\"/><rect x=\"6\" y=\"13\" width=\"28\" height=\"6\" rx=\"3\" fill=\"#FFE07A\" stroke=\"#C27416\" stroke-width=\"2\"/><circle cx=\"15\" cy=\"8\" r=\"4\" fill=\"#FFE07A\" stroke=\"#C27416\" stroke-width=\"1.6\"/><circle cx=\"25\" cy=\"7\" r=\"4\" fill=\"#FFE07A\" stroke=\"#C27416\" stroke-width=\"1.6\"/><text x=\"20\" y=\"31\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#8A4A10\" font-family=\"system-ui\">฿</text></svg>": {
+  "en": "<svg viewBox=\"0 0 40 40\"><path d=\"M8 17h24l-2 15a4 4 0 0 1-4 4H14a4 4 0 0 1-4-4Z\" fill=\"#FFC23C\" stroke=\"#C27416\" stroke-width=\"2\"/><rect x=\"6\" y=\"13\" width=\"28\" height=\"6\" rx=\"3\" fill=\"#FFE07A\" stroke=\"#C27416\" stroke-width=\"2\"/><circle cx=\"15\" cy=\"8\" r=\"4\" fill=\"#FFE07A\" stroke=\"#C27416\" stroke-width=\"1.6\"/><circle cx=\"25\" cy=\"7\" r=\"4\" fill=\"#FFE07A\" stroke=\"#C27416\" stroke-width=\"1.6\"/><text x=\"20\" y=\"31\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#8A4A10\" font-family=\"system-ui\">฿</text></svg>",
+  "zh": "<svg viewBox=\"0 0 40 40\"><path d=\"M8 17h24l-2 15a4 4 0 0 1-4 4H14a4 4 0 0 1-4-4Z\" fill=\"#FFC23C\" stroke=\"#C27416\" stroke-width=\"2\"/><rect x=\"6\" y=\"13\" width=\"28\" height=\"6\" rx=\"3\" fill=\"#FFE07A\" stroke=\"#C27416\" stroke-width=\"2\"/><circle cx=\"15\" cy=\"8\" r=\"4\" fill=\"#FFE07A\" stroke=\"#C27416\" stroke-width=\"1.6\"/><circle cx=\"25\" cy=\"7\" r=\"4\" fill=\"#FFE07A\" stroke=\"#C27416\" stroke-width=\"1.6\"/><text x=\"20\" y=\"31\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#8A4A10\" font-family=\"system-ui\">฿</text></svg>",
+  "ja": "<svg viewBox=\"0 0 40 40\"><path d=\"M8 17h24l-2 15a4 4 0 0 1-4 4H14a4 4 0 0 1-4-4Z\" fill=\"#FFC23C\" stroke=\"#C27416\" stroke-width=\"2\"/><rect x=\"6\" y=\"13\" width=\"28\" height=\"6\" rx=\"3\" fill=\"#FFE07A\" stroke=\"#C27416\" stroke-width=\"2\"/><circle cx=\"15\" cy=\"8\" r=\"4\" fill=\"#FFE07A\" stroke=\"#C27416\" stroke-width=\"1.6\"/><circle cx=\"25\" cy=\"7\" r=\"4\" fill=\"#FFE07A\" stroke=\"#C27416\" stroke-width=\"1.6\"/><text x=\"20\" y=\"31\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#8A4A10\" font-family=\"system-ui\">฿</text></svg>"
+ },
+ "เรียกลูกค้าเพิ่ม": {
+  "en": "Call more customers",
+  "zh": "叫更多客人",
+  "ja": "お客さんを呼ぶ"
+ },
+ "ใช้ตอนลูกค้าหมดแต่ยังไม่ถึงเป้า เรียกเพิ่มอีก 3 คน": {
+  "en": "Use when customers run out before the goal — 3 more come in",
+  "zh": "客人都走了但還沒達標時使用，再來 3 位客人",
+  "ja": "目標に届く前にお客さんがいなくなったら、あと3人呼べる"
+ },
+ "เลือกตัวช่วยด่านนี้": {
+  "en": "Choose boosters for this level",
+  "zh": "選擇這一關的道具",
+  "ja": "このステージのブースターを選ぶ"
+ },
+ "แตะเพื่อใช้ · ใช้แล้วหมดไป": {
+  "en": "Tap to use · used up after this level",
+  "zh": "點擊使用 · 用完就沒了",
+  "ja": "タップで使う · 使うとなくなる"
+ },
+ "<em class=\"free\">ฟรี</em>": {
+  "en": "<em class=\"free\">Free</em>",
+  "zh": "<em class=\"free\">免費</em>",
+  "ja": "<em class=\"free\">無料</em>"
+ },
+ "ซื้อเลย?": {
+  "en": "Buy now?",
+  "zh": "要買嗎？",
+  "ja": "買う？"
+ },
+ "เพชรไม่พอ หาเพิ่มได้จากกล่องของขวัญบนแผนที่": {
+  "en": "Not enough gems — find more in gift boxes on the map",
+  "zh": "鑽石不夠，可以從地圖上的禮物盒拿",
+  "ja": "ジェムが足りません。マップのプレゼント箱で集めよう"
+ },
+ "ลูกค้าหมดแล้ว": {
+  "en": "Out of customers",
+  "zh": "客人都走了",
+  "ja": "お客さんがいなくなった"
+ },
+ "อีกนิดเดียว! เรียกลูกค้าเพิ่มไหม": {
+  "en": "So close! Call more customers?",
+  "zh": "只差一點！要叫更多客人嗎？",
+  "ja": "あと少し！お客さんを呼ぶ？"
+ },
+ "ตอนนี้": {
+  "en": "Now",
+  "zh": "目前",
+  "ja": "いま"
+ },
+ "ลูกค้าเดินเข้าร้านเพิ่มอีก 3 คน": {
+  "en": "3 more customers walk in",
+  "zh": "再走進 3 位客人",
+  "ja": "お客さんがあと3人やってくる"
+ },
+ "ยอมแพ้": {
+  "en": "Give up",
+  "zh": "放棄",
+  "ja": "あきらめる"
+ },
+ "ทดลองฟรี! เรียกเลย": {
+  "en": "Free trial! Call them",
+  "zh": "免費試用！叫客人",
+  "ja": "無料おためし！呼ぶ"
+ },
+ "ใช้ตัวช่วย (มี": {
+  "en": "Use booster (have",
+  "zh": "使用道具（擁有",
+  "ja": "ブースターを使う（所持"
+ },
+ "เรียกเลย": {
+  "en": "Call now",
+  "zh": "馬上叫",
+  "ja": "呼ぶ"
+ },
+ "มีเพชร": {
+  "en": "Gems:",
+  "zh": "鑽石：",
+  "ja": "ジェム："
+ },
+ "ทดลองมุมนั่งรอ + น้ำเย็นฟรี! ลูกค้านั่งรอสบาย แถบความอดทนลดช้าลงครึ่งหนึ่ง": {
+  "en": "Free trial: waiting corner + free cold water! Customers sit comfortably and their patience drains half as fast.",
+  "zh": "免費試用候藥區 + 免費冰水！客人坐得舒服，耐心條減少速度變一半。",
+  "ja": "待合コーナー＋冷たいお水サービスを無料おためし！お客さんはゆったり座れて、がまんゲージの減りが半分に。"
+ },
+ "ผู้ช่วยเภสัชกรมาช่วยแล้ว! เขาจะหยิบยาลงถาด เติมน้ำยาน้ำแห้ง และแพ็กยาเย็นให้ตามที่ลูกค้าสั่ง เราแค่แตะส่งยา": {
+  "en": "A pharmacy assistant is here to help! They'll put tablets on the tray, add water to dry syrups and pack cold items as ordered — you just tap to hand them over.",
+  "zh": "藥局助理來幫忙了！會依客人的單把藥放上數藥盤、幫乾糖漿加水、包裝冷藏藥，你只要點擊交藥。",
+  "ja": "薬局の助手が来てくれた！注文に合わせて錠剤を数え皿へ、ドライシロップに水、冷蔵の薬のパックまでしてくれます。あなたはタップして渡すだけ。"
+ },
+ "ทดลองเครื่องเขย่าอัตโนมัติ! เติมน้ำแล้วเครื่องเขย่าเอง ติดฉลากเร็วขึ้น และไม่ตกตะกอน ไม่ต้องแตะ": {
+  "en": "Free trial: automatic shaker! It shakes after water goes in, labels faster and never settles — no taps needed.",
+  "zh": "免費試用自動搖藥機！加水後自動搖勻，貼標籤更快，也不會沉澱，完全不用點。",
+  "ja": "自動シェーカーを無料おためし！水を入れたら自動で振って、ラベルも速く、沈殿もしない。タップ不要。"
+ },
+ "ทดลองกล่องโฟมเก็บความเย็น! แพ็กยาเย็นไวขึ้น 3 เท่า และเย็นอยู่ตลอดด่าน ไม่เสื่อม": {
+  "en": "Free trial: foam cool box! Cold medicines pack 3× faster and stay cold all level — no spoiling.",
+  "zh": "免費試用保麗龍保冷箱！冷藏藥包裝快 3 倍，整關都保持冷度不變質。",
+  "ja": "発泡スチロールの保冷箱を無料おためし！冷蔵の薬のパックが3倍速く、ステージ中ずっと冷たいまま。"
+ },
+ "ทดลองเช่าเครื่องบดยาไฟฟ้า! นับยาความดันเสร็จ เครื่องรับไปบดและแบ่งห่อให้เอง ไม่ต้องแตะเลย": {
+  "en": "Free trial: electric pill grinder! Once BP pills are counted, the machine crushes and packs them for you — no taps at all.",
+  "zh": "免費試用電動磨藥機！降血壓藥數好後，機器自動研磨和分包，完全不用點。",
+  "ja": "電動の粉砕機を無料おためし！降圧薬を数え終わると、機械がすりつぶしと分包をしてくれます。タップ不要。"
+ },
+ "ทดลองโปรสะสมแต้มลูกค้า! ลูกค้าประทับใจ เงินที่ได้ในด่านนี้เพิ่มอีก 25%": {
+  "en": "Free trial: loyalty points promo! Happy customers — coins this level +25%.",
+  "zh": "免費試用集點優惠活動！客人很開心，這一關賺的錢再多 25%。",
+  "ja": "ポイントキャンペーンを無料おためし！お客さん大満足、このステージのお金が25%アップ。"
+ },
+ "เภสัชกรพาร์ทไทม์มาช่วยแล้ว! ทุก 15 วินาทีจะจัดและส่งยาให้ลูกค้า 1 คน วงแหวนสีเขียวรอบตัวบอกว่าอีกนานแค่ไหน": {
+  "en": "A part-time pharmacist is here to help! Every 15 seconds they prepare and serve one customer. The green ring around them shows how long until the next.",
+  "zh": "兼職藥師來幫忙了！每 15 秒幫一位客人配藥並交藥，身邊的綠色圓圈顯示還要多久。",
+  "ja": "パートの薬剤師が来てくれた！15秒ごとにお客さん1人分を準備して渡します。まわりの緑の輪で次までの時間がわかります。"
+ },
+ "ด่านนี้ทดลองตัวช่วยเรียกลูกค้าเพิ่มฟรี! ถ้าลูกค้าหมดแต่ยังไม่ถึงเป้า เรียกเพิ่มได้ 3 คนโดยไม่เสียเพชร": {
+  "en": "This level comes with a free \"call more customers\" booster! If customers run out before the goal, call 3 more without spending gems.",
+  "zh": "這一關可以免費試用「叫更多客人」道具！如果客人走光了還沒達標，不花鑽石就能再叫 3 位。",
+  "ja": "このステージは「お客さんを呼ぶ」ブースターを無料おためし！目標の前にお客さんがいなくなっても、ジェムなしであと3人呼べます。"
+ },
+ "จัดให้แล้วค่ะ!": {
+  "en": "All set for you!",
+  "zh": "幫你準備好了！",
+  "ja": "お渡ししました！"
+ },
+ "เก็บดาวรวมให้ครบ {0} ดวงเพื่อเปิดบทใหม่": {
+  "en": "Collect {0} stars in total to open the next chapter",
+  "zh": "總星數集滿 {0} 顆就能開啟新章節",
+  "ja": "合計 {0} 個の星で次の章が開きます"
+ },
+ "ระบบตัวช่วยเปิดแล้ว! พี่แถมตัวช่วยให้อย่างละ 1 ชิ้น และเพชร 10 เม็ด ลองเลือกใช้ด้านล่างได้เลย": {
+  "en": "Boosters are unlocked! Here's one of each, plus 10 gems — try choosing some below.",
+  "zh": "道具系統開放了！每種送你 1 個，再加 10 顆鑽石，在下面選選看吧。",
+  "ja": "ブースターが解放された！ひとつずつとジェム10個をプレゼント。下から選んでみよう。"
+ },
+ "ทดลองใช้ฟรี": {
+  "en": "Free trial",
+  "zh": "免費試用",
+  "ja": "無料おためし"
+ },
+ "ด่านนี้ใช้ได้ฟรีจนกว่าจะผ่าน ไม่เสียของในกระเป๋า": {
+  "en": "Free on this level until you clear it — nothing from your bag is used",
+  "zh": "這一關到過關前都免費，不會用到背包裡的道具",
+  "ja": "クリアするまでこのステージでは無料。持ち物は減りません"
+ },
+ " · ตัวช่วยนี้จะเด้งขึ้นมาเองตอนลูกค้าหมด": {
+  "en": " · this booster pops up by itself when customers run out",
+  "zh": " · 客人都走了時這個道具會自動跳出來",
+  "ja": " · お客さんがいなくなると自動で出てきます"
+ },
+ "ระบบตัวช่วยเปิดแล้ว": {
+  "en": "Boosters unlocked",
+  "zh": "道具系統開放了",
+  "ja": "ブースター解放"
+ },
+ "ทีมงานใหม่": {
+  "en": "New staff",
+  "zh": "新夥伴",
+  "ja": "新しいスタッフ"
+ },
+ "จ้างผู้ช่วยเภสัชกรหรือเภสัชกรพาร์ทไทม์มาช่วยในด่านได้แล้ว! พี่แถมให้อย่างละ 1 ครั้ง": {
+  "en": "You can now hire a pharmacy assistant or a part-time pharmacist for a level! Here's one of each on the house.",
+  "zh": "現在可以在關卡中聘請藥局助理或兼職藥師了！各送你 1 次。",
+  "ja": "ステージ中に薬局の助手やパートの薬剤師をやとえるようになった！それぞれ1回分プレゼント。"
+ },
+ "· ด่าน": {
+  "en": "· Level",
+  "zh": "· 關卡",
+  "ja": "· ステージ"
+ },
+ "ด่านบอส! ": {
+  "en": "Boss level! ",
+  "zh": "Boss 關！",
+  "ja": "ボスステージ！"
+ },
+ "เป้าหมาย · ทำครบแล้วจบด่านทันที": {
+  "en": "Goal · the level ends as soon as you reach it",
+  "zh": "目標 · 達成就立刻過關",
+  "ja": "目標 · 達成したらすぐクリア"
+ },
+ "· มีลูกค้าทั้งหมด {0} คน": {
+  "en": "· {0} customers in total",
+  "zh": "· 總共 {0} 位客人",
+  "ja": "· お客さんは全部で{0}人"
+ },
+ "ของใหม่": {
+  "en": "New!",
+  "zh": "新東西",
+  "ja": "新登場"
+ },
+ "💡 รู้ไหม ·": {
+  "en": "💡 Did you know ·",
+  "zh": "💡 你知道嗎 ·",
+  "ja": "💡 知ってた？ ·"
+ },
+ "เสร็จภายใน": {
+  "en": "Finish within",
+  "zh": "在此時間內完成",
+  "ja": "この時間内にクリア"
+ },
+ "ภายใน": {
+  "en": "Within",
+  "zh": "在此時間內",
+  "ja": "この時間内"
+ },
+ "ทำเป้าหมายสำเร็จ": {
+  "en": "Reach the goal",
+  "zh": "達成目標",
+  "ja": "目標を達成"
+ },
+ "เริ่มเลย!": {
+  "en": "Let's go!",
+  "zh": "開始！",
+  "ja": "スタート！"
+ },
+ "ผ่านแล้ว!": {
+  "en": "Cleared!",
+  "zh": "過關了！",
+  "ja": "クリア！"
+ },
+ "เก่งมาก!": {
+  "en": "Great job!",
+  "zh": "做得好！",
+  "ja": "よくできました！"
+ },
+ "สุดยอดเภสัช!": {
+  "en": "Super pharmacist!",
+  "zh": "超級藥師！",
+  "ja": "すごい薬剤師！"
+ },
+ "ยังไม่ผ่าน ลองอีกครั้งนะ": {
+  "en": "Not cleared — try again!",
+  "zh": "還沒過關，再試一次吧！",
+  "ja": "クリアならず。もう一度挑戦しよう！"
+ },
+ "เพชร · รางวัล 3 ดาวด่านบอส": {
+  "en": "gems · boss level 3★ reward",
+  "zh": "鑽石 · Boss 關 3 星獎勵",
+  "ja": "ジェム · ボスステージ3つ星の報酬"
+ },
+ "ใช้เวลา": {
+  "en": "Time",
+  "zh": "用時",
+  "ja": "タイム"
+ },
+ "3 ดาวต้องเสร็จภายใน {0}": {
+  "en": "3★ needs a finish within {0}",
+  "zh": "3 星要在 {0} 內完成",
+  "ja": "3つ星は {0} 以内にクリア"
+ },
+ "เร็วสุด ๆ!": {
+  "en": "Super fast!",
+  "zh": "超快！",
+  "ja": "超はやい！"
+ },
+ "เป้าหมาย": {
+  "en": "Goal",
+  "zh": "目標",
+  "ja": "目標"
+ },
+ "เข้ากระเป๋าแล้ว": {
+  "en": "into your wallet",
+  "zh": "已存入錢包",
+  "ja": "お財布に入った"
+ },
+ "ลูกค้าได้ยา": {
+  "en": "customers served",
+  "zh": "位客人拿到藥",
+  "ja": "人に薬を渡した"
+ },
+ "· พลาด {0}": {
+  "en": "· missed {0}",
+  "zh": "· 失誤 {0}",
+  "ja": "· ミス {0}"
+ },
+ "คอมโบสูงสุด": {
+  "en": "best combo",
+  "zh": "最高連擊",
+  "ja": "最高コンボ"
+ },
+ "· ไฟลุก {0} ครั้ง": {
+  "en": "· on fire {0}×",
+  "zh": "· 火力全開 {0} 次",
+  "ja": "· フィーバー {0}回"
+ },
+ "📣 ชวนเพื่อนมาเปิดร้าน": {
+  "en": "📣 Invite friends to open a shop",
+  "zh": "📣 邀朋友一起開藥局",
+  "ja": "📣 友だちを誘ってお店を開こう"
+ },
+ "เล่นอีกครั้ง": {
+  "en": "Play again",
+  "zh": "再玩一次",
+  "ja": "もう一度"
+ },
+ "ปลดล็อก": {
+  "en": "Unlocked: ",
+  "zh": "解鎖了「",
+  "ja": "解放："
+ },
+ "! ไปดูกัน": {
+  "en": "! Take a look",
+  "zh": "」！去看看",
+  "ja": "！見に行こう"
+ },
+ "🚧 ติดตามเวอร์ชันใหม่": {
+  "en": "🚧 Watch for the new version",
+  "zh": "🚧 敬請期待新版本",
+  "ja": "🚧 新バージョンをお楽しみに"
+ },
+ "ดาวยังไม่พอเปิดบทใหม่ (": {
+  "en": "Not enough stars for the new chapter (",
+  "zh": "星星不夠開啟新章節（",
+  "ja": "新しい章には星が足りない（"
+ },
+ "ด่านต่อไป": {
+  "en": "Next level",
+  "zh": "下一關",
+  "ja": "次のステージ"
+ }
+}
