@@ -17,7 +17,14 @@ Customers walk in and order medicines; the player prepares them in three zones a
 
 Levels 1–50 exist in this version (`RZ_LAST=50`, 5 chapters of 10: ปากซอย, ข้างโรงเรียน, ตลาดนัด, ในห้าง, ริมทะเล). After level 50 a "coming soon / ติดตามเวอร์ชันใหม่" card shows. The old hospital OPD pharmacist mode was removed; its last version is kept on branch `archive/opd-mode`.
 
-## Code map (all in index.html)
+## Languages (i18n, Dec 2026)
+- 4 languages: Thai (source), English, Traditional Chinese (`zh`, Taiwan wording), Japanese. Game names: ร้านยาทันใจ / Rx, Please! / 神速藥局 / おまたせ薬局.
+- **Every player-visible Thai string must be wrapped**: `TX('ไทย')`, or `TF('ไทย {0} ไทย', x)` for sentences with values (`{0}`, `{1}` placeholders; quest strings keep their own `{n}`). Thai is the key, so changing a Thai string means re-translating it.
+- Translations live in `i18n/strings.json` (`{thai: {en, zh, ja}}`); `python3 tools/i18n.py` rebuilds `i18n/en.js`, `zh.js`, `ja.js` (each sets `window.RZ_TR`) and lists strings still missing; `--check` also lists unwrapped Thai. Missing ones fall back to Thai. Medicine facts in other languages need the owner's check like the Thai ones.
+- Loader `<script>` in `<head>`: language from `localStorage['rxplease-lang']`; if unset, players with an existing save stay Thai, new players get their browser language (th/zh/ja, else en). It `document.write`s `i18n/{lang}.js?v=…` (bump that `v` with `RZ_VER`). Sets `<html lang>` (`zh-Hant` for zh) so CJK fonts/line breaks are right; no web CJK font is loaded (system fonts).
+- Picker: splash button `data-r="langp"` (`rzLangPick`), settings row `data-r="lang"` → saves and reloads. PostHog super prop `lang`, event `language_change`. CSS content strings use `--tx-cont` / `--tx-new` vars set from TX. Non-Thai CSS tweaks (2-line jar names, nowrap buttons) are near the end of `<style>`; the shop sign text gets `textLength` for en/ja.
+
+
 - Prefix `rz` / `RZ` for everything. Main container `#rz` (`rzEl`) inside `#app` (fixed 1120×630 landscape or 480×900 portrait canvas scaled with `--s`).
 - Save: `localStorage['rxplease-rush-v1']` → object `RD` (stars[], best[], wallet, gem, bst{}, up{}, dup{}, gpp{}, cx{}, cxr{}, q{}, w{}, ms{}, life{}, gift{}, bossG{}, seen{}, tutOff, music, fs, hiStart). Always save with `rzSave()` (it also syncs map header pills).
 - Debug hook: `window.__rz()` returns the running level state `RZ`.
